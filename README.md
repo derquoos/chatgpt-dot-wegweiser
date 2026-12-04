@@ -2,13 +2,15 @@
 
 [Deutsch](README.md) · [English](README.en.md)
 
+> Jede gute Idee hat ein Projekt verdient.
+
 ![ChatGPT Dot Der Wegweiser: BoB am KI-Interface, signiert von derquoos](assets/bob-titelbild.jpg)
 
 Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
 
 ## Aus Neugier wird ein Projekt
 
-Du musst noch nicht wissen, was du mit KI machen willst. Fang mit etwas aus deinem Alltag an, das du schon kennst. Wenn dein Dot dir zum ersten Mal hilft, daraus etwas Greifbares zu machen, kommen die nächsten Ideen oft von selbst.
+Die Neugier kommt von dir. Du musst aber noch keinen fertigen Plan haben. Fang mit etwas aus deinem Alltag an, das du schon kennst. Bei mir ist BoB oft der beste erste Gesprächspartner dafür: Er stellt eine Rückfrage, sortiert die Idee mit mir und hilft mir, den ersten Schritt wirklich zu machen. Dieser Wegweiser ist das Nachschlagewerk dafür, egal ob du gerade ausprobierst oder an einem Projekt weiterarbeitest.
 
 Aus diesem Wegweiser soll ein **großes, gemeinsames Wissensarchiv für ChatGPT Dot** werden. Nicht nur mit meinen Beispielen, sondern mit euren: Was hat euch überrascht? Welche Vorlage fehlt? Wo hat euer Dot etwas gut gelöst? Ein kleiner Tipp, ein nachvollziehbarer Ablauf oder eine Korrektur hilft genauso wie ein ganzes Kapitel. **Mitmachen ist ausdrücklich erwünscht, auch beim ersten Versuch.**
 

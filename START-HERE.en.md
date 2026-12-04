@@ -2,6 +2,8 @@
 
 [Guide](README.en.md) · [Deutsch](START-HERE.md)
 
+> Every good idea deserves a project. / Jede gute Idee hat ein Projekt verdient.
+
 One link can be enough, provided your Dot can open the files. This map is a table of contents, not permission to take action. If the link alone doesn't make your goal clear, just say: “Pick up with me at the stage I'm at.”
 
 ## Where are we now?

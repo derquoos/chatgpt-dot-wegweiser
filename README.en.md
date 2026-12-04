@@ -2,13 +2,15 @@
 
 [Deutsch](README.md) · [English](README.en.md)
 
+> Every good idea deserves a project. / Jede gute Idee hat ein Projekt verdient.
+
 ![ChatGPT Dot guide: BoB at an AI interface, signed derquoos](assets/bob-titelbild.jpg)
 
 You have a Dot. What should you tell it first? I'm Marcel, and I've been working with BoB, my personal Dot, for several weeks. My advice: start by talking. One small task with a result you can check is worth more than five connected apps.
 
 ## Turn curiosity into a project
 
-You don't need to know what you want to do with AI yet. Start with something familiar from your day. Once your Dot helps you make something tangible out of it, the next ideas often follow.
+The curiosity comes from you, but you don't need a plan yet. Start with something familiar from your day. For me, BoB is often the best person to start that conversation with: it asks a follow-up, helps me make sense of the idea, and gets me to the first real step. Use this guide as a reference whether you're experimenting or returning to a project.
 
 The aim is to grow this guide into a **shared knowledge archive for ChatGPT Dot**. Not just with my examples, but with yours: What surprised you? What template is missing? What did your Dot do well? A small tip, a reproducible workflow or a correction can be as useful as a full chapter. **You are welcome to contribute, even on your first try.**
 

@@ -2,6 +2,8 @@
 
 [Zur README](README.md) · [English](START-HERE.en.md)
 
+> Jede gute Idee hat ein Projekt verdient.
+
 Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Startkarte ist wie das Inhaltsverzeichnis eines Handbuchs: Sie hilft, den passenden nächsten Schritt zu finden. Sie erteilt keine Berechtigungen und löst keine Aktionen aus. Wenn dein Dot aus dem bloßen Link noch nicht weiß, was du willst, sag einfach: „Steig mit mir dort ein, wo ich gerade bin.“
 
 ## Wo stehen wir?

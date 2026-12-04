@@ -6,6 +6,18 @@
 
 ![ChatGPT Dot Der Wegweiser: BoB am KI-Interface, signiert von derquoos](assets/bob-titelbild.jpg)
 
+## Schnellstart: Gib deinem Dot den Link
+
+**Gib deinem Dot [diesen Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) und frag ihn: „Wo soll ich anfangen?“** Mit der [Startkarte](START-HERE.md) findet er die passende Datei, wenn er das Repo öffnen kann. Du musst nicht jede Vorlage einzeln kopieren.
+
+**Neu bei Dot?** [Einrichten und ausprobieren](#dein-erster-durchlauf). **Schon eingerichtet?** [Zum passenden Schritt springen](START-HERE.md). **Schon tief drin?** [Briefkasten-Pilot prüfen](anleitungen/privater-briefkasten.md), [App-Grenzen nachschlagen](anleitungen/apps-im-alltag.md) oder einen fehlenden Praxisfall als [Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) vorschlagen.
+
+### So kann das klingen (Beispieldialog)
+
+**Du:** Mein Dot ist eingerichtet, aber ich habe noch kein Second Brain.
+
+**Dot:** Dann musst du die Einrichtung nicht wiederholen. Fang mit einer Projektseite an. Ich habe die [Second-Brain-Anleitung](anleitungen/second-brain.md) und die [START.md-Vorlage](vorlagen/START.md) gefunden. Sollen wir die Seite erst einmal hier entwerfen, ohne etwas zu speichern?
+
 Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
 
 ## Aus Neugier wird ein Projekt
@@ -15,14 +27,6 @@ Die Neugier kommt von dir. Du musst aber noch keinen fertigen Plan haben. Fang m
 Aus diesem Wegweiser soll ein **großes, gemeinsames Wissensarchiv für ChatGPT Dot** werden. Nicht nur mit meinen Beispielen, sondern mit euren: Was hat euch überrascht? Welche Vorlage fehlt? Wo hat euer Dot etwas gut gelöst? Ein kleiner Tipp, ein nachvollziehbarer Ablauf oder eine Korrektur hilft genauso wie ein ganzes Kapitel. **Mitmachen ist ausdrücklich erwünscht, auch beim ersten Versuch.**
 
 **Ein Einstieg für deinen Dot:** Die [Startkarte](START-HERE.md) hilft ihm, dir den passenden nächsten Schritt vorzuschlagen. Wenn euch beim Arbeiten etwas Nützliches auffällt, kann er dir anbieten, daraus [eine Idee für GitHub Issues](vorlagen/hilfe-fuer-marcel.md#gute-idee-dein-dot-kann-den-vorschlag-vorbereiten) zu machen. Du prüfst, was öffentlich wird. So lernen wir mit unseren Dots und voneinander.
-
-**Neu bei Dot?** [Einrichten und ausprobieren](#dein-erster-durchlauf). **Schon eingerichtet?** [Zum passenden Schritt springen](START-HERE.md). **Schon tief drin?** [Briefkasten-Pilot prüfen](anleitungen/privater-briefkasten.md), [App-Grenzen nachschlagen](anleitungen/apps-im-alltag.md) oder einen fehlenden Praxisfall als [Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) vorschlagen.
-
-## Schnellstart: Gib deinem Dot den Link
-
-Noch keinen Dot? Starte beim [ersten Durchlauf](#dein-erster-durchlauf). Ist dein Dot schon da, kopiere einfach diesen [Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) in euren Chat. Die [Startkarte](START-HERE.md) zeigt deinem Dot, wo er mit dir einsteigen kann: beim Interview, beim Second Brain, beim ersten App-Test oder beim [privaten Briefkasten](anleitungen/privater-briefkasten.md).
-
-Wenn der Dot nicht von selbst erkennt, was du willst, sag einfach: „Steig mit mir dort ein, wo ich gerade bin.“ Du musst keinen Prompt aus jeder Datei einzeln kopieren. Das setzt voraus, dass dein Dot auf den Link und die Dateien zugreifen kann.
 
 ## Was einen Dot ausmacht
 

@@ -2,7 +2,7 @@
 
 [Deutsch](README.md) · [English](README.en.md)
 
-![ChatGPT Dot Wegweiser: vom ersten Gespräch zur eigenen Wissensbasis](assets/titelbild.svg)
+![BoB steht auf einem Holztisch und reicht eine gelbe Notiz herüber](assets/bob-titelbild.jpg)
 
 Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
 

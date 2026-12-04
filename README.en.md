@@ -2,7 +2,7 @@
 
 [Deutsch](README.md) · [English](README.en.md)
 
-![ChatGPT Dot guide: from the first conversation to your own knowledge base](assets/titelbild.svg)
+![BoB stands on a wooden desk and offers a yellow sticky note](assets/bob-titelbild.jpg)
 
 You have a Dot. What should you tell it first? I'm Marcel, and I've been working with BoB, my personal Dot, for several weeks. My advice: start by talking. One small task with a result you can check is worth more than five connected apps.
 

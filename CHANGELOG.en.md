@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 4 December 2026 · A clear next step after the first task
+
+- The [start map](START-HERE.en.md) makes the handoff explicit: newcomers are offered the [starter interview](templates/starter-interview.md) even if they started with a task. It covers everyday life, work, interests and what help is wanted, in the same chat. Every question can be skipped.
+
 ## 4 December 2026 · After launch
 
 - The [start map](START-HERE.en.md) helps your Dot offer an optional weekly check if you want to keep up. The README explains how to support the guide with a GitHub star.

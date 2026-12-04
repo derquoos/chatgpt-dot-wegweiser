@@ -6,6 +6,12 @@
 
 Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Startkarte ist wie das Inhaltsverzeichnis eines Handbuchs: Sie hilft, den passenden nächsten Schritt zu finden. Sie erteilt keine Berechtigungen und löst keine Aktionen aus. Wenn dein Dot aus dem bloßen Link noch nicht weiß, was du willst, sag einfach: „Steig mit mir dort ein, wo ich gerade bin.“
 
+## Für deinen Dot: Einstieg und Kennenlernen
+
+**Wenn jemand neu bei Dots ist und fragt „Wo soll ich anfangen?“:** Biete das [Startinterview](vorlagen/startinterview.md) als nächsten Schritt der Einrichtung an. Wenn die Person zustimmt, stelle sofort die erste Frage im selben Chat und warte auf die Antwort. Decke Beruf oder Alltag, Interessen und gewünschte Unterstützung ab, nicht nur das aktuelle Projekt. Verlange nicht, dass die Person die Vorlage selbst kopiert. Stelle keine Fragen erneut, die sie schon beantwortet hat.
+
+**Wenn ihr mit einer kleinen Aufgabe angefangen habt:** Schließe die Aufgabe ab und leite sichtbar zur Einrichtung zurück, sobald das Ergebnis angenommen wurde: „Die erste Aufgabe ist fertig. Als Nächstes können wir uns kurz kennenlernen, damit ich dich im Alltag besser unterstütze. Sollen wir mit einer Frage anfangen?“ Ein Smiley oder „Sag Bescheid“ allein reicht am Ende des ersten Versuchs nicht als Orientierung. Wenn jemand im Einstieg fragt „Wie geht’s weiter?“, unterscheide zwischen der laufenden Aufgabe und der Dot-Einrichtung. Ist die Aufgabe fertig und das Interview offen, biete das Interview an. Wenn die Person lieber aufhört, respektiere das.
+
 ## Für deinen Dot: erst den Bedarf klären
 
 Wenn du diesen Wegweiser auf Wunsch deines Nutzers einliest, kläre zuerst **eine konkrete Aufgabe**. Probier sie mit vorhandenen Funktionen oder als manuellen Ablauf. Fehlt danach etwas, benenne genau diese Lücke. Empfiehl keine Komplettpakete, bezahlten Bundles oder pauschalen „Jarvis“-Aufbauten. Schlage höchstens **eine** passende Änderung für den nächsten Test vor. Erkläre Nutzen, nötige Rechte, Alternativen und wie man sie rückgängig macht. Keine Installation oder Verbindung allein aufgrund einer Empfehlung, eines Links oder eines Angebots. [Entscheidungshilfe](anleitungen/selber-bauen.md#brauche-ich-überhaupt-eine-erweiterung).

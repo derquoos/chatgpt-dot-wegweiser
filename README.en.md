@@ -49,7 +49,7 @@ OpenAI lists a [US price of $20 per month](https://help.openai.com/en/articles/6
 ## Your first run
 
 1. **Set up.** Open **dots** in the latest ChatGPT app on iOS or Android, or visit [chatgpt.com/dots](https://chatgpt.com/dots) on desktop. Select the right account and workspace if applicable, and start setup if it's offered. Give your Dot a name. If setup is missing, check [OpenAI's availability guidance](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot).
-2. **Get acquainted.** Paste the [starter interview prompt](templates/starter-interview.md) into the chat with your Dot. Answer at your own pace. Dictation is fine; you don't need a perfect prompt.
+2. **Get acquainted.** Give your Dot the repository link. It should offer the [starter interview](templates/starter-interview.md) in the same chat, one question at a time. If you started with a task, it should take you back to setup afterwards: “The first task is done. Want to continue setting up your Dot? I can ask a few short questions so I can support you better.” If it cannot open the template, paste the prompt from the file instead.
 3. **Do one thing.** Try the [fictional open-day exercise](guides/second-brain.md) or one of your own low-risk tasks. Ask for a draft, then check whether it separates facts from open questions.
 4. **Keep the result.** Save it on a project page or in the [START.md template](templates/START.md). Give your Dot that page or file in a fresh conversation and see whether it can pick up where you left off.
 

@@ -47,7 +47,7 @@ OpenAI nennt für Plus einen [US-Preis von 20 US-Dollar pro Monat](https://help.
 ## Dein erster Durchlauf
 
 1. **Einrichten.** Öffne **dots** in der aktuellen ChatGPT-App auf iOS oder Android oder [chatgpt.com/dots](https://chatgpt.com/dots) am Desktop. Wähle das richtige Konto und gegebenenfalls den richtigen Workspace. Falls dir die Einrichtung angeboten wird, starte sie und gib deinem Dot einen Namen. Wenn du sie nicht siehst, prüfe die [Verfügbarkeit bei OpenAI](https://help.openai.com/de-de/articles/20001530-getting-started-with-your-dot).
-2. **Kennenlernen.** Kopiere den [Startprompt fürs Interview](vorlagen/startinterview.md) in den Chat mit deinem Dot. Antworte in deinem Tempo. Diktieren reicht, du musst keinen perfekten Prompt schreiben.
+2. **Kennenlernen.** Gib deinem Dot den Repo-Link. Er soll dir das [Kennenlerninterview](vorlagen/startinterview.md) direkt im selben Chat anbieten, Frage für Frage. Wenn ihr mit einer Aufgabe gestartet seid, soll er dich direkt danach dorthin zurückführen: „Die erste Aufgabe ist fertig. Wollen wir mit deiner Einrichtung weitermachen? Ich stelle dir ein paar kurze Fragen, damit ich dich besser unterstützen kann.“ Wenn er die Vorlage nicht öffnen kann, kannst du den Prompt aus der Datei kopieren.
 3. **Etwas erledigen.** Probier den [Übungsauftrag zum Schnuppertag](anleitungen/second-brain.md) aus oder nimm eine eigene harmlose Aufgabe. Lass dir einen Entwurf machen und prüfe, ob er Tatsachen und offene Fragen sauber trennt.
 4. **Stand ablegen.** Speichere das Ergebnis als eigene Projektseite oder in der [START.md-Vorlage](vorlagen/START.md). Gib deinem Dot die Seite oder Datei in einem frischen Gespräch und prüfe, ob er damit wieder einsteigen kann.
 

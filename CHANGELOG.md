@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 4. Dezember 2026 · Klarer weiter nach der ersten Aufgabe
+
+- Die [Startkarte](START-HERE.md) macht den Übergang sichtbar: Neue Nutzer bekommen das [Kennenlerninterview](vorlagen/startinterview.md) direkt angeboten, auch wenn sie mit einer Aufgabe gestartet sind. Das Interview läuft im selben Chat und fragt nach Alltag, Beruf, Interessen und gewünschter Unterstützung. Jede Frage darf übersprungen werden.
+
 ## 4. Dezember 2026 · Ergänzung nach dem Start
 
 - Die [Startkarte](START-HERE.md) hilft dem Dot, interessierten Nutzern den freiwilligen Wochencheck vorzuschlagen. Die README erklärt, wie du den Wegweiser mit einem GitHub-Stern unterstützen kannst.

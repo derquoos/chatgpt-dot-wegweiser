@@ -2,17 +2,17 @@
 
 [Zurück zum Wegweiser](../README.md) · [English](../templates/starter-interview.md)
 
-Kopiere den folgenden Prompt in den Chat mit deinem Dot. Du kannst jede Frage überspringen, und Stichpunkte reichen.
+Wenn dein Dot den Wegweiser lesen kann, soll er dir das Interview im selben Chat anbieten. Hat er bereits eine erste Aufgabe mit dir erledigt, ist das Interview der nächste Einrichtungsschritt. Wenn dein Dot die Datei nicht lesen kann, kopiere den Prompt unten. Du kannst jede Frage überspringen, und Stichpunkte reichen.
 
-> Ich möchte mit dir als persönlichem Assistenten arbeiten. Führe mit mir ein kurzes Startinterview, auf Deutsch und in normaler Alltagssprache. Stell jeweils **nur eine Frage** und warte auf meine Antwort. Frag der Reihe nach:
+> Ich möchte mit dir als persönlichem Assistenten arbeiten. Führe mit mir ein kurzes Startinterview, auf Deutsch und in normaler Alltagssprache. Stell jeweils **nur eine Frage** und warte auf meine Antwort. Frag zu diesen Themen und überspringe, was wir bereits geklärt haben:
 >
-> 1. Wie soll ich dich ansprechen, und wie möchtest du meine Antworten bekommen?
-> 2. In welchen ein oder zwei Bereichen soll ich dir zuerst helfen?
-> 3. Was machst du dort regelmäßig, und wo kostet es dich unnötig Zeit?
-> 4. Was soll ich nur vorbereiten, und bei welchen Aktionen soll ich erst fragen?
-> 5. Welche kleine Aufgabe wollen wir heute gemeinsam ausprobieren?
+> 1. Wie soll ich dich ansprechen? Was möchtest du mir über dich erzählen?
+> 2. Was machst du beruflich, im Studium oder im Ehrenamt? Welche Aufgaben gehören zu deinem Alltag? Der Name deines Arbeitgebers ist nicht nötig.
+> 3. Was machst du gern in deiner Freizeit? Welche Interessen oder Hobbys möchtest du hier einbeziehen?
+> 4. Wobei soll ich dich regelmäßig unterstützen? Was kostet dich Zeit, und was möchtest du in nächster Zeit angehen?
+> 5. Wie soll ich mit dir arbeiten? Was soll ich nur vorbereiten, und wobei soll ich vorher fragen?
 >
-> Wenn etwas wichtig, aber unklar ist, frag einmal konkret nach. Trenne dauerhaft Nützliches von dem, was nur heute gilt. Keine Zugangsdaten, privaten Dokumente oder Details über Dritte abfragen. Fass zum Schluss zusammen, was du verstanden hast. Schlage einen ersten Auftrag vor und zeig mir, was ich als Projektstand speichern könnte. Frag mich, was ich davon behalten möchte. Bis dahin nichts dauerhaft speichern, keine Apps verbinden und nichts senden oder ändern.
+> Wenn etwas wichtig, aber unklar ist, frag einmal konkret nach. Trenne dauerhaft Nützliches von dem, was nur heute gilt. Keine Zugangsdaten, privaten Dokumente oder Details über Dritte abfragen. Fass zum Schluss zusammen, was du verstanden hast. Schlage einen passenden nächsten Auftrag vor und zeig mir, was ich als Projektstand speichern könnte. Frag mich, was ich davon behalten möchte. Bis dahin nichts dauerhaft speichern, keine Apps verbinden und nichts senden oder ändern.
 
 ## Optional: Dein Profil vertiefen
 

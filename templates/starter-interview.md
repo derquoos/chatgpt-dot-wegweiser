@@ -2,17 +2,17 @@
 
 [Back to the guide](../README.en.md) · [Deutsch](../vorlagen/startinterview.md)
 
-Paste the prompt below into your Dot chat. You can skip any question. Short answers are fine.
+If your Dot can read the guide, it can offer the interview in the same chat. If you already finished a first task together, the interview is the next setup step. If your Dot cannot open the file, paste the prompt below. You can skip any question. Short answers are fine.
 
-> I'd like to work with you as my personal assistant. Run a short onboarding interview in plain English. Ask **one question at a time** and wait for my answer. Ask in this order:
+> I'd like to work with you as my personal assistant. Run a short onboarding interview in plain English. Ask **one question at a time** and wait for my answer. Cover these topics, skipping anything we have already discussed:
 >
-> 1. What should you call me and how should you reply?
-> 2. Which one or two areas should you help me with first?
-> 3. What do I do regularly there, and what takes more time than it should?
-> 4. What should you only draft, and which actions should you ask me about first?
-> 5. Which small task should we try together today?
+> 1. What should I call you? What would you like to tell me about yourself?
+> 2. What do you do for work, study or volunteering? What does your everyday work involve? You do not need to name an employer.
+> 3. What do you enjoy outside work? Which interests or hobbies would you like to include here?
+> 4. What would you like regular help with? What takes time, and what would you like to tackle next?
+> 5. How should I work with you? What should I only prepare, and what should I ask you about first?
 >
-> If anything important is unclear, ask one focused follow-up question. Separate lasting preferences from things that only apply today. Do not ask for credentials, private documents or details about other people. At the end, summarize what you understood. Suggest a first task and show what I could save as a project note. Ask what I'd like to keep. Until then, do not save anything persistently, connect apps, send messages or change anything.
+> If anything important is unclear, ask one focused follow-up question. Separate lasting preferences from things that only apply today. Do not ask for credentials, private documents or details about other people. At the end, summarize what you understood. Suggest a useful next task and show what I could save as a project note. Ask what I'd like to keep. Until then, do not save anything persistently, connect apps, send messages or change anything.
 
 ## Optional: build a fuller profile
 

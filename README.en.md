@@ -30,6 +30,12 @@ Your Dot can be your **starting point** instead of creating a separate chat or C
 
 Your Dot can look for relevant context in past ChatGPT conversations, use relevant memories, and keep notes with you for later. That doesn't mean it automatically sees **every chat, project file, or workspace**. If an old decision matters, give it a title or keyword and ask where it found the answer. If the source isn't available, provide the page or file explicitly. [How context and memory work](https://learn.chatgpt.com/docs/dots/tasks-and-memory)
 
+## Is Plus worth trying?
+
+My recommendation: **If you're curious, try ChatGPT Plus for a month with one real task** once Dot is available on your account. You don't need to start with Pro. Pick something that comes up every week, such as turning loose notes into a plan and resuming from the same project note later. After a few weeks you'll know whether you actually use the assistant and whether it's worth the cost to you.
+
+OpenAI lists a [US price of $20 per month](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus). Check the [price and currency at checkout](https://help.openai.com/en/articles/10421635-multicurrency-billing). Dot is rolling out to Plus gradually in Germany; subscribing does not guarantee immediate access. You can read the guide without a subscription.
+
 ## Your first run
 
 1. **Set up.** Open **dots** in the latest ChatGPT app on iOS or Android, or visit [chatgpt.com/dots](https://chatgpt.com/dots) on desktop. Select the right account and workspace if applicable, and start setup if it's offered. Give your Dot a name. If setup is missing, check [OpenAI's availability guidance](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot).

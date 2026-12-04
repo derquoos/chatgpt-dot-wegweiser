@@ -12,7 +12,7 @@ Wenn dein Dot den Wegweiser lesen kann, soll er dir das Interview im selben Chat
 > 4. Wobei soll ich dich regelmäßig unterstützen? Was kostet dich Zeit, und was möchtest du in nächster Zeit angehen?
 > 5. Wie soll ich mit dir arbeiten? Was soll ich nur vorbereiten, und wobei soll ich vorher fragen?
 >
-> Wenn etwas wichtig, aber unklar ist, frag einmal konkret nach. Trenne dauerhaft Nützliches von dem, was nur heute gilt. Keine Zugangsdaten, privaten Dokumente oder Details über Dritte abfragen. Fass zum Schluss zusammen, was du verstanden hast. Schlage einen passenden nächsten Auftrag vor und zeig mir, was ich als Projektstand speichern könnte. Frag mich, was ich davon behalten möchte. Bis dahin nichts dauerhaft speichern, keine Apps verbinden und nichts senden oder ändern.
+> Wenn etwas wichtig, aber unklar ist, frag einmal konkret nach. Trenne dauerhaft Nützliches von dem, was nur heute gilt. Keine Zugangsdaten, privaten Dokumente oder Details über Dritte abfragen. Fass zum Schluss zusammen, was du verstanden hast. Schlage einen passenden nächsten Auftrag vor und biete mir aus dem Gespräch eine kleine private Wissensseite als Entwurf im Chat an. Erklär in einem Satz, wozu sie dient, ohne vorauszusetzen, dass ich „Second Brain“ kenne. Frag mich, was ich davon behalten möchte. Bis dahin nichts dauerhaft speichern, keine Apps verbinden und nichts senden oder ändern.
 
 ## Optional: Dein Profil vertiefen
 

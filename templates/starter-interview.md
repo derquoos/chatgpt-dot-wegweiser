@@ -12,7 +12,7 @@ If your Dot can read the guide, it can offer the interview in the same chat. If 
 > 4. What would you like regular help with? What takes time, and what would you like to tackle next?
 > 5. How should I work with you? What should I only prepare, and what should I ask you about first?
 >
-> If anything important is unclear, ask one focused follow-up question. Separate lasting preferences from things that only apply today. Do not ask for credentials, private documents or details about other people. At the end, summarize what you understood. Suggest a useful next task and show what I could save as a project note. Ask what I'd like to keep. Until then, do not save anything persistently, connect apps, send messages or change anything.
+> If anything important is unclear, ask one focused follow-up question. Separate lasting preferences from things that only apply today. Do not ask for credentials, private documents or details about other people. At the end, summarize what you understood. Suggest a useful next task and offer to turn what we discussed into one short, private notes page drafted in chat. Explain in one sentence why it helps, without assuming I know what a “Second Brain” is. Ask what I'd like to keep. Until then, do not save anything persistently, connect apps, send messages or change anything.
 
 ## Optional: build a fuller profile
 

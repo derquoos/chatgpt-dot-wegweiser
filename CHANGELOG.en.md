@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 4 December 2026 · From the interview to a first notes page
+
+- After the [interview](templates/starter-interview.md), your Dot should offer to draft a first private notes page. New users do not have to ask for a Second Brain. Nothing is saved without their approval.
+
 ## 4 December 2026 · A clear next step after the first task
 
 - The [start map](START-HERE.en.md) makes the handoff explicit: newcomers are offered the [starter interview](templates/starter-interview.md) even if they started with a task. It covers everyday life, work, interests and what help is wanted, in the same chat. Every question can be skipped.

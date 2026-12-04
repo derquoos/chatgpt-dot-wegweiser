@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 4. Dezember 2026 · Vom Kennenlernen zur ersten Wissensseite
+
+- Der Dot soll nach dem [Interview](vorlagen/startinterview.md) aktiv eine erste private Wissensseite als Entwurf anbieten. Anfänger müssen nicht erst nach einem Second Brain fragen. Gespeichert wird nur nach ihrer Freigabe.
+
 ## 4. Dezember 2026 · Klarer weiter nach der ersten Aufgabe
 
 - Die [Startkarte](START-HERE.md) macht den Übergang sichtbar: Neue Nutzer bekommen das [Kennenlerninterview](vorlagen/startinterview.md) direkt angeboten, auch wenn sie mit einer Aufgabe gestartet sind. Das Interview läuft im selben Chat und fragt nach Alltag, Beruf, Interessen und gewünschter Unterstützung. Jede Frage darf übersprungen werden.

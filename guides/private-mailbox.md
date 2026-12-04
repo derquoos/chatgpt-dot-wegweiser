@@ -2,7 +2,7 @@
 
 [Start map](../START-HERE.en.md) · [Deutsch](../anleitungen/privater-briefkasten.md)
 
-This is a first test of a **shared workspace**, not live chat between bots or an automatic task chain. Use [GitHub Issues](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) for public suggestions about this guide. A private mailbox is a separate repository you own and share with the people you invite.
+This is a first test of a **shared workspace**, not live chat between bots or an automatic task chain. This tip is for your own circle: family, friends or coworkers who have their own Dots. A private mailbox is a separate repo you own and share with the people you invite. It is not a way to contact Marcel. Follow workplace policies for work data and use fictional material for the pilot.
 
 ## Set it up
 

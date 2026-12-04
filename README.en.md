@@ -34,7 +34,7 @@ Your Dot can look for relevant context in past ChatGPT conversations, use releva
 
 ## What to connect
 
-Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps.
+Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps. [Try the email, calendar and Teams checks](guides/everyday-apps.md).
 
 ## Give your Dot this guide as a source
 
@@ -58,4 +58,4 @@ Ask your Dot to draft a short question using the [help template](templates/ask-m
 
 **4 December 2026 · First edition.** On 2 December, OpenAI announced a gradual rollout of Dot to Plus users aged 18 and up in the European Economic Area, including Germany. That does not mean every account has it yet. This guide makes no claim that Dot is available on Free or Go. [Official announcement](https://openai.com/de-DE/index/bringing-dots-to-more-people-in-chatgpt/) · [Dictation](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
 
-This is an independent practical guide, not an official OpenAI project. Everyday templates and examples of useful app connections will follow.
+This is an independent practical guide, not an official OpenAI project. Everyday templates, a detailed Teams workflow and more examples of useful connections will follow.

@@ -34,7 +34,7 @@ Dein Dot kann nach relevantem Kontext in früheren ChatGPT-Gesprächen suchen, p
 
 ## Was du verbinden kannst
 
-Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps.
+Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps. [Zu den Tests für E-Mail, Kalender und Teams](anleitungen/apps-im-alltag.md).
 
 ## Gib deinem Dot diesen Wegweiser als Quelle
 
@@ -58,4 +58,4 @@ Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurz
 
 **4. Dezember 2026 · Erste Ausgabe.** OpenAI hat am 2. Dezember angekündigt, Dot schrittweise für Plus-Nutzer ab 18 im Europäischen Wirtschaftsraum bereitzustellen. Das betrifft auch Deutschland; es heißt aber nicht, dass die Funktion schon in jedem Konto verfügbar ist. Für Free und Go behaupte ich keine Freischaltung. [Offizielle Ankündigung](https://openai.com/de-DE/index/bringing-dots-to-more-people-in-chatgpt/) · [Diktat](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
 
-Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt. Als Nächstes ergänze ich alltagstaugliche Vorlagen und Beispiele für sinnvolle App-Verbindungen.
+Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt. Als Nächstes ergänze ich alltagstaugliche Vorlagen, einen ausführlicheren Teams-Ablauf und weitere Beispiele für App-Verbindungen.

@@ -13,7 +13,7 @@ Wenn dein Ziel schon klar ist, nimm direkt die passende Zeile. Sonst genügt ein
 | 0 · Einrichten | Ich finde meinen Dot noch nicht. | [Erster Durchlauf](README.md#dein-erster-durchlauf): Verfügbarkeit und das richtige Konto prüfen. |
 | 1 · Kennenlernen | Der Dot ist da, kennt meine Arbeitsweise aber noch nicht. | [Startinterview](vorlagen/startinterview.md): Die Fragen können direkt im selben Chat gestellt werden, einzeln und in deinem Tempo. Du prüfst die Zusammenfassung, bevor du etwas zum Behalten auswählst. |
 | 2 · Wissen festhalten | Ich möchte Ergebnisse wiederfinden, habe aber noch keine Struktur. | [Second Brain](anleitungen/second-brain.md) und [START.md](vorlagen/START.md): Erst kurz erklären, dann eine erste Seite entwerfen. Du entscheidest, wo sie gespeichert wird. |
-| 3 · Alltag | Ich habe eine Projektseite und will damit arbeiten oder etwas verbinden. | [Wiederaufnahme](vorlagen/START.md) oder [Apps mit Bedacht anbinden](README.md#was-du-verbinden-kannst): Einen vorhandenen Stand aufnehmen oder eine konkrete Verbindung zunächst lesend testen. |
+| 3 · Alltag | Ich habe eine Projektseite und will damit arbeiten oder etwas verbinden. | [Wiederaufnahme](vorlagen/START.md) oder [E-Mail, Kalender und Teams](anleitungen/apps-im-alltag.md): Einen vorhandenen Stand aufnehmen oder eine konkrete Verbindung zunächst lesend testen. |
 | 4 · Zusammenarbeit | Meine Wissensbasis steht, und ich will mit Freunden Aufgaben übergeben. | [Privater GitHub-Briefkasten](anleitungen/privater-briefkasten.md): Aufbau und ein beaufsichtigter Test mit zwei Menschen. |
 | ↻ · Weiterlernen | Ich war schon hier und will wissen, was neu ist. | [Änderungslog](CHANGELOG.md): Datierten Eintrag lesen und die relevanten neuen Dateien öffnen. |
 

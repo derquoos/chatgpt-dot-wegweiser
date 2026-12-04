@@ -13,7 +13,7 @@ If the goal is already clear, go straight to the matching row. Otherwise one que
 | 0 · Set up | I can't find my Dot yet. | [First run](README.en.md#your-first-run): check availability and the right account. |
 | 1 · Get acquainted | My Dot is set up but doesn't know how I work. | [Starter interview](templates/starter-interview.md): your Dot can ask the questions in the same chat, one at a time. Review its summary before deciding what to keep. |
 | 2 · Keep your knowledge | I want to find my work again but don't have a structure. | [Second brain](guides/second-brain.md) and [START.md](templates/START.md): explain it briefly and draft the first page. You decide where to store it. |
-| 3 · Everyday use | I have a project page and want to work from it or connect something. | [Resume](templates/START.md) or [connect an app carefully](README.en.md#what-to-connect): resume from existing notes or test one connection with a read-only task first. |
+| 3 · Everyday use | I have a project page and want to work from it or connect something. | [Resume](templates/START.md) or [email, calendars and Teams](guides/everyday-apps.md): resume from existing notes or test one connection with a read-only task first. |
 | 4 · Collaborate | My knowledge base is working and I want to hand off tasks with friends. | [Private GitHub mailbox](guides/private-mailbox.md): set up and try a supervised test with two people. |
 | ↻ · Keep learning | I've been here before and want to know what's new. | [Changelog](CHANGELOG.en.md): read the dated entry and open the relevant new files. |
 

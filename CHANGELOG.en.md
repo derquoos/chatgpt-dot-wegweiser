@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 4 December 2026 · An example conversation for onboarding
+
+- The README and [start map](START-HERE.en.md) show how to go from a first task to the first interview question, then on to a private start page. A source note distinguishes chat context from information actually read in an app.
+
 ## 4 December 2026 · Pause today and pick up later
 
 - The [first run](README.en.md#done-for-today) explains how to pause, leave a checkpoint in chat, and request a reminder if you want one.

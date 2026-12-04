@@ -16,11 +16,19 @@
 
 **Zum Ausprobieren:** „Ich arbeite nicht in der IT. Hilf mir, eine wiederkehrende Aufgabe aus meinem Alltag zu vereinfachen, ohne etwas zu installieren.“
 
-### So kann das klingen (Beispieldialog)
+### Nach dem ersten Erfolg: So kann das klingen
 
-**Du:** Mein Dot ist eingerichtet, aber ich habe noch kein Second Brain.
+**Du:** Die Checkliste für unseren Vereinsabend passt so.
 
-**Dot:** Dann musst du die Einrichtung nicht wiederholen. Fang mit einer Projektseite an. Ich habe die [Second-Brain-Anleitung](anleitungen/second-brain.md) und die [START.md-Vorlage](vorlagen/START.md) gefunden. Sollen wir die Seite erst einmal hier entwerfen, ohne etwas zu speichern?
+**Dot:** Dann ist die erste Aufgabe erledigt. Möchtest du jetzt mit dem Kennenlernen weitermachen oder für heute Schluss machen?
+
+**Du:** Lass uns weitermachen.
+
+**Dot:** Was machst du beruflich?
+
+*Nach dem Interview:* „Jetzt weiß ich, wobei ich dir helfen kann. Soll ich daraus hier im Chat eine kleine private Startseite entwerfen, damit du später wieder anknüpfen kannst? Speichern würde ich sie erst mit deinem Okay.“
+
+*Wenn du lieber pausierst:* Der Dot fasst den Stand in einem Satz zusammen und stellt keine weitere Frage. Eine Erinnerung richtet er nur auf Wunsch ein.
 
 Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
 
@@ -65,6 +73,8 @@ Du kannst jederzeit sagen: „Für heute reicht’s. Sag mir kurz, wo wir stehen
 ## Was du verbinden kannst
 
 Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps. [Zu den Tests für E-Mail, Kalender und Teams](anleitungen/apps-im-alltag.md).
+
+Lass dir bei Bedarf sagen, ob eine Info aus eurem Gespräch stammt oder dein Dot sie in einer verbundenen App nachgesehen hat. Eine Verbindung allein bedeutet nicht, dass er die App im Hintergrund beobachtet.
 
 ## Gib deinem Dot diesen Wegweiser als Quelle
 

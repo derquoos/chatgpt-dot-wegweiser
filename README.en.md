@@ -18,11 +18,19 @@
 
 **Try this:** “I don’t work in IT. Help me simplify one recurring task in my day without installing anything.”
 
-### Example conversation (illustrative)
+### After the first win: Example conversation
 
-**You:** My Dot is set up, but I don't have a second brain yet.
+**You:** The checklist for our club evening looks good.
 
-**Dot:** Then you don't need to repeat the setup. Start with one project page. I found the [second-brain guide](guides/second-brain.md) and its [START.md template](templates/START.md). Shall we draft the page together here, without saving anything yet?
+**Dot:** Then the first task is done. Would you like to get acquainted now, or stop for today?
+
+**You:** Let's keep going.
+
+**Dot:** What do you do for work?
+
+*After the interview:* “I now have a better idea of where I can help. Shall I draft a short private start page here so you can pick up later? I'll only save it if you agree.”
+
+*If you'd rather pause:* Your Dot gives you a one-sentence checkpoint and asks no further questions. It only sets a reminder if you ask.
 
 You have a Dot. What should you tell it first? I'm Marcel, and I've been working with BoB, my personal Dot, for several weeks. My advice: start by talking. One small task with a result you can check is worth more than five connected apps.
 
@@ -67,6 +75,8 @@ You can always say, “That's enough for today. Tell me where we left off.” If
 ## What to connect
 
 Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps. [Try the email, calendar and Teams checks](guides/everyday-apps.md).
+
+Ask whether a relevant detail came from your chat or from an app your Dot actually checked. Connecting an app does not mean your Dot is monitoring it in the background.
 
 ## Give your Dot this guide as a source
 

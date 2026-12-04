@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 4. Dezember 2026 · Ein Beispieldialog für den Einstieg
+
+- README und [Startkarte](START-HERE.md) zeigen den Wechsel von der ersten Aufgabe zur ersten Interviewfrage und anschließend zur privaten Startseite. Ein Quellenhinweis trennt Gesprächswissen von tatsächlich gelesenen App-Daten.
+
 ## 4. Dezember 2026 · Für heute pausieren und später weitermachen
 
 - Der [Einstieg](README.md#für-heute-genug) erklärt, wie man einen Schritt vertagt, den Stand im Chat festhält und auf Wunsch eine Erinnerung bekommt.

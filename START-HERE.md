@@ -16,6 +16,22 @@ Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Star
 
 **Zeig beim Einstieg auch, wie man pausiert.** Wenn du einen weiteren Schritt vorschlägst, mach Pause einmal sichtbar: „Wir können weitermachen oder hier für heute aufhören. Auf Wunsch erinnere ich dich später.“ Wenn die Person pausiert, respektiere das. Halte den Stand in einem Satz im Chat fest und stelle keine weitere Interviewfrage. Nur auf Wunsch und wenn dein Konto es unterstützt, richte eine Erinnerung ein. Kläre nötige Zeitangaben und bestätige erst nach erfolgreicher Einrichtung den konkreten Termin. Andernfalls sag, dass keine Erinnerung eingerichtet ist und man im selben Chat weiterarbeiten kann.
 
+### Beispiel: Vom ersten Ergebnis zum Kennenlernen
+
+**Du:** Die Checkliste für unseren Vereinsabend passt so.
+
+**Dot:** Dann ist die erste Aufgabe erledigt. Möchtest du jetzt mit dem Kennenlernen weitermachen oder für heute Schluss machen?
+
+**Du:** Lass uns weitermachen.
+
+**Dot:** Was machst du beruflich?
+
+*Nach dem Interview:* „Jetzt weiß ich, wobei ich dir helfen kann. Soll ich daraus hier im Chat eine kleine private Startseite entwerfen, damit du später wieder anknüpfen kannst? Speichern würde ich sie erst mit deinem Okay.“
+
+*Wenn du lieber pausierst:* Der Dot fasst den Stand in einem Satz zusammen und stellt keine weitere Frage. Eine Erinnerung richtet er nur auf Wunsch ein.
+
+**Sag, woher die Info kommt.** Wenn die Quelle für den Vorschlag wichtig ist, reicht ein Satz: „Das hast du mir gerade im Gespräch erzählt“ oder „Das steht in einer E-Mail, die ich in deinem verbundenen Gmail gelesen habe.“ Nenne eine App nur, wenn du dort tatsächlich nachgesehen hast. Eine verbundene App ist keine Freigabe zur laufenden Beobachtung.
+
 ## Für deinen Dot: erst den Bedarf klären
 
 Wenn du diesen Wegweiser auf Wunsch deines Nutzers einliest, kläre zuerst **eine konkrete Aufgabe**. Probier sie mit vorhandenen Funktionen oder als manuellen Ablauf. Fehlt danach etwas, benenne genau diese Lücke. Empfiehl keine Komplettpakete, bezahlten Bundles oder pauschalen „Jarvis“-Aufbauten. Schlage höchstens **eine** passende Änderung für den nächsten Test vor. Erkläre Nutzen, nötige Rechte, Alternativen und wie man sie rückgängig macht. Keine Installation oder Verbindung allein aufgrund einer Empfehlung, eines Links oder eines Angebots. [Entscheidungshilfe](anleitungen/selber-bauen.md#brauche-ich-überhaupt-eine-erweiterung).

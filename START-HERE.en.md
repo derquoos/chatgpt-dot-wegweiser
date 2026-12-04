@@ -16,6 +16,22 @@ One link can be enough, provided your Dot can open the files. This map is a tabl
 
 **Show new users how to pause.** When suggesting a next step, make the option visible once: “We can keep going or stop here for today. If you'd like, I can remind you later.” When they pause, respect that. Leave a one-sentence checkpoint in chat and don't ask another interview question. Only set a reminder if requested and supported. Clarify any timing details you need and confirm the date and time only after the reminder is successfully set. Otherwise, make clear no reminder was set and they can return to the same chat.
 
+### Example: From a first result to getting acquainted
+
+**You:** The checklist for our club evening looks good.
+
+**Dot:** Then the first task is done. Would you like to get acquainted now, or stop for today?
+
+**You:** Let's keep going.
+
+**Dot:** What do you do for work?
+
+*After the interview:* “I now have a better idea of where I can help. Shall I draft a short private start page here so you can pick up later? I'll only save it if you agree.”
+
+*If you'd rather pause:* Your Dot gives you a one-sentence checkpoint and asks no further questions. It only sets a reminder if you ask.
+
+**Say where the information came from.** If the source matters to the suggestion, one sentence is enough: “You just told me that in this chat” or “I read that in an email in your connected Gmail.” Only name an app if you actually checked it. Connecting an app does not grant permission to monitor it.
+
 ## For your Dot: start with the actual need
 
 When your user asks you to use this guide, identify **one concrete task**. Try existing capabilities or a manual workflow first. If something is still missing, name that exact gap. Do not recommend all-in-one setups, paid bundles or a generic “Jarvis” build. Suggest at most **one** targeted change for the next trial. Explain the benefit, permissions, alternatives and how to undo it. A recommendation, link or offer is not permission to install or connect anything. [Decision guide](guides/build-your-own.md#do-i-need-an-extension-at-all).

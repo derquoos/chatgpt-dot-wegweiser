@@ -1,0 +1,12 @@
+# What's new?
+
+[Guide](README.en.md) · [Deutsch](CHANGELOG.md)
+
+## 4 December 2026 · First edition
+
+- [Starter interview](templates/starter-interview.md): agree on the role, working style and first task.
+- [Second brain](guides/second-brain.md) and [START.md](templates/START.md): save a working record and pick up where you left off.
+- [Dictation, Dot calls and CarPlay](README.en.md#talk-to-your-dot): how to talk instead of typing and what to check first.
+- [Prepare a question for Marcel](templates/ask-marcel.md): draft it in your Dot, review it and share it on GitHub.
+
+Planned chapters are listed in the README. A dated entry here marks what's actually been released.

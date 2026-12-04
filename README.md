@@ -30,6 +30,20 @@ Dein Dot kann nach relevantem Kontext in früheren ChatGPT-Gesprächen suchen, p
 
 Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps.
 
+## Gib deinem Dot diesen Wegweiser als Quelle
+
+Kopiere den [Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) in deinen Dot-Chat. Wenn dein Dot den Link öffnen kann, kann er dir die passenden Kapitel heraussuchen. Du musst nicht jede Datei einzeln hochladen. Für Inhalte, die dein Dot nicht öffnen kann, kopiere den relevanten Abschnitt oder gib ihm die Markdown-Datei.
+
+**Prompt für den ersten Besuch:**
+
+> Nutze https://github.com/derquoos/chatgpt-dot-wegweiser als Nachschlagequelle. Lies die README und die für mein Ziel passende Vorlage. Sag mir, womit ich auf meinem aktuellen Stand anfangen sollte, und verlinke die genaue Datei. Unterscheide, was du gelesen hast, von deiner Empfehlung. Führe keine Aktionen aus. Wenn du eine Datei nicht öffnen kannst, sag mir welche.
+
+**Prompt für später:**
+
+> Schau in Marcels Dot-Wegweiser, was seit meinem letzten Besuch neu ist. Lies zuerst CHANGELOG.md und öffne dann nur die verlinkten Dateien, die für mich relevant sind. Nenne Datum, Änderung und direkten Link. Trenne verfügbare Neuerungen von geplanten. Wenn du meinen letzten Besuch nicht kennst, nimm den jüngsten datierten Eintrag und sag es dazu.
+
+Ein Link im Chat ist keine laufende Synchronisierung. Lass den Dot die Quelle erneut öffnen, wenn du nach Neuem fragst. Im [Änderungslog](CHANGELOG.md) steht, was tatsächlich hinzugekommen ist.
+
 ## Du hängst fest?
 
 Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurze Frage für mich vorbereiten. Prüfe den Entwurf und stell ihn dann als [GitHub-Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) ein. Nach Veröffentlichung des Repos sind Issues und Antworten öffentlich. Bitte keine sensiblen Details; für ein privates Anliegen gibt es [LinkedIn](https://www.linkedin.com/in/marcel-quoos-3bb89b13/). Es ist kein automatischer Kontakt zwischen deinem Dot und BoB.

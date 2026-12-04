@@ -30,6 +30,20 @@ Your Dot can look for relevant context in past ChatGPT conversations, use releva
 
 Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps.
 
+## Give your Dot this guide as a source
+
+Paste the [repository link](https://github.com/derquoos/chatgpt-dot-wegweiser) into your Dot chat. If your Dot can open the link, it can find the relevant chapters. You don't need to upload each file. If it can't open something, paste the relevant section or attach the Markdown file.
+
+**Prompt for the first visit:**
+
+> Use https://github.com/derquoos/chatgpt-dot-wegweiser as a reference. Read README.en.md and the template that fits my goal. Tell me where to start from my current situation and link the exact file. Separate what you've read from your recommendation. Do not take any actions. If you can't open a file, tell me which one.
+
+**Prompt for later:**
+
+> Check Marcel's Dot guide for what's new since my last visit. Start with CHANGELOG.en.md, then open only the linked files that are relevant to me. Give the date, the change, and a direct link. Separate what's available from what's planned. If you don't know when I last checked, use the most recent dated entry and say so.
+
+Pasting the link doesn't set up continuous sync. Ask your Dot to reopen it when you want updates. The [changelog](CHANGELOG.en.md) tracks what has actually been added.
+
 ## Stuck?
 
 Ask your Dot to draft a short question using the [help template](templates/ask-marcel.md). Review it, then open a [GitHub issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues). Once the repository is public, issues and replies are public as well. Leave out sensitive details; for a private question, use [LinkedIn](https://www.linkedin.com/in/marcel-quoos-3bb89b13/). This does not automatically connect your Dot to BoB.

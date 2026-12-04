@@ -14,6 +14,8 @@
 
 **New to Dot?** [Set it up and try it](#your-first-run). **Already set up?** [Jump to the stage that fits](START-HERE.en.md). **Experienced?** [Review the mailbox pilot](guides/private-mailbox.md), [check app limits](guides/everyday-apps.md) or suggest a missing use case in an [issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).
 
+**No tech project needed:** Childcare, tax practice, banking, trades or volunteering: [find a first trial for your everyday work](guides/use-cases.md).
+
 ### Example conversation (illustrative)
 
 **You:** My Dot is set up, but I don't have a second brain yet.
@@ -88,10 +90,14 @@ This is an independent practical guide, not an official OpenAI project.
 
 The [learning guide](guides/learning.md) shows how AI can help explain and practise a topic. It distinguishes adult-led learning, ChatGPT for teens and Dot for adults. [Parents get a prompt for explaining without giving answers away](guides/learning.md#for-parents-help-without-giving-the-answer-away). The examples also work in regular chat; there is no Dot subscription for children.
 
-## First workshop example
+## Tasks in everyday life
 
-The [Python folder check](beispiele/python-ordnercheck/README.en.md) detects new Markdown filenames in a demo folder you select. Run it manually to start. Without `--save` it writes nothing, and it sends nothing. This is a safe first look at a future background job without installing one.
+From a [daily log to a time-limited hourly watch](guides/tasks-and-routines.md): define when your Dot should act, when it should stay quiet, and how to stop.
+
+## Build your own instead of installing blindly
+
+We offer [guides, build briefs and checks](guides/build-your-own.md), not ready-made hooks, plugins, skills or executable downloads. Start with your Dot. If you need code later, use Codex or Claude Code to build for your own needs and review it with test data. The [Python folder check](beispiele/python-ordnercheck/README.en.md) is an optional design exercise.
 
 ## What's next?
 
-Planned: everyday routines, email and calendars, Teams, a second brain across projects, and handoffs between assistants. Later: expand the **Codex and Python pilot** into a guided background job, plus research, second opinions, tools built on fictional data, and creative publication. [See the full roadmap](ROADMAP.en.md). Finished additions go in the changelog.
+Future examples will go deeper into email, calendars, Teams, handoffs and building a small background task you can verify. The [roadmap](ROADMAP.en.md) lists what's planned; available additions appear in the changelog.

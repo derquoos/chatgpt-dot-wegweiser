@@ -6,13 +6,13 @@ These are **planned** practical examples, not finished features or promises for 
 
 | Planned chapter | What you should be able to try |
 | --- | --- |
-| Everyday use | A morning brief, daily review, grouped tasks, useful reminders and bounded background checks. |
+| Everyday use | [Tasks and routines](guides/tasks-and-routines.md) is the starting point. Further examples will cover morning briefings and other verifiable everyday workflows. |
 | More on email and calendars | Distinguish reading, drafting, approval and sending. Prepare for calendar events and find conflicts without changing anything by default. |
 | Teams in practice | Read one authorized chat or channel, show sources and draft replies. Check what your account permits and what needs approval. |
 | A second brain across projects | Separate your inbox, active projects, reference material, sources and decisions. Continue from a project page or a Markdown folder without duplicating context. |
 | Voice and conversation notes | Turn your dictated ideas or authorized notes into actions and decisions, and check names, commitments and open items against the source. |
 | Collaboration and handoffs | Build on private mailboxes, make ownership and outcomes clear and review handoffs before another Dot or tool acts. |
-| Codex and Python in the background | The [manual folder check](beispiele/python-ordnercheck/README.en.md) is already available. A follow-up pilot will add a schedule and compare a local schedule on a running computer with a cloud task that doesn't rely on local files. Include a dry run, a log, and a way to turn it off. Reading the guide does not set anything up. |
+| Codex and Python in the background | The [folder check build brief](beispiele/python-ordnercheck/README.en.md) is already available. A follow-up will help you design your own background job: local or cloud, dry run, logging and an off switch. No ready-made hooks or plugins. |
 | Research, second opinions and model choice | Verify a claim against sources, ask a second AI for counterarguments, and explain when a different model actually helps. |
 | Tools, data and understandable reports | Build a small tool or dashboard from fictional data, check the numbers and explain what they can and cannot tell you. |
 | Creative projects and publication | Develop an idea into a series or a post: draft, visual style, format and a human review before publishing. |

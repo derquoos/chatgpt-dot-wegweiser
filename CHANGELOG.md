@@ -11,7 +11,10 @@
 - [Diktat, Dot-Anrufe und CarPlay](README.md#sprecht-miteinander): wie du sprichst statt tippst und worauf du achtest.
 - [Apps im Alltag](anleitungen/apps-im-alltag.md): Kalender lesen, Mail vorbereiten, bewusstes Senden und ein erster Teams-Lesetest.
 - [Wochencheck](vorlagen/wochencheck.md): auf Wunsch nur über relevante neue Dateien informieren lassen.
-- [Python-Ordnercheck](beispiele/python-ordnercheck/README.md): ein getestetes Beispiel zum manuellen Ausprobieren ohne Datenversand.
+- [Praxisfälle](anleitungen/praxisfaelle.md) und vertieftes [Startinterview](vorlagen/startinterview.md) für unterschiedliche Berufe und Lebensbereiche.
+- [Second Brain](anleitungen/second-brain.md) mit Eingangssichtung, Tageslog und Projektabschluss.
+- [Aufgaben und Routinen](anleitungen/aufgaben-und-routinen.md): tägliche und befristet stündliche Aufgaben als Beispiele.
+- [Selber bauen](anleitungen/selber-bauen.md) und [Python-Ordnercheck](beispiele/python-ordnercheck/README.md) als Bauauftrag ohne fertiges Skript.
 - [Lernbereich](anleitungen/lernen.md): Übungen für Schule und Studium mit einem altersgerechten Einstieg.
 - [Hilfe für Marcel vorbereiten](vorlagen/hilfe-fuer-marcel.md): Frage im eigenen Dot entwerfen, prüfen und über GitHub teilen.
 

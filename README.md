@@ -12,6 +12,8 @@
 
 **Neu bei Dot?** [Einrichten und ausprobieren](#dein-erster-durchlauf). **Schon eingerichtet?** [Zum passenden Schritt springen](START-HERE.md). **Schon tief drin?** [Briefkasten-Pilot prüfen](anleitungen/privater-briefkasten.md), [App-Grenzen nachschlagen](anleitungen/apps-im-alltag.md) oder einen fehlenden Praxisfall als [Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) vorschlagen.
 
+**Kein Technikprojekt nötig:** Ob Kita, Steuerkanzlei, Bank, Handwerk oder Ehrenamt: [Finde einen ersten Versuch für deinen Alltag](anleitungen/praxisfaelle.md).
+
 ### So kann das klingen (Beispieldialog)
 
 **Du:** Mein Dot ist eingerichtet, aber ich habe noch kein Second Brain.
@@ -86,10 +88,14 @@ Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt.
 
 Der [Lernbereich](anleitungen/lernen.md) zeigt, wie KI beim Verstehen und Üben helfen kann. Er unterscheidet den Einstieg mit einem Erwachsenen, ChatGPT für Jugendliche und Dot für Erwachsene. [Für Eltern gibt es einen Prompt zum Erklären statt Vorsagen](anleitungen/lernen.md#für-eltern-helfen-ohne-die-antwort-vorzugeben). Die Beispiele funktionieren auch im normalen Chat; für Kinder ist kein Dot-Abo vorgesehen.
 
-## Erstes Werkstattbeispiel
+## Aufgaben im Alltag
 
-Der [Python-Ordnercheck](beispiele/python-ordnercheck/README.md) erkennt in einem selbst gewählten Demo-Ordner neue Markdown-Dateinamen. Du startest ihn einmal von Hand. Ohne `--save` schreibt er nichts, und er versendet nichts. So kannst du lernen, wie aus einer kleinen Aufgabe später ein Hintergrundjob wird, ohne jetzt einen zu installieren.
+Vom [Tageslog bis zum befristeten Stundencheck](anleitungen/aufgaben-und-routinen.md): Was soll der Dot wann tun, wann soll er schweigen und wie hörst du wieder auf?
+
+## Selber bauen, statt blind installieren
+
+Wir liefern [Anleitungen, Bauaufträge und Prüffragen](anleitungen/selber-bauen.md), keine fertigen Hooks, Plugins, Skills oder ausführbaren Downloads. Du kannst direkt mit deinem Dot anfangen. Wenn du später Code brauchst, entwickelst du mit Codex oder Claude Code eine eigene Lösung und prüfst sie mit Testdaten. Der [Python-Ordnercheck](beispiele/python-ordnercheck/README.md) ist eine optionale Übung dafür.
 
 ## Was kommt noch?
 
-Geplant sind Alltagsroutinen, E-Mail und Kalender, Teams, ein Second Brain für mehrere Projekte und Übergaben zwischen Assistenten. Später bauen wir den **Codex-und-Python-Pilot** zu einem angeleiteten Hintergrundjob aus. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.
+Geplant sind vertiefte Praxisbeispiele für E-Mail, Kalender, Teams und Übergaben zwischen Assistenten. Später zeigen wir, wie du einen eigenen kleinen Hintergrundjob planst und überprüfst. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.

@@ -11,7 +11,10 @@
 - [Dictation, Dot calls and CarPlay](README.en.md#talk-to-your-dot): how to talk instead of typing and what to check first.
 - [Everyday apps](guides/everyday-apps.md): read a calendar, draft email, check send permissions and try a first Teams read.
 - [Weekly check](templates/weekly-check.md): optionally hear only about relevant new material.
-- [Python folder check](beispiele/python-ordnercheck/README.en.md): a tested, manual demo that sends no data.
+- [Everyday use cases](guides/use-cases.md) and an expanded [starter interview](templates/starter-interview.md) for different jobs and interests.
+- [Second brain](guides/second-brain.md) with inbox review, daily logs and project closeouts.
+- [Tasks and routines](guides/tasks-and-routines.md): daily and time-limited hourly examples.
+- [Build your own](guides/build-your-own.md) and a [Python folder check](beispiele/python-ordnercheck/README.en.md) brief with no ready-made script.
 - [Learning guide](guides/learning.md): school and university exercises with age-appropriate starting points.
 - [Prepare a question for Marcel](templates/ask-marcel.md): draft it in your Dot, review it and share it on GitHub.
 

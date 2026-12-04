@@ -6,6 +6,14 @@
 
 Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
 
+## Aus Neugier wird ein Projekt
+
+Du musst noch nicht wissen, was du mit KI machen willst. Fang mit etwas aus deinem Alltag an, das du schon kennst. Wenn dein Dot dir zum ersten Mal hilft, daraus etwas Greifbares zu machen, kommen die nächsten Ideen oft von selbst.
+
+Aus diesem Wegweiser soll ein **großes, gemeinsames Wissensarchiv für ChatGPT Dot** werden. Nicht nur mit meinen Beispielen, sondern mit euren: Was hat euch überrascht? Welche Vorlage fehlt? Wo hat euer Dot etwas gut gelöst? Ein kleiner Tipp, ein nachvollziehbarer Ablauf oder eine Korrektur hilft genauso wie ein ganzes Kapitel. **Mitmachen ist ausdrücklich erwünscht, auch beim ersten Versuch.**
+
+**Ein Einstieg für deinen Dot:** Die [Startkarte](START-HERE.md) hilft ihm, dir den passenden nächsten Schritt vorzuschlagen. Wenn euch beim Arbeiten etwas Nützliches auffällt, kann er dir anbieten, daraus [eine Idee für GitHub Issues](vorlagen/hilfe-fuer-marcel.md#gute-idee-dein-dot-kann-den-vorschlag-vorbereiten) zu machen. Du prüfst, was öffentlich wird. So lernen wir mit unseren Dots und voneinander.
+
 **Neu bei Dot?** [Einrichten und ausprobieren](#dein-erster-durchlauf). **Schon eingerichtet?** [Zum passenden Schritt springen](START-HERE.md). **Schon tief drin?** [Briefkasten-Pilot prüfen](anleitungen/privater-briefkasten.md), [App-Grenzen nachschlagen](anleitungen/apps-im-alltag.md) oder einen fehlenden Praxisfall als [Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) vorschlagen.
 
 ## Schnellstart: Gib deinem Dot den Link

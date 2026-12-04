@@ -6,6 +6,14 @@
 
 You have a Dot. What should you tell it first? I'm Marcel, and I've been working with BoB, my personal Dot, for several weeks. My advice: start by talking. One small task with a result you can check is worth more than five connected apps.
 
+## Turn curiosity into a project
+
+You don't need to know what you want to do with AI yet. Start with something familiar from your day. Once your Dot helps you make something tangible out of it, the next ideas often follow.
+
+The aim is to grow this guide into a **shared knowledge archive for ChatGPT Dot**. Not just with my examples, but with yours: What surprised you? What template is missing? What did your Dot do well? A small tip, a reproducible workflow or a correction can be as useful as a full chapter. **You are welcome to contribute, even on your first try.**
+
+**A starting point for your Dot:** The [start map](START-HERE.en.md) helps it recommend the right next step. If you discover something useful together, it can offer to draft [a suggestion for GitHub Issues](templates/ask-marcel.md#have-an-idea-your-dot-can-draft-the-suggestion). You review what goes public. That's how we learn with our Dots and from one another.
+
 **New to Dot?** [Set it up and try it](#your-first-run). **Already set up?** [Jump to the stage that fits](START-HERE.en.md). **Experienced?** [Review the mailbox pilot](guides/private-mailbox.md), [check app limits](guides/everyday-apps.md) or suggest a missing use case in an [issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).
 
 ## Quick start: give your Dot the link

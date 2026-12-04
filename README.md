@@ -51,6 +51,10 @@ OpenAI nennt für Plus einen [US-Preis von 20 US-Dollar pro Monat](https://help.
 3. **Etwas erledigen.** Probier den [Übungsauftrag zum Schnuppertag](anleitungen/second-brain.md) aus oder nimm eine eigene harmlose Aufgabe. Lass dir einen Entwurf machen und prüfe, ob er Tatsachen und offene Fragen sauber trennt.
 4. **Eine erste Wissensseite entwerfen.** Dein Dot soll dir nach dem Kennenlernen von sich aus zeigen, was sich als kurze, private Seite festhalten lässt. Das ist der erste Schritt zum [Second Brain](anleitungen/second-brain.md): ein Ort für Dinge, die du wiederfinden möchtest. Schau den Entwurf an und entscheide, was bleiben und wo es gespeichert werden darf. Eine Seite reicht; Ordner, Apps und Automationen können warten.
 
+### Für heute genug?
+
+Du kannst jederzeit sagen: „Für heute reicht’s. Sag mir kurz, wo wir stehen.“ Wenn du lieber einen Anstoß willst: „Erinnere mich am Sonntag daran, hier weiterzumachen.“ Eine Erinnerung ist freiwillig. Lass dir Datum und Uhrzeit bestätigen; ohne bestätigte Erinnerung kannst du später im selben Chat anknüpfen. [Mehr zu Erinnerungen](anleitungen/aufgaben-und-routinen.md).
+
 ## Sprecht miteinander
 
 - **Diktat:** Sprich deine Gedanken ein. Lies den erkannten Text vor dem Senden, besonders bei Namen, Zahlen und Terminen.

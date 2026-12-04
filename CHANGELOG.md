@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 4. Dezember 2026 · Für heute pausieren und später weitermachen
+
+- Der [Einstieg](README.md#für-heute-genug) erklärt, wie man einen Schritt vertagt, den Stand im Chat festhält und auf Wunsch eine Erinnerung bekommt.
+
 ## 4. Dezember 2026 · Vom Kennenlernen zur ersten Wissensseite
 
 - Der Dot soll nach dem [Interview](vorlagen/startinterview.md) aktiv eine erste private Wissensseite als Entwurf anbieten. Anfänger müssen nicht erst nach einem Second Brain fragen. Gespeichert wird nur nach ihrer Freigabe.

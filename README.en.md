@@ -53,6 +53,10 @@ OpenAI lists a [US price of $20 per month](https://help.openai.com/en/articles/6
 3. **Do one thing.** Try the [fictional open-day exercise](guides/second-brain.md) or one of your own low-risk tasks. Ask for a draft, then check whether it separates facts from open questions.
 4. **Draft a first notes page.** After getting acquainted, your Dot should show you what could go on a short, private page without waiting for you to ask. That's the first step towards a [Second Brain](guides/second-brain.md): a place for things you want to find again. Review the draft and decide what to keep and where it may be saved. One page is enough; folders, apps and automations can wait.
 
+### Done for today?
+
+You can always say, “That's enough for today. Tell me where we left off.” If you'd like a nudge, try, “Remind me on Sunday to pick this up.” A reminder is optional. Ask your Dot to confirm the date and time; without a confirmed reminder, you can still come back to the same chat whenever you're ready. [More about reminders](guides/tasks-and-routines.md).
+
 ## Talk to your Dot
 
 - **Dictation:** Speak your thoughts. Review the transcribed text before sending, especially names, numbers and dates.

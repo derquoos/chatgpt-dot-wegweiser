@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 4 December 2026 · Pause today and pick up later
+
+- The [first run](README.en.md#done-for-today) explains how to pause, leave a checkpoint in chat, and request a reminder if you want one.
+
 ## 4 December 2026 · From the interview to a first notes page
 
 - After the [interview](templates/starter-interview.md), your Dot should offer to draft a first private notes page. New users do not have to ask for a Second Brain. Nothing is saved without their approval.

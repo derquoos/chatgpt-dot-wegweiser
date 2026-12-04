@@ -32,7 +32,7 @@ Your Dot can look for relevant context in past ChatGPT conversations, use releva
 
 ## Is Plus worth trying?
 
-My recommendation: **If you're curious, try ChatGPT Plus for a month with one real task** once Dot is available on your account. You don't need to start with Pro. Pick something that comes up every week, such as turning loose notes into a plan and resuming from the same project note later. After a few weeks you'll know whether you actually use the assistant and whether it's worth the cost to you.
+With Dot rolling out to Plus, getting started with AI feels more approachable to me than ever. My recommendation for adults: **If you're curious, try ChatGPT Plus for a month with one real task** once Dot is available on your account. You don't need to start with Pro. Pick something that comes up every week, such as turning loose notes into a plan and resuming from the same project note later. After a few weeks you'll know whether you actually use the assistant and whether it's worth the cost to you.
 
 OpenAI lists a [US price of $20 per month](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus). Check the [price and currency at checkout](https://help.openai.com/en/articles/10421635-multicurrency-billing). Dot is rolling out to Plus gradually in Germany; subscribing does not guarantee immediate access. You can read the guide without a subscription.
 
@@ -77,6 +77,10 @@ Ask your Dot to draft a question or suggestion using the [help template](templat
 **4 December 2026 · First edition.** On 2 December, OpenAI announced a gradual rollout of Dot to Plus users aged 18 and up in the European Economic Area, including Germany. That does not mean every account has it yet. This guide makes no claim that Dot is available on Free or Go. [Official announcement](https://openai.com/de-DE/index/bringing-dots-to-more-people-in-chatgpt/) · [Dictation](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
 
 This is an independent practical guide, not an official OpenAI project.
+
+## Learning in school and university
+
+The [learning guide](guides/learning.md) shows how AI can help explain and practise a topic. It distinguishes adult-led learning, ChatGPT for teens and Dot for adults. The examples also work in regular chat; there is no Dot subscription for children.
 
 ## First workshop example
 

@@ -12,6 +12,7 @@
 - [Everyday apps](guides/everyday-apps.md): read a calendar, draft email, check send permissions and try a first Teams read.
 - [Weekly check](templates/weekly-check.md): optionally hear only about relevant new material.
 - [Python folder check](beispiele/python-ordnercheck/README.en.md): a tested, manual demo that sends no data.
+- [Learning guide](guides/learning.md): school and university exercises with age-appropriate starting points.
 - [Prepare a question for Marcel](templates/ask-marcel.md): draft it in your Dot, review it and share it on GitHub.
 
 Planned chapters are listed in the README. A dated entry here marks what's actually been released.

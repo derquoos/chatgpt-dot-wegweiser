@@ -12,6 +12,7 @@
 - [Apps im Alltag](anleitungen/apps-im-alltag.md): Kalender lesen, Mail vorbereiten, bewusstes Senden und ein erster Teams-Lesetest.
 - [Wochencheck](vorlagen/wochencheck.md): auf Wunsch nur über relevante neue Dateien informieren lassen.
 - [Python-Ordnercheck](beispiele/python-ordnercheck/README.md): ein getestetes Beispiel zum manuellen Ausprobieren ohne Datenversand.
+- [Lernbereich](anleitungen/lernen.md): Übungen für Schule und Studium mit einem altersgerechten Einstieg.
 - [Hilfe für Marcel vorbereiten](vorlagen/hilfe-fuer-marcel.md): Frage im eigenen Dot entwerfen, prüfen und über GitHub teilen.
 
 Geplante Kapitel stehen in der README. Sie gelten erst nach einem datierten Eintrag hier als erschienen.

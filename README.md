@@ -32,7 +32,7 @@ Dein Dot kann nach relevantem Kontext in früheren ChatGPT-Gesprächen suchen, p
 
 ## Lohnt sich Plus fürs Ausprobieren?
 
-Meine Empfehlung: **Wenn du neugierig bist, probier ChatGPT Plus einen Monat mit einer echten Aufgabe aus**, sobald der Dot für dein Konto verfügbar ist. Für diesen Einstieg musst du nicht gleich Pro buchen. Nimm eine Sache, die jede Woche wiederkommt: etwa aus losen Notizen einen Plan machen und beim nächsten Mal am selben Projektstand weitermachen. Dann weißt du nach ein paar Wochen, ob du den Assistenten tatsächlich nutzt und ob dir das Abo den Preis wert ist.
+Seit Dot auch für Plus ausgerollt wird, war der KI-Einstieg für mich noch nie so niedrigschwellig. Meine Empfehlung für Erwachsene: **Wenn du neugierig bist, probier ChatGPT Plus einen Monat mit einer echten Aufgabe aus**, sobald der Dot für dein Konto verfügbar ist. Für diesen Einstieg musst du nicht gleich Pro buchen. Nimm eine Sache, die jede Woche wiederkommt: etwa aus losen Notizen einen Plan machen und beim nächsten Mal am selben Projektstand weitermachen. Dann weißt du nach ein paar Wochen, ob du den Assistenten tatsächlich nutzt und ob dir das Abo den Preis wert ist.
 
 OpenAI nennt für Plus einen [US-Preis von 20 US-Dollar pro Monat](https://help.openai.com/de-de/articles/6950777-was-ist-chatgpt-plus). Der für dich gültige Eurobetrag steht beim [Abschluss](https://help.openai.com/de-de/articles/10421635-multicurrency-billing). Plus wird für Dot in Deutschland schrittweise freigeschaltet; ein Abo allein ist keine Zusage, dass der Dot sofort erscheint. Den Wegweiser kannst du auch ohne Abo lesen.
 
@@ -77,6 +77,10 @@ Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurz
 **4. Dezember 2026 · Erste Ausgabe.** OpenAI hat am 2. Dezember angekündigt, Dot schrittweise für Plus-Nutzer ab 18 im Europäischen Wirtschaftsraum bereitzustellen. Das betrifft auch Deutschland; es heißt aber nicht, dass die Funktion schon in jedem Konto verfügbar ist. Für Free und Go behaupte ich keine Freischaltung. [Offizielle Ankündigung](https://openai.com/de-DE/index/bringing-dots-to-more-people-in-chatgpt/) · [Diktat](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
 
 Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt.
+
+## Lernen in Schule und Studium
+
+Der [Lernbereich](anleitungen/lernen.md) zeigt, wie KI beim Verstehen und Üben helfen kann. Er unterscheidet den Einstieg mit einem Erwachsenen, ChatGPT für Jugendliche und Dot für Erwachsene. Die Beispiele funktionieren auch im normalen Chat; für Kinder ist kein Dot-Abo vorgesehen.
 
 ## Erstes Werkstattbeispiel
 

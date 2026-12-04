@@ -1,2 +1,41 @@
-# chatgpt-dot-wegweiser
-ChatGPT Dot einrichten, ausprobieren und ein Second Brain aufbauen. Praxisguide und Vorlagen auf Deutsch und Englisch.
+# ChatGPT Dot – der Wegweiser
+
+[Deutsch](README.md) · [English](README.en.md)
+
+![ChatGPT Dot Wegweiser: vom ersten Gespräch zur eigenen Wissensbasis](assets/titelbild.svg)
+
+Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
+
+## Was einen Dot ausmacht
+
+Du kannst deinen Dot als **festen Einstieg** benutzen, statt für jede Frage einen neuen Chat oder ein neues ChatGPT-Projekt anzulegen. Ich mache das mit BoB so: Ich komme mit einer Idee, knüpfe später daran an und halte wichtige Ergebnisse an einem festen Ort fest. Bestehende Projekte musst du dafür nicht umziehen oder löschen.
+
+Dein Dot kann nach relevantem Kontext in früheren ChatGPT-Gesprächen suchen, passende Erinnerungen nutzen und sich mit dir Dinge für später notieren. Das ist **kein automatischer Zugriff auf jeden Chat, jede Projektdatei und jeden Workspace**. Wenn ein alter Stand wichtig ist, nenne Titel oder Stichwort und lass dir die Quelle zeigen. Wenn der Dot sie nicht findet, gib die Seite oder Datei gezielt mit. [So funktionieren Kontext und Erinnerung](https://learn.chatgpt.com/docs/dots/tasks-and-memory)
+
+## Dein erster Durchlauf
+
+1. **Einrichten.** Öffne **dots** in der aktuellen ChatGPT-App auf iOS oder Android oder [chatgpt.com/dots](https://chatgpt.com/dots) am Desktop. Wähle das richtige Konto und gegebenenfalls den richtigen Workspace. Falls dir die Einrichtung angeboten wird, starte sie und gib deinem Dot einen Namen. Wenn du sie nicht siehst, prüfe die [Verfügbarkeit bei OpenAI](https://help.openai.com/de-de/articles/20001530-getting-started-with-your-dot).
+2. **Kennenlernen.** Kopiere den [Startprompt fürs Interview](vorlagen/startinterview.md) in den Chat mit deinem Dot. Antworte in deinem Tempo. Diktieren reicht, du musst keinen perfekten Prompt schreiben.
+3. **Etwas erledigen.** Probier den [Übungsauftrag zum Schnuppertag](anleitungen/second-brain.md) aus oder nimm eine eigene harmlose Aufgabe. Lass dir einen Entwurf machen und prüfe, ob er Tatsachen und offene Fragen sauber trennt.
+4. **Stand ablegen.** Speichere das Ergebnis als eigene Projektseite oder in der [START.md-Vorlage](vorlagen/START.md). Gib deinem Dot die Seite oder Datei in einem frischen Gespräch und prüfe, ob er damit wieder einsteigen kann.
+
+## Sprecht miteinander
+
+- **Diktat:** Sprich deine Gedanken ein. Lies den erkannten Text vor dem Senden, besonders bei Namen, Zahlen und Terminen.
+- **Dot-Anruf:** Wenn dein Dot-Chat in der mobilen ChatGPT-App einen Hörer zeigt, kannst du dort ein Gespräch starten. Die separate Dot-Nummer zum Texten ist kein Anschluss, den du anrufen kannst.
+- **Im Auto:** OpenAI nennt [Apple CarPlay](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay) auch für Dot-Anrufe. Prüfe im Stand, ob dein Dot dort verfügbar ist. Unterwegs nur freihändig, wenn es erlaubt ist und dich nicht ablenkt. Keine Einrichtung, Bildschirmbedienung oder Freigaben während der Fahrt.
+- **Abkürzung auf dem iPhone:** Falls verfügbar, kannst du über die [Kurzbefehle-Aktion zum Öffnen deines Dot](https://learn.chatgpt.com/docs/dots/channels) direkt Chat, Diktat oder Anruf starten.
+
+## Was du verbinden kannst
+
+Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps.
+
+## Du hängst fest?
+
+Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurze Frage für mich vorbereiten. Prüfe den Entwurf und stell ihn dann als [GitHub-Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) ein. Nach Veröffentlichung des Repos sind Issues und Antworten öffentlich. Bitte keine sensiblen Details; für ein privates Anliegen gibt es [LinkedIn](https://www.linkedin.com/in/marcel-quoos-3bb89b13/). Es ist kein automatischer Kontakt zwischen deinem Dot und BoB.
+
+## Stand dieser Ausgabe
+
+**4. Dezember 2026 · Erste Ausgabe.** OpenAI hat am 2. Dezember angekündigt, Dot schrittweise für Plus-Nutzer ab 18 im Europäischen Wirtschaftsraum bereitzustellen. Das betrifft auch Deutschland; es heißt aber nicht, dass die Funktion schon in jedem Konto verfügbar ist. Für Free und Go behaupte ich keine Freischaltung. [Offizielle Ankündigung](https://openai.com/de-DE/index/bringing-dots-to-more-people-in-chatgpt/) · [Diktat](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
+
+Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt. Als Nächstes ergänze ich alltagstaugliche Vorlagen und Beispiele für sinnvolle App-Verbindungen.

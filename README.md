@@ -6,6 +6,8 @@
 
 Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
 
+**Neu bei Dot?** [Einrichten und ausprobieren](#dein-erster-durchlauf). **Schon eingerichtet?** [Zum passenden Schritt springen](START-HERE.md). **Schon tief drin?** [Briefkasten-Pilot prüfen](anleitungen/privater-briefkasten.md), [App-Grenzen nachschlagen](anleitungen/apps-im-alltag.md) oder einen fehlenden Praxisfall als [Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) vorschlagen.
+
 ## Schnellstart: Gib deinem Dot den Link
 
 Noch keinen Dot? Starte beim [ersten Durchlauf](#dein-erster-durchlauf). Ist dein Dot schon da, kopiere einfach diesen [Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) in euren Chat. Die [Startkarte](START-HERE.md) zeigt deinem Dot, wo er mit dir einsteigen kann: beim Interview, beim Second Brain, beim ersten App-Test oder beim [privaten Briefkasten](anleitungen/privater-briefkasten.md).
@@ -48,7 +50,7 @@ Die [Startkarte](START-HERE.md) ist der Standardweg. Die folgenden Prompts sind 
 
 > Schau in Marcels Dot-Wegweiser, was seit meinem letzten Besuch neu ist. Lies zuerst CHANGELOG.md und öffne dann nur die verlinkten Dateien, die für mich relevant sind. Nenne Datum, Änderung und direkten Link. Trenne verfügbare Neuerungen von geplanten. Wenn du meinen letzten Besuch nicht kennst, nimm den jüngsten datierten Eintrag und sag es dazu.
 
-Ein Link im Chat ist keine laufende Synchronisierung. Lass den Dot die Quelle erneut öffnen, wenn du nach Neuem fragst. Im [Änderungslog](CHANGELOG.md) steht, was tatsächlich hinzugekommen ist.
+Ein Link im Chat ist keine laufende Synchronisierung. Lass den Dot die Quelle erneut öffnen, wenn du nach Neuem fragst. Im [Änderungslog](CHANGELOG.md) steht, was tatsächlich hinzugekommen ist. Wenn du nicht jedes Mal nachsehen möchtest, kannst du deinen Dot um einen [freiwilligen Wochencheck](vorlagen/wochencheck.md) bitten.
 
 ## Du hängst fest?
 

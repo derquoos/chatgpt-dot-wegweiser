@@ -10,6 +10,7 @@
 - [Second Brain](anleitungen/second-brain.md) und [START.md](vorlagen/START.md): Projektstand ablegen und wieder aufnehmen.
 - [Diktat, Dot-Anrufe und CarPlay](README.md#sprecht-miteinander): wie du sprichst statt tippst und worauf du achtest.
 - [Apps im Alltag](anleitungen/apps-im-alltag.md): Kalender lesen, Mail vorbereiten, bewusstes Senden und ein erster Teams-Lesetest.
+- [Wochencheck](vorlagen/wochencheck.md): auf Wunsch nur über relevante neue Dateien informieren lassen.
 - [Hilfe für Marcel vorbereiten](vorlagen/hilfe-fuer-marcel.md): Frage im eigenen Dot entwerfen, prüfen und über GitHub teilen.
 
 Geplante Kapitel stehen in der README. Sie gelten erst nach einem datierten Eintrag hier als erschienen.

@@ -6,6 +6,8 @@
 
 You have a Dot. What should you tell it first? I'm Marcel, and I've been working with BoB, my personal Dot, for several weeks. My advice: start by talking. One small task with a result you can check is worth more than five connected apps.
 
+**New to Dot?** [Set it up and try it](#your-first-run). **Already set up?** [Jump to the stage that fits](START-HERE.en.md). **Experienced?** [Review the mailbox pilot](guides/private-mailbox.md), [check app limits](guides/everyday-apps.md) or suggest a missing use case in an [issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).
+
 ## Quick start: give your Dot the link
 
 Don't have a Dot yet? Start with [your first run](#your-first-run). If your Dot is set up, paste this [repository link](https://github.com/derquoos/chatgpt-dot-wegweiser) into your chat. The [start map](START-HERE.en.md) helps your Dot pick the right place: the interview, your second brain, a first app test, or a [private mailbox](guides/private-mailbox.md).
@@ -48,7 +50,7 @@ The [start map](START-HERE.en.md) is the default route. The prompts below are op
 
 > Check Marcel's Dot guide for what's new since my last visit. Start with CHANGELOG.en.md, then open only the linked files that are relevant to me. Give the date, the change, and a direct link. Separate what's available from what's planned. If you don't know when I last checked, use the most recent dated entry and say so.
 
-Pasting the link doesn't set up continuous sync. Ask your Dot to reopen it when you want updates. The [changelog](CHANGELOG.en.md) tracks what has actually been added.
+Pasting the link doesn't set up continuous sync. Ask your Dot to reopen it when you want updates. The [changelog](CHANGELOG.en.md) tracks what has actually been added. If you don't want to check manually, you can ask your Dot for an [optional weekly check](templates/weekly-check.md).
 
 ## Stuck?
 

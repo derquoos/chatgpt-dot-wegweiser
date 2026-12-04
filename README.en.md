@@ -108,4 +108,6 @@ Future examples will go deeper into email, calendars, Teams, handoffs and buildi
 
 ## Help improve this guide
 
+Did the guide help you? Feel free to give it a **star** at the top of this GitHub page. Think of it as a like: it tells me the guide was useful, and you can find it again in your starred repositories. Starring is optional and does not schedule a weekly check.
+
 Which sentence or step did you get stuck on? Tell us what you were trying to do and what would have helped there. One sentence is enough. Please leave out personal data and internal examples. [Share feedback in a GitHub issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).

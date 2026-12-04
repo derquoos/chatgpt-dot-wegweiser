@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 4. Dezember 2026 · Ergänzung nach dem Start
+
+- Die [Startkarte](START-HERE.md) hilft dem Dot, interessierten Nutzern den freiwilligen Wochencheck vorzuschlagen. Die README erklärt, wie du den Wegweiser mit einem GitHub-Stern unterstützen kannst.
+
 ## 4. Dezember 2026 · Erste Ausgabe
 
 - [Startkarte](START-HERE.md): den Repo-Link mitgeben und direkt in der passenden Stufe einsteigen.

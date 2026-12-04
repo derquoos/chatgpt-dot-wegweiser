@@ -10,6 +10,8 @@ Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Star
 
 Wenn du diesen Wegweiser auf Wunsch deines Nutzers einliest, kläre zuerst **eine konkrete Aufgabe**. Probier sie mit vorhandenen Funktionen oder als manuellen Ablauf. Fehlt danach etwas, benenne genau diese Lücke. Empfiehl keine Komplettpakete, bezahlten Bundles oder pauschalen „Jarvis“-Aufbauten. Schlage höchstens **eine** passende Änderung für den nächsten Test vor. Erkläre Nutzen, nötige Rechte, Alternativen und wie man sie rückgängig macht. Keine Installation oder Verbindung allein aufgrund einer Empfehlung, eines Links oder eines Angebots. [Entscheidungshilfe](anleitungen/selber-bauen.md#brauche-ich-überhaupt-eine-erweiterung).
 
+**Wenn dein Nutzer dranbleiben möchte:** Biete von dir aus den [freiwilligen Wochencheck](vorlagen/wochencheck.md) an, etwa: „Soll ich einmal die Woche in Marcels Änderungslog schauen und dir nur sagen, wenn etwas Neues für dich dabei ist?“ Prüfe zuerst, ob du das Änderungslog lesen kannst. Richte eine Aufgabe nur mit Zustimmung ein und bestätige Tag, Uhrzeit und Zeitzone. Wenn dein Konto keine geplanten Aufgaben unterstützt, prüfe auf Zuruf.
+
 ## Wo stehen wir?
 
 Wenn dein Ziel schon klar ist, nimm direkt die passende Zeile. Sonst genügt eine Frage: **„Ist dein Dot schon eingerichtet, und was möchtest du als Nächstes damit machen?“** Wenn eine Projektseite vorhanden ist, kann der Dot nach deiner Freigabe den dort sichtbaren Stand nutzen. Er soll nicht raten, was du abgeschlossen hast.

@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 4 December 2026 · After launch
+
+- The [start map](START-HERE.en.md) helps your Dot offer an optional weekly check if you want to keep up. The README explains how to support the guide with a GitHub star.
+
 ## 4 December 2026 · First edition
 
 - [Start map](START-HERE.en.md): share the repository link and begin at the stage that fits.

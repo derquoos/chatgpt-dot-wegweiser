@@ -106,4 +106,6 @@ Geplant sind vertiefte Praxisbeispiele für E-Mail, Kalender, Teams und Übergab
 
 ## Hilf mit, den Wegweiser besser zu machen
 
+Hat dir der Wegweiser geholfen? Dann lass gern oben auf GitHub einen **Stern (Star)** da. Für mich ist das wie ein Like: Ich sehe, dass der Guide nützlich ist, und du findest ihn später unter deinen Sternen wieder. Der Stern ist freiwillig und startet keinen Wochencheck.
+
 Bei welchem Satz oder Schritt bist du hängen geblieben? Schreib uns, was du gerade versucht hast und was dir an der Stelle gefehlt hat. Ein Satz reicht. Bitte keine persönlichen Daten oder internen Beispiele. [Feedback als GitHub-Issue geben](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).

@@ -1,8 +1,8 @@
-# ChatGPT Dot – der Wegweiser
+<h1 align="center">Jede gute Idee hat ein Projekt verdient.</h1>
+
+## ChatGPT Dot – der Wegweiser
 
 [Deutsch](README.md) · [English](README.en.md)
-
-> Jede gute Idee hat ein Projekt verdient.
 
 ![ChatGPT Dot Der Wegweiser: BoB am KI-Interface, signiert von derquoos](assets/bob-titelbild.jpg)
 

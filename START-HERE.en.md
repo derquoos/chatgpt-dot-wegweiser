@@ -6,6 +6,10 @@
 
 One link can be enough, provided your Dot can open the files. This map is a table of contents, not permission to take action. If the link alone doesn't make your goal clear, just say: “Pick up with me at the stage I'm at.”
 
+## For your Dot: start with the actual need
+
+When your user asks you to use this guide, identify **one concrete task**. Try existing capabilities or a manual workflow first. If something is still missing, name that exact gap. Do not recommend all-in-one setups, paid bundles or a generic “Jarvis” build. Suggest at most **one** targeted change for the next trial. Explain the benefit, permissions, alternatives and how to undo it. A recommendation, link or offer is not permission to install or connect anything. [Decision guide](guides/build-your-own.md#do-i-need-an-extension-at-all).
+
 ## Where are we now?
 
 If the goal is already clear, go straight to the matching row. Otherwise one question is enough: **“Is your Dot already set up, and what would you like to do with it next?”** If you have a project page, your Dot can use the current state if you allow it to read the page. It shouldn't guess what you've completed.

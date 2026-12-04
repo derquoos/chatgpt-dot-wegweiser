@@ -88,6 +88,8 @@ Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt.
 
 Der [Lernbereich](anleitungen/lernen.md) zeigt, wie KI beim Verstehen und Üben helfen kann. Er unterscheidet den Einstieg mit einem Erwachsenen, ChatGPT für Jugendliche und Dot für Erwachsene. [Für Eltern gibt es einen Prompt zum Erklären statt Vorsagen](anleitungen/lernen.md#für-eltern-helfen-ohne-die-antwort-vorzugeben). Die Beispiele funktionieren auch im normalen Chat; für Kinder ist kein Dot-Abo vorgesehen.
 
+**Erst die Aufgabe, dann das Werkzeug.** Ein Dot muss nicht zum „Jarvis“ ausgebaut werden, um nützlich zu sein. Das meiste probierst du mit dem, was du schon hast. Ein Paket mit hundert Erweiterungen, ein Kaufangebot oder ein Komplettsetup ist kein Grund, etwas zu installieren. Wenn wirklich etwas fehlt, wähle genau eine passende Lösung und prüfe sie einzeln. [So entscheidest du, was du brauchst](anleitungen/selber-bauen.md#brauche-ich-überhaupt-eine-erweiterung).
+
 ## Aufgaben im Alltag
 
 Vom [Tageslog bis zum befristeten Stundencheck](anleitungen/aufgaben-und-routinen.md): Was soll der Dot wann tun, wann soll er schweigen und wie hörst du wieder auf?

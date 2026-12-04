@@ -90,6 +90,8 @@ This is an independent practical guide, not an official OpenAI project.
 
 The [learning guide](guides/learning.md) shows how AI can help explain and practise a topic. It distinguishes adult-led learning, ChatGPT for teens and Dot for adults. [Parents get a prompt for explaining without giving answers away](guides/learning.md#for-parents-help-without-giving-the-answer-away). The examples also work in regular chat; there is no Dot subscription for children.
 
+**Task first, tool second.** A Dot does not need a full “Jarvis” setup to be useful. Try what you already have. A bundle with a hundred extensions, a sales offer or an all-in-one setup is not a reason to install anything. If you genuinely need something extra, choose one solution and review it on its own. [How to decide](guides/build-your-own.md#do-i-need-an-extension-at-all).
+
 ## Tasks in everyday life
 
 From a [daily log to a time-limited hourly watch](guides/tasks-and-routines.md): define when your Dot should act, when it should stay quiet, and how to stop.

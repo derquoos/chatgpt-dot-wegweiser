@@ -18,4 +18,6 @@
 - [Lernbereich](anleitungen/lernen.md): Übungen für Schule und Studium mit einem altersgerechten Einstieg.
 - [Hilfe für Marcel vorbereiten](vorlagen/hilfe-fuer-marcel.md): Frage im eigenen Dot entwerfen, prüfen und über GitHub teilen.
 
+- [Werkzeugwahl in der Startkarte](START-HERE.md#für-deinen-dot-erst-den-bedarf-klären): vorhandene Funktionen zuerst, keine pauschalen Erweiterungspakete.
+
 Geplante Kapitel stehen in der README. Sie gelten erst nach einem datierten Eintrag hier als erschienen.

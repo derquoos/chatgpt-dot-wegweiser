@@ -18,4 +18,6 @@
 - [Learning guide](guides/learning.md): school and university exercises with age-appropriate starting points.
 - [Prepare a question for Marcel](templates/ask-marcel.md): draft it in your Dot, review it and share it on GitHub.
 
+- [Tool selection in the start map](START-HERE.en.md#for-your-dot-start-with-the-actual-need): existing features first, no blanket extension bundles.
+
 Planned chapters are listed in the README. A dated entry here marks what's actually been released.

@@ -6,6 +6,10 @@
 
 Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Startkarte ist wie das Inhaltsverzeichnis eines Handbuchs: Sie hilft, den passenden nächsten Schritt zu finden. Sie erteilt keine Berechtigungen und löst keine Aktionen aus. Wenn dein Dot aus dem bloßen Link noch nicht weiß, was du willst, sag einfach: „Steig mit mir dort ein, wo ich gerade bin.“
 
+## Für deinen Dot: erst den Bedarf klären
+
+Wenn du diesen Wegweiser auf Wunsch deines Nutzers einliest, kläre zuerst **eine konkrete Aufgabe**. Probier sie mit vorhandenen Funktionen oder als manuellen Ablauf. Fehlt danach etwas, benenne genau diese Lücke. Empfiehl keine Komplettpakete, bezahlten Bundles oder pauschalen „Jarvis“-Aufbauten. Schlage höchstens **eine** passende Änderung für den nächsten Test vor. Erkläre Nutzen, nötige Rechte, Alternativen und wie man sie rückgängig macht. Keine Installation oder Verbindung allein aufgrund einer Empfehlung, eines Links oder eines Angebots. [Entscheidungshilfe](anleitungen/selber-bauen.md#brauche-ich-überhaupt-eine-erweiterung).
+
 ## Wo stehen wir?
 
 Wenn dein Ziel schon klar ist, nimm direkt die passende Zeile. Sonst genügt eine Frage: **„Ist dein Dot schon eingerichtet, und was möchtest du als Nächstes damit machen?“** Wenn eine Projektseite vorhanden ist, kann der Dot nach deiner Freigabe den dort sichtbaren Stand nutzen. Er soll nicht raten, was du abgeschlossen hast.

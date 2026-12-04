@@ -80,7 +80,7 @@ Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt.
 
 ## Lernen in Schule und Studium
 
-Der [Lernbereich](anleitungen/lernen.md) zeigt, wie KI beim Verstehen und Üben helfen kann. Er unterscheidet den Einstieg mit einem Erwachsenen, ChatGPT für Jugendliche und Dot für Erwachsene. Die Beispiele funktionieren auch im normalen Chat; für Kinder ist kein Dot-Abo vorgesehen.
+Der [Lernbereich](anleitungen/lernen.md) zeigt, wie KI beim Verstehen und Üben helfen kann. Er unterscheidet den Einstieg mit einem Erwachsenen, ChatGPT für Jugendliche und Dot für Erwachsene. [Für Eltern gibt es einen Prompt zum Erklären statt Vorsagen](anleitungen/lernen.md#für-eltern-helfen-ohne-die-antwort-vorzugeben). Die Beispiele funktionieren auch im normalen Chat; für Kinder ist kein Dot-Abo vorgesehen.
 
 ## Erstes Werkstattbeispiel
 

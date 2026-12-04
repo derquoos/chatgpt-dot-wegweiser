@@ -80,7 +80,7 @@ This is an independent practical guide, not an official OpenAI project.
 
 ## Learning in school and university
 
-The [learning guide](guides/learning.md) shows how AI can help explain and practise a topic. It distinguishes adult-led learning, ChatGPT for teens and Dot for adults. The examples also work in regular chat; there is no Dot subscription for children.
+The [learning guide](guides/learning.md) shows how AI can help explain and practise a topic. It distinguishes adult-led learning, ChatGPT for teens and Dot for adults. [Parents get a prompt for explaining without giving answers away](guides/learning.md#for-parents-help-without-giving-the-answer-away). The examples also work in regular chat; there is no Dot subscription for children.
 
 ## First workshop example
 

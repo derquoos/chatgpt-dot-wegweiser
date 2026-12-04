@@ -12,6 +12,21 @@ Nutze KI als Lernpartner: erklären lassen, eine Frage beantworten, am Fehler we
 
 [OpenAI zum Mindestalter und Bildungseinsatz](https://help.openai.com/de-de/articles/8313401-is-chatgpt-safe-for-all-ages) · [Nutzungsbedingungen für Europa](https://openai.com/de-DE/policies/eu-terms-of-use/) · [Altersgrenze und Zugang für Dot](https://help.openai.com/de-de/articles/20001530-getting-started-with-your-dot)
 
+## Für Eltern: helfen, ohne die Antwort vorzugeben
+
+Nimm eine konkrete Aufgabe und sag, bei welchem Schritt dein Kind hängen bleibt. Ein normaler Chat reicht. Wenn du bereits einen Dot hast, kannst du den Leitfaden im gleichen Gespräch nutzen; bei Kindern unter 13 bedienst weiterhin du als erwachsene Person den Chat.
+
+1. **Erst zuhören.** Was hat das Kind verstanden? Was würde es selbst als Erstes tun?
+2. **Nur einen Hinweis geben.** Wenn der nicht reicht, ein ähnliches Beispiel nehmen, nicht dieselbe Lösung verraten.
+3. **Den nächsten Versuch abwarten.** Nicht gleich wieder erklären. Auf einen konkreten Denkfehler freundlich eingehen.
+4. **Verständnis prüfen.** Das Kind erklärt den Schritt in eigenen Worten und probiert eine neue, ähnliche Aufgabe. Als Erwachsener prüfst du die Erklärung anhand des Schulmaterials.
+
+**Prompt für deinen Erwachsenen-Chat:**
+
+> Hilf mir, meinem Kind diese Aufgabe verständlich zu erklären. Gib die Lösung nicht vor. Frag zuerst, was es schon verstanden hat oder wie es anfangen würde. Gib dann genau einen kleinen Hinweis und warte auf meine Rückmeldung zum Lösungsweg. Wenn der Hinweis nicht reicht, zeig ein ähnliches Beispiel mit anderen Zahlen oder Wörtern. Frag am Schluss, ob es die Idee in eigenen Worten erklären und bei einer neuen Aufgabe anwenden kann. Korrigiere freundlich und sag, wenn du dir bei etwas nicht sicher bist.
+
+Ein Fach und ein Lernstand reichen für den Einstieg. Keine Namen, Klassendaten, Zeugnisse oder Arbeitsblätter mit persönlichen Angaben hochladen. Schul- und Hochschulregeln gelten weiterhin.
+
 ## Beispiel für die Schule
 
 > Erkläre das Kürzen von Brüchen mit einem kleinen Beispiel. Zeige mir danach eine neue Aufgabe. Warte auf meinen Lösungsweg. Gib mir zuerst einen Hinweis, wenn ich hängen bleibe, und frag mich am Ende, wie ich den Rechenschritt jemand anderem erklären würde.

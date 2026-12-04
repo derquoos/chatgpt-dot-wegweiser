@@ -60,4 +60,8 @@ Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurz
 
 **4. Dezember 2026 · Erste Ausgabe.** OpenAI hat am 2. Dezember angekündigt, Dot schrittweise für Plus-Nutzer ab 18 im Europäischen Wirtschaftsraum bereitzustellen. Das betrifft auch Deutschland; es heißt aber nicht, dass die Funktion schon in jedem Konto verfügbar ist. Für Free und Go behaupte ich keine Freischaltung. [Offizielle Ankündigung](https://openai.com/de-DE/index/bringing-dots-to-more-people-in-chatgpt/) · [Diktat](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
 
-Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt. Als Nächstes ergänze ich alltagstaugliche Vorlagen, einen ausführlicheren Teams-Ablauf und weitere Beispiele für App-Verbindungen.
+Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt.
+
+## Was kommt noch?
+
+Geplant sind Alltagsroutinen, E-Mail und Kalender, Teams, ein Second Brain für mehrere Projekte und Übergaben zwischen Assistenten. Später kommt auch ein kleiner **Codex-und-Python-Pilot für Hintergrundjobs** dazu. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.

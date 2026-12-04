@@ -60,4 +60,8 @@ Ask your Dot to draft a short question using the [help template](templates/ask-m
 
 **4 December 2026 · First edition.** On 2 December, OpenAI announced a gradual rollout of Dot to Plus users aged 18 and up in the European Economic Area, including Germany. That does not mean every account has it yet. This guide makes no claim that Dot is available on Free or Go. [Official announcement](https://openai.com/de-DE/index/bringing-dots-to-more-people-in-chatgpt/) · [Dictation](https://help.openai.com/en/articles/12168547-voice-dictation-faq)
 
-This is an independent practical guide, not an official OpenAI project. Everyday templates, a detailed Teams workflow and more examples of useful connections will follow.
+This is an independent practical guide, not an official OpenAI project.
+
+## What's next?
+
+Planned: everyday routines, email and calendars, Teams, a second brain across projects, and handoffs between assistants. Later: a small **Codex and Python pilot for background jobs**, plus research, second opinions, tools built on fictional data, and creative publication. [See the full roadmap](ROADMAP.en.md). Finished additions go in the changelog.

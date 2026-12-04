@@ -1,8 +1,10 @@
-# ChatGPT Dot – a practical guide
+<h1 align="center">Jede gute Idee hat ein Projekt verdient.</h1>
+
+<p align="center">Every good idea deserves a project.</p>
+
+## ChatGPT Dot – a practical guide
 
 [Deutsch](README.md) · [English](README.en.md)
-
-> Every good idea deserves a project. / Jede gute Idee hat ein Projekt verdient.
 
 ![ChatGPT Dot guide: BoB at an AI interface, signed derquoos](assets/bob-titelbild.jpg)
 

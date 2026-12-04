@@ -16,6 +16,8 @@
 
 **No tech project needed:** Childcare, tax practice, banking, trades or volunteering: [find a first trial for your everyday work](guides/use-cases.md).
 
+**Try this:** “I don’t work in IT. Help me simplify one recurring task in my day without installing anything.”
+
 ### Example conversation (illustrative)
 
 **You:** My Dot is set up, but I don't have a second brain yet.
@@ -103,3 +105,7 @@ We offer [guides, build briefs and checks](guides/build-your-own.md), not ready-
 ## What's next?
 
 Future examples will go deeper into email, calendars, Teams, handoffs and building a small background task you can verify. The [roadmap](ROADMAP.en.md) lists what's planned; available additions appear in the changelog.
+
+## Help improve this guide
+
+Which sentence or step did you get stuck on? Tell us what you were trying to do and what would have helped there. One sentence is enough. Please leave out personal data and internal examples. [Share feedback in a GitHub issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).

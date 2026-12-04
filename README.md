@@ -14,6 +14,8 @@
 
 **Kein Technikprojekt nötig:** Ob Kita, Steuerkanzlei, Bank, Handwerk oder Ehrenamt: [Finde einen ersten Versuch für deinen Alltag](anleitungen/praxisfaelle.md).
 
+**Zum Ausprobieren:** „Ich arbeite nicht in der IT. Hilf mir, eine wiederkehrende Aufgabe aus meinem Alltag zu vereinfachen, ohne etwas zu installieren.“
+
 ### So kann das klingen (Beispieldialog)
 
 **Du:** Mein Dot ist eingerichtet, aber ich habe noch kein Second Brain.
@@ -101,3 +103,7 @@ Wir liefern [Anleitungen, Bauaufträge und Prüffragen](anleitungen/selber-bauen
 ## Was kommt noch?
 
 Geplant sind vertiefte Praxisbeispiele für E-Mail, Kalender, Teams und Übergaben zwischen Assistenten. Später zeigen wir, wie du einen eigenen kleinen Hintergrundjob planst und überprüfst. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.
+
+## Hilf mit, den Wegweiser besser zu machen
+
+Bei welchem Satz oder Schritt bist du hängen geblieben? Schreib uns, was du gerade versucht hast und was dir an der Stelle gefehlt hat. Ein Satz reicht. Bitte keine persönlichen Daten oder internen Beispiele. [Feedback als GitHub-Issue geben](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).

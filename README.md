@@ -62,6 +62,10 @@ Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurz
 
 Das ist ein persönlicher Praxisguide, kein offizielles OpenAI-Projekt.
 
+## Erstes Werkstattbeispiel
+
+Der [Python-Ordnercheck](beispiele/python-ordnercheck/README.md) erkennt in einem selbst gewählten Demo-Ordner neue Markdown-Dateinamen. Du startest ihn einmal von Hand. Ohne `--save` schreibt er nichts, und er versendet nichts. So kannst du lernen, wie aus einer kleinen Aufgabe später ein Hintergrundjob wird, ohne jetzt einen zu installieren.
+
 ## Was kommt noch?
 
-Geplant sind Alltagsroutinen, E-Mail und Kalender, Teams, ein Second Brain für mehrere Projekte und Übergaben zwischen Assistenten. Später kommt auch ein kleiner **Codex-und-Python-Pilot für Hintergrundjobs** dazu. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.
+Geplant sind Alltagsroutinen, E-Mail und Kalender, Teams, ein Second Brain für mehrere Projekte und Übergaben zwischen Assistenten. Später bauen wir den **Codex-und-Python-Pilot** zu einem angeleiteten Hintergrundjob aus. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.

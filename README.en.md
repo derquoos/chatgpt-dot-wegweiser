@@ -62,6 +62,10 @@ Ask your Dot to draft a question or suggestion using the [help template](templat
 
 This is an independent practical guide, not an official OpenAI project.
 
+## First workshop example
+
+The [Python folder check](beispiele/python-ordnercheck/README.en.md) detects new Markdown filenames in a demo folder you select. Run it manually to start. Without `--save` it writes nothing, and it sends nothing. This is a safe first look at a future background job without installing one.
+
 ## What's next?
 
-Planned: everyday routines, email and calendars, Teams, a second brain across projects, and handoffs between assistants. Later: a small **Codex and Python pilot for background jobs**, plus research, second opinions, tools built on fictional data, and creative publication. [See the full roadmap](ROADMAP.en.md). Finished additions go in the changelog.
+Planned: everyday routines, email and calendars, Teams, a second brain across projects, and handoffs between assistants. Later: expand the **Codex and Python pilot** into a guided background job, plus research, second opinions, tools built on fictional data, and creative publication. [See the full roadmap](ROADMAP.en.md). Finished additions go in the changelog.

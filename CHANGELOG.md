@@ -4,6 +4,8 @@
 
 ## 4. Dezember 2026 · Erste Ausgabe
 
+- [Startkarte](START-HERE.md): den Repo-Link mitgeben und direkt in der passenden Stufe einsteigen.
+- [Privater Briefkasten](anleitungen/privater-briefkasten.md): separater, beaufsichtigter Test für zwei Menschen und ihre Dots.
 - [Startinterview](vorlagen/startinterview.md): Rolle, Arbeitsweise und ersten Auftrag klären.
 - [Second Brain](anleitungen/second-brain.md) und [START.md](vorlagen/START.md): Projektstand ablegen und wieder aufnehmen.
 - [Diktat, Dot-Anrufe und CarPlay](README.md#sprecht-miteinander): wie du sprichst statt tippst und worauf du achtest.

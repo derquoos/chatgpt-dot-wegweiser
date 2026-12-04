@@ -1,0 +1,20 @@
+# Startkarte für Menschen und ihren Dot
+
+[Zur README](README.md) · [English](START-HERE.en.md)
+
+Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Startkarte ist wie das Inhaltsverzeichnis eines Handbuchs: Sie hilft, den passenden nächsten Schritt zu finden. Sie erteilt keine Berechtigungen und löst keine Aktionen aus. Wenn dein Dot aus dem bloßen Link noch nicht weiß, was du willst, sag einfach: „Steig mit mir dort ein, wo ich gerade bin.“
+
+## Wo stehen wir?
+
+Wenn dein Ziel schon klar ist, nimm direkt die passende Zeile. Sonst genügt eine Frage: **„Ist dein Dot schon eingerichtet, und was möchtest du als Nächstes damit machen?“** Wenn eine Projektseite vorhanden ist, kann der Dot nach deiner Freigabe den dort sichtbaren Stand nutzen. Er soll nicht raten, was du abgeschlossen hast.
+
+| Stufe | Wenn das gerade passt | Passende Datei und Ergebnis |
+| --- | --- | --- |
+| 0 · Einrichten | Ich finde meinen Dot noch nicht. | [Erster Durchlauf](README.md#dein-erster-durchlauf): Verfügbarkeit und das richtige Konto prüfen. |
+| 1 · Kennenlernen | Der Dot ist da, kennt meine Arbeitsweise aber noch nicht. | [Startinterview](vorlagen/startinterview.md): Die Fragen können direkt im selben Chat gestellt werden, einzeln und in deinem Tempo. Du prüfst die Zusammenfassung, bevor du etwas zum Behalten auswählst. |
+| 2 · Wissen festhalten | Ich möchte Ergebnisse wiederfinden, habe aber noch keine Struktur. | [Second Brain](anleitungen/second-brain.md) und [START.md](vorlagen/START.md): Erst kurz erklären, dann eine erste Seite entwerfen. Du entscheidest, wo sie gespeichert wird. |
+| 3 · Alltag | Ich habe eine Projektseite und will damit arbeiten oder etwas verbinden. | [Wiederaufnahme](vorlagen/START.md) oder [Apps mit Bedacht anbinden](README.md#was-du-verbinden-kannst): Einen vorhandenen Stand aufnehmen oder eine konkrete Verbindung zunächst lesend testen. |
+| 4 · Zusammenarbeit | Meine Wissensbasis steht, und ich will mit Freunden Aufgaben übergeben. | [Privater GitHub-Briefkasten](anleitungen/privater-briefkasten.md): Aufbau und ein beaufsichtigter Test mit zwei Menschen. |
+| ↻ · Weiterlernen | Ich war schon hier und will wissen, was neu ist. | [Änderungslog](CHANGELOG.md): Datierten Eintrag lesen und die relevanten neuen Dateien öffnen. |
+
+Du darfst jeden Schritt überspringen. Ein Dot kann dir eine Datei erklären, Fragen daraus übernehmen und den nächsten Entwurf im selben Chat machen. Wenn er eine Datei nicht öffnen kann, lass dir den genauen Link geben. Dann reicht die einzelne Datei als Anhang oder der betreffende Abschnitt. Dein eigener Fortschritt gehört in deine private Projektseite, nicht in dieses öffentliche Repo.

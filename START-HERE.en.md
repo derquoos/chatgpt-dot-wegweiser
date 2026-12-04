@@ -1,0 +1,20 @@
+# Start map for people and their Dots
+
+[Guide](README.en.md) · [Deutsch](START-HERE.md)
+
+One link can be enough, provided your Dot can open the files. This map is a table of contents, not permission to take action. If the link alone doesn't make your goal clear, just say: “Pick up with me at the stage I'm at.”
+
+## Where are we now?
+
+If the goal is already clear, go straight to the matching row. Otherwise one question is enough: **“Is your Dot already set up, and what would you like to do with it next?”** If you have a project page, your Dot can use the current state if you allow it to read the page. It shouldn't guess what you've completed.
+
+| Stage | When it fits | File and outcome |
+| --- | --- | --- |
+| 0 · Set up | I can't find my Dot yet. | [First run](README.en.md#your-first-run): check availability and the right account. |
+| 1 · Get acquainted | My Dot is set up but doesn't know how I work. | [Starter interview](templates/starter-interview.md): your Dot can ask the questions in the same chat, one at a time. Review its summary before deciding what to keep. |
+| 2 · Keep your knowledge | I want to find my work again but don't have a structure. | [Second brain](guides/second-brain.md) and [START.md](templates/START.md): explain it briefly and draft the first page. You decide where to store it. |
+| 3 · Everyday use | I have a project page and want to work from it or connect something. | [Resume](templates/START.md) or [connect an app carefully](README.en.md#what-to-connect): resume from existing notes or test one connection with a read-only task first. |
+| 4 · Collaborate | My knowledge base is working and I want to hand off tasks with friends. | [Private GitHub mailbox](guides/private-mailbox.md): set up and try a supervised test with two people. |
+| ↻ · Keep learning | I've been here before and want to know what's new. | [Changelog](CHANGELOG.en.md): read the dated entry and open the relevant new files. |
+
+Skip any stage you don't need. Your Dot can explain a file, use its questions, and draft the next step in the same chat. If a link doesn't open, ask for the exact file and provide only that file or its relevant section. Keep your own progress on your private project page, not in this public repository.

@@ -6,6 +6,12 @@
 
 Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite seit mehreren Wochen mit BoB, meinem persönlichen Dot. Mein Rat: Redet erst miteinander. Ein kurzer Auftrag mit einem überprüfbaren Ergebnis bringt dir mehr als fünf verbundene Apps.
 
+## Schnellstart: Gib deinem Dot den Link
+
+Noch keinen Dot? Starte beim [ersten Durchlauf](#dein-erster-durchlauf). Ist dein Dot schon da, kopiere einfach diesen [Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) in euren Chat. Die [Startkarte](START-HERE.md) zeigt deinem Dot, wo er mit dir einsteigen kann: beim Interview, beim Second Brain, beim ersten App-Test oder beim [privaten Briefkasten](anleitungen/privater-briefkasten.md).
+
+Wenn der Dot nicht von selbst erkennt, was du willst, sag einfach: „Steig mit mir dort ein, wo ich gerade bin.“ Du musst keinen Prompt aus jeder Datei einzeln kopieren. Das setzt voraus, dass dein Dot auf den Link und die Dateien zugreifen kann.
+
 ## Was einen Dot ausmacht
 
 Du kannst deinen Dot als **festen Einstieg** benutzen, statt für jede Frage einen neuen Chat oder ein neues ChatGPT-Projekt anzulegen. Ich mache das mit BoB so: Ich komme mit einer Idee, knüpfe später daran an und halte wichtige Ergebnisse an einem festen Ort fest. Bestehende Projekte musst du dafür nicht umziehen oder löschen.
@@ -32,7 +38,7 @@ Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Ter
 
 ## Gib deinem Dot diesen Wegweiser als Quelle
 
-Kopiere den [Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) in deinen Dot-Chat. Wenn dein Dot den Link öffnen kann, kann er dir die passenden Kapitel heraussuchen. Du musst nicht jede Datei einzeln hochladen. Für Inhalte, die dein Dot nicht öffnen kann, kopiere den relevanten Abschnitt oder gib ihm die Markdown-Datei.
+Die [Startkarte](START-HERE.md) ist der Standardweg. Die folgenden Prompts sind optional, zum Beispiel wenn du ein bestimmtes Kapitel oder nur die Neuerungen sehen möchtest. Falls der Dot eine Datei nicht öffnen kann, gib ihm gezielt diesen Abschnitt oder die einzelne Markdown-Datei.
 
 **Prompt für den ersten Besuch:**
 

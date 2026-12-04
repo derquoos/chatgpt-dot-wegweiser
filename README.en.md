@@ -6,6 +6,12 @@
 
 You have a Dot. What should you tell it first? I'm Marcel, and I've been working with BoB, my personal Dot, for several weeks. My advice: start by talking. One small task with a result you can check is worth more than five connected apps.
 
+## Quick start: give your Dot the link
+
+Don't have a Dot yet? Start with [your first run](#your-first-run). If your Dot is set up, paste this [repository link](https://github.com/derquoos/chatgpt-dot-wegweiser) into your chat. The [start map](START-HERE.en.md) helps your Dot pick the right place: the interview, your second brain, a first app test, or a [private mailbox](guides/private-mailbox.md).
+
+If the Dot isn't sure what you want, just say: “Pick up with me at the stage I'm at.” You don't have to copy prompts from every file, as long as your Dot can open the link and its files.
+
 ## What makes a Dot different
 
 Your Dot can be your **starting point** instead of creating a separate chat or ChatGPT project for every question. That's how I use BoB: I bring an idea, pick it up again later, and keep important results in one place. You don't need to move or delete existing projects.
@@ -32,7 +38,7 @@ Start with a real need, such as “read me my next calendar event.” Connect on
 
 ## Give your Dot this guide as a source
 
-Paste the [repository link](https://github.com/derquoos/chatgpt-dot-wegweiser) into your Dot chat. If your Dot can open the link, it can find the relevant chapters. You don't need to upload each file. If it can't open something, paste the relevant section or attach the Markdown file.
+The [start map](START-HERE.en.md) is the default route. The prompts below are optional, for example when you want a specific chapter or just the latest changes. If a link doesn't open, provide the relevant section or the individual Markdown file.
 
 **Prompt for the first visit:**
 

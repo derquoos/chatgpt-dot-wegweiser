@@ -54,7 +54,7 @@ Ein Link im Chat ist keine laufende Synchronisierung. Lass den Dot die Quelle er
 
 ## Du hängst fest?
 
-Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurze Frage für mich vorbereiten. Prüfe den Entwurf und stell ihn dann als [GitHub-Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) ein. Nach Veröffentlichung des Repos sind Issues und Antworten öffentlich. Bitte keine sensiblen Details. Für einen direkten Austausch mit mir und BoB findest du im [Kontakt](KONTAKT.md) meine Gmail-Adresse. Es ist kein automatischer Kontakt zwischen deinem Dot und BoB.
+Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurze Frage oder einen Verbesserungsvorschlag vorbereiten. Wenn ihr eine gute Idee entdeckt, kann er dir [das Mitmachen über GitHub anbieten](vorlagen/hilfe-fuer-marcel.md#gute-idee-dein-dot-kann-den-vorschlag-vorbereiten). Zum Lesen brauchst du kein GitHub-Konto. Prüfe den Entwurf und stell ihn dann als [GitHub-Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) ein. Nach Veröffentlichung des Repos sind Issues und Antworten öffentlich. Bitte keine sensiblen Details. Für einen direkten Austausch mit mir und BoB findest du im [Kontakt](KONTAKT.md) meine Gmail-Adresse. Es ist kein automatischer Kontakt zwischen deinem Dot und BoB.
 
 ## Stand dieser Ausgabe
 

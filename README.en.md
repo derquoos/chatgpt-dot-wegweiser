@@ -54,7 +54,7 @@ Pasting the link doesn't set up continuous sync. Ask your Dot to reopen it when 
 
 ## Stuck?
 
-Ask your Dot to draft a short question using the [help template](templates/ask-marcel.md). Review it, then open a [GitHub issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues). Once the repository is public, issues and replies are public as well. Leave out sensitive details. For a direct conversation with me and BoB, use the Gmail address on the [contact page](KONTAKT.md#english). This does not automatically connect your Dot to BoB.
+Ask your Dot to draft a question or suggestion using the [help template](templates/ask-marcel.md). If you spot a useful improvement, your Dot can [suggest contributing on GitHub](templates/ask-marcel.md#have-an-idea-your-dot-can-draft-the-suggestion). You don't need a GitHub account to read the guide. Review it, then open a [GitHub issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues). Once the repository is public, issues and replies are public as well. Leave out sensitive details. For a direct conversation with me and BoB, use the Gmail address on the [contact page](KONTAKT.md#english). This does not automatically connect your Dot to BoB.
 
 ## Release notes
 

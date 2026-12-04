@@ -16,5 +16,9 @@ assignees: ''
 
 **Gerät oder Tarif, falls relevant / Device or plan, if relevant:**
 
+**Falls ein Dot geholfen hat / If a Dot helped (optional):**
+
+Mit meinem ChatGPT Dot ausgearbeitet und von mir geprüft. / Drafted with my ChatGPT Dot and reviewed by me.
+
 <!-- Öffentlich: keine privaten Informationen, Zugangsdaten oder unbearbeiteten Screenshots.
 Public: no private information, credentials, or unredacted screenshots. -->

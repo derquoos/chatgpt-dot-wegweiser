@@ -8,23 +8,27 @@
 
 ![ChatGPT Dot guide: BoB at an AI interface, signed derquoos](assets/bob-titelbild.jpg)
 
+## Quick start: give your Dot the link
+
+**Give your Dot [this repository link](https://github.com/derquoos/chatgpt-dot-wegweiser) and ask: “Where should I start?”** The [start map](START-HERE.en.md) helps it find the right file if it can access the repo. No need to paste a series of prompts.
+
+**New to Dot?** [Set it up and try it](#your-first-run). **Already set up?** [Jump to the stage that fits](START-HERE.en.md). **Experienced?** [Review the mailbox pilot](guides/private-mailbox.md), [check app limits](guides/everyday-apps.md) or suggest a missing use case in an [issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).
+
+### Example conversation (illustrative)
+
+**You:** My Dot is set up, but I don't have a second brain yet.
+
+**Dot:** Then you don't need to repeat the setup. Start with one project page. I found the [second-brain guide](guides/second-brain.md) and its [START.md template](templates/START.md). Shall we draft the page together here, without saving anything yet?
+
 You have a Dot. What should you tell it first? I'm Marcel, and I've been working with BoB, my personal Dot, for several weeks. My advice: start by talking. One small task with a result you can check is worth more than five connected apps.
 
 ## Turn curiosity into a project
 
-The curiosity comes from you, but you don't need a plan yet. Start with something familiar from your day. For me, BoB is often the best person to start that conversation with: it asks a follow-up, helps me make sense of the idea, and gets me to the first real step. Use this guide as a reference whether you're experimenting or returning to a project.
+The curiosity comes from you, but you don't need a plan yet. Start with something familiar from your day. For me, BoB is often my first point of contact for an idea: it asks a follow-up, helps me make sense of the idea, and gets me to the first real step. Use this guide as a reference whether you're experimenting or returning to a project.
 
 The aim is to grow this guide into a **shared knowledge archive for ChatGPT Dot**. Not just with my examples, but with yours: What surprised you? What template is missing? What did your Dot do well? A small tip, a reproducible workflow or a correction can be as useful as a full chapter. **You are welcome to contribute, even on your first try.**
 
 **A starting point for your Dot:** The [start map](START-HERE.en.md) helps it recommend the right next step. If you discover something useful together, it can offer to draft [a suggestion for GitHub Issues](templates/ask-marcel.md#have-an-idea-your-dot-can-draft-the-suggestion). You review what goes public. That's how we learn with our Dots and from one another.
-
-**New to Dot?** [Set it up and try it](#your-first-run). **Already set up?** [Jump to the stage that fits](START-HERE.en.md). **Experienced?** [Review the mailbox pilot](guides/private-mailbox.md), [check app limits](guides/everyday-apps.md) or suggest a missing use case in an [issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).
-
-## Quick start: give your Dot the link
-
-Don't have a Dot yet? Start with [your first run](#your-first-run). If your Dot is set up, paste this [repository link](https://github.com/derquoos/chatgpt-dot-wegweiser) into your chat. The [start map](START-HERE.en.md) helps your Dot pick the right place: the interview, your second brain, a first app test, or a [private mailbox](guides/private-mailbox.md).
-
-If the Dot isn't sure what you want, just say: “Pick up with me at the stage I'm at.” You don't have to copy prompts from every file, as long as your Dot can open the link and its files.
 
 ## What makes a Dot different
 

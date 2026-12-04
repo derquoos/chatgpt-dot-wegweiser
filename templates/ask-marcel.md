@@ -8,4 +8,4 @@ Paste this prompt into your Dot chat:
 
 Review it, then [open an issue in the guide repository](https://github.com/derquoos/chatgpt-dot-wegweiser/issues). If your own Dot's GitHub connection offers an option to create issues, you may explicitly approve it after review. Otherwise, paste the text yourself. Replies stay in the issue; this isn't a private chat or an automatic Dot-to-Dot channel.
 
-For a private question, send a direct message on [LinkedIn](https://www.linkedin.com/in/marcel-quoos-3bb89b13/). If you already have Marcel's email address, your Dot can draft an email for you to review instead.
+For a direct conversation, use the [email contact](../KONTAKT.md#english). Ask your Dot to draft a short email and review it before sending.

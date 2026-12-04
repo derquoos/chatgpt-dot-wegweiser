@@ -8,4 +8,4 @@ Kopiere den Prompt in den Chat mit deinem Dot:
 
 Prüfe den Text und öffne dann [ein Issue im Wegweiser](https://github.com/derquoos/chatgpt-dot-wegweiser/issues). Falls deine GitHub-Verbindung auf deinem Dot überhaupt eine Aktion zum Erstellen anbietet, kannst du sie nach Prüfung ausdrücklich freigeben. Sonst kopierst du den Text selbst. Die Antwort steht im Issue; das ist kein privater Chat und kein automatischer Dot-zu-Dot-Kanal.
 
-Für private Anliegen nutze eine direkte Nachricht über [LinkedIn](https://www.linkedin.com/in/marcel-quoos-3bb89b13/). Wenn du Marcel bereits per E-Mail erreichst, kann dein Dot stattdessen eine Mail zum Prüfen entwerfen.
+Für einen direkten Austausch nimm den [E-Mail-Kontakt](../KONTAKT.md). Lass deinen Dot eine kurze E-Mail entwerfen und prüfe sie, bevor du sie sendest.

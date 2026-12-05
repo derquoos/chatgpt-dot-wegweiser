@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Mit Beispieldaten starten, ohne Apps zu verbinden
+
+- [Kalender und E-Mail](anleitungen/apps-im-alltag.md) beginnen mit kopierbaren Beispielen im Chat. Zugriff auf eigene Daten ist freiwillig.
+
 ## 5. Dezember 2026 · Der erste E-Mail-Test
 
 - Die [E-Mail-Übung](anleitungen/apps-im-alltag.md#e-mail-vorbereiten-und-senden) führt mit einer Mail an dich selbst durch Lesen, Entwurf, Freigabe und Versandkontrolle. Kein automatischer Neuversand bei unklarem Status.

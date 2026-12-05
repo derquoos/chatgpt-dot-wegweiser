@@ -2,9 +2,15 @@
 
 [Start map](../START-HERE.en.md) · [Deutsch](../anleitungen/apps-im-alltag.md)
 
-Don't connect everything at once. Start with a question you can verify yourself. In ChatGPT, open the settings for apps or available connections, then select the provider and account you mean to use. Available apps, calendars and actions depend on your plan, workspace, device and permissions. [Connect accounts](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) · [App permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
+**No connection needed to get started.** Try the examples below directly in chat. You decide if and when to grant access to email or calendars. If you choose to connect an app later, select the provider and the right account in Settings. Available apps, calendars and actions depend on your plan, workspace, device and permissions. [Connect accounts](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) · [App permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
 
 ## Read a calendar
+
+**Try it without connecting anything:** Paste this fictional example directly into chat:
+
+> Here are two sample events for tomorrow: 9 a.m. running group, 2:30 p.m. club planning. Give me a brief overview of the day. Use only these details and say you didn't check a real calendar.
+
+**Optional: test your own calendar.**
 
 If offered, connect the app for the calendar system you actually use. Choose the correct account and start with a single calendar that contains an event you can check yourself.
 
@@ -24,7 +30,11 @@ Ask your Dot to confirm the time, time zone and end of the trial. If your accoun
 
 ## Draft and send email
 
-Make your first trial with **your own mailbox and a harmless test email**. Email yourself with the subject “Dot test: club evening” and the message “Can you prepare the checklist by Friday?” No attachments or real client data. If you don't want to connect a mailbox yet, paste only the fictional message into chat and start by drafting.
+**Try it without connecting anything:** Paste this fictional example directly into chat:
+
+> Sample email: “Can you prepare the checklist by Friday?” Draft a short reply with paragraph breaks: I'll bring the checklist on Friday. Show me only the text. Don't access a mailbox or send anything.
+
+You can stop at the draft. **Optional: test mailbox access.** If you've deliberately connected your own mailbox, send yourself a harmless email with the subject “Dot test: club evening” and the message from the example. No attachments or real client data. Then follow the steps below.
 
 ### 1. Find it: verify the mailbox
 

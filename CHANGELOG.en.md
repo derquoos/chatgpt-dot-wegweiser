@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Start with sample data, no app connection needed
+
+- [Calendar and email](guides/everyday-apps.md) start with examples you can paste directly into chat. Access to your own data is optional.
+
 ## 5 December 2026 · Your first email test
 
 - The [email exercise](guides/everyday-apps.md#draft-and-send-email) uses a message to yourself to practice finding, drafting, approving and verifying a send. No automatic retry when the sending status is unclear.

@@ -2,9 +2,15 @@
 
 [Startkarte](../START-HERE.md) · [English](../guides/everyday-apps.md)
 
-Verbinde nicht alles auf einmal. Fang mit einer Frage an, die du selbst nachprüfen kannst. Öffne in ChatGPT die Einstellungen für Apps bzw. die verfügbaren Verbindungen, wähle den Anbieter und das gewünschte Konto. Welche App, welcher Kalender und welche Aktionen verfügbar sind, hängt von deinem Tarif, Workspace, Gerät und den Freigaben ab. [Konten verbinden](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) · [App-Berechtigungen](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
+**Keine Verbindung nötig, um anzufangen.** Mit den Beispielen unten kannst du direkt im Chat üben. Du entscheidest selbst, ob und wann du Zugang zu E-Mail oder Kalender freigibst. Wenn du später eine App verbinden möchtest, wähle in den Einstellungen den Anbieter und das passende Konto. Welche App, welcher Kalender und welche Aktionen verfügbar sind, hängt von deinem Tarif, Workspace, Gerät und den Freigaben ab. [Konten verbinden](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) · [App-Berechtigungen](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
 
 ## Kalender lesen
+
+**Ohne Verbindung ausprobieren:** Kopiere dieses fiktive Beispiel direkt in den Chat:
+
+> Hier sind zwei Beispieltermine für morgen: 09:00 Laufgruppe, 14:30 Vereinsplanung. Mach mir daraus eine kurze Tagesübersicht. Nutze nur diese Angaben und sag, dass du keinen echten Kalender geprüft hast.
+
+**Optional: den eigenen Kalender testen.**
 
 Verbinde, wenn angeboten, die App für das Kalendersystem, das du tatsächlich nutzt. Wähle das passende Konto und nimm zum Test einen einzigen Kalender mit einem Termin, den du selbst überprüfen kannst.
 
@@ -24,7 +30,11 @@ Lass dir Uhrzeit, Zeitzone und Ende bestätigen. Wenn geplante Prüfungen für d
 
 ## E-Mail vorbereiten und senden
 
-Mach den ersten Versuch mit **deinem eigenen Postfach und einer harmlosen Testmail**. Schick dir selbst eine Mail mit dem Betreff „Dot-Test: Vereinsabend“ und dem Inhalt „Kannst du die Checkliste bis Freitag vorbereiten?“. Keine Anhänge, keine echten Kundendaten. Wenn du noch kein Postfach verbinden willst, kopiere nur den fiktiven Text in den Chat und beginne beim Entwurf.
+**Ohne Verbindung ausprobieren:** Kopiere dieses fiktive Beispiel direkt in den Chat:
+
+> Beispielmail: „Kannst du die Checkliste bis Freitag vorbereiten?“ Entwirf eine kurze Antwort mit Absätzen: Ich bringe die Liste am Freitag mit. Zeig mir nur den Text. Greif nicht auf ein Postfach zu und sende nichts.
+
+Damit kannst du beim Entwurf bleiben. **Optional: den Postfachzugriff testen.** Wenn du bewusst ein eigenes Postfach verbunden hast, schick dir selbst eine harmlose Mail mit dem Betreff „Dot-Test: Vereinsabend“ und dem Text aus dem Beispiel. Keine Anhänge, keine echten Kundendaten. Gehe dann die folgenden Schritte durch.
 
 ### 1. Finden: das richtige Postfach prüfen
 

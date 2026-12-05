@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Find the current version and sort the inbox
+
+- [Which version applies now?](guides/second-brain-worked-example.md#extra-test-which-version-applies-now) shows how a confirmed schedule change updates the current status without rewriting the daily log.
+- [Sort the inbox in five minutes](guides/second-brain.md#sort-your-inbox-in-five-minutes): find a home for five notes and ask when details are unclear.
+
 ## 5 December 2026 · A complete second brain walkthrough
 
 - The [fictional club open day](guides/second-brain-worked-example.md) takes one example through inbox, project page, daily log, wrap-up and retrieval.

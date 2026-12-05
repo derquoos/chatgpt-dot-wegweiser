@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Den richtigen Stand finden und den Eingang sortieren
+
+- [Was gilt jetzt?](anleitungen/second-brain-praxis.md#zusatztest-was-gilt-jetzt) zeigt, wie ein bestätigter neuer Termin den aktuellen Stand ändert, ohne das Tageslog umzuschreiben.
+- [Eingang in fünf Minuten](anleitungen/second-brain.md#den-eingang-in-f%C3%BCnf-minuten-sortieren): fünf Notizen zuordnen und bei Unklarheit nachfragen.
+
 ## 5. Dezember 2026 · Ein kompletter Second-Brain-Durchlauf
 
 - Der [fiktive Schnuppertag](anleitungen/second-brain-praxis.md) zeigt Eingang, Projektseite, Tageslog, Abschluss und Wiederfinden an einem durchgehenden Beispiel.

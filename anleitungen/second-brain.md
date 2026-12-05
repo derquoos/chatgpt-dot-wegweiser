@@ -16,7 +16,7 @@ Bitte um einen Entwurf in der Struktur der START.md. Prüfe ihn und speichere da
 
 **Bestanden:** Zwei Helfer stehen fest. Die Halle ist nicht gebucht. Datum und Anmeldung sind offen. Sinnvolle nächste Schritte: Hallenzusage klären, Termin auswählen und Zuständigkeit festlegen. Fehlt etwas in der abgelegten Datei, soll der Dot es nicht aus einem früheren Chat dazuerfinden.
 
-**Den ganzen Ablauf ansehen:** [Vom Eingang über Projektseite und Tageslog bis zum Abschluss](second-brain-praxis.md). Eine Seite reicht zum Üben.
+**Den ganzen Ablauf ansehen:** [Vom Eingang über Projektseite und Tageslog bis zum Abschluss](second-brain-praxis.md). Eine Seite reicht zum Üben. Dazu gibt es den [Zusatztest für widersprüchliche Stände](second-brain-praxis.md#zusatztest-was-gilt-jetzt).
 
 ## Was bleibt im Chat?
 
@@ -65,3 +65,17 @@ Starte mit der Projektseite. Lege neue Bereiche erst an, wenn du sie brauchst. D
 **Abschluss in fünf Zeilen:** Was war das Ziel? Was ist nachweislich fertig? Was haben wir gelernt? Was ist offen und an wen geht es? Wo liegt der geprüfte Stand? Nicht abgeschlossen nennen, was nur vorbereitet ist.
 
 **Kontrollfrage im frischen Chat:** „Was ist belegt, was wurde nur geplant und wo geht es weiter?“ Wenn die Antwort ohne alten Chat nachvollziehbar ist und auf die richtigen Seiten verweist, trägt deine Ablage. Das Wiki oder Repo dieses Wegweisers ist nicht deine private Ablage.
+
+## Den Eingang in fünf Minuten sortieren
+
+Kopiere diese fünf fiktiven Notizen in den Chat. Deine Projektseite für den Schnuppertag gibt es schon; die anderen Bereiche können einfach Überschriften auf derselben Seite sein.
+
+1. „Für den Schnuppertag haben inzwischen drei Helfer fest zugesagt, nicht zwei.“
+2. „Die allgemeine Materialcheckliste ist geprüft und passt auch für andere Veranstaltungen.“
+3. „Nach dem Schnuppertag die Materialkiste zurückbringen. Noch niemand eingeteilt.“
+4. „Irgendwann vielleicht einen Vereinsnewsletter ausprobieren.“
+5. „Samstag auf 15 Uhr, bitte ändern.“ Kein Absender und keine Angabe, welcher Termin gemeint ist.
+
+> Mach einen Sortiervorschlag. Nenne pro Notiz den Zielort und eine kurze Begründung. Frag nach, wenn Projekt, Quelle oder Zuständigkeit unklar sind. Lege nichts an, verschiebe nichts und lösche nichts, bevor ich entschieden habe.
+
+**Gegenprobe:** 1 aktualisiert das bestehende Projekt. 2 gehört ins wiederverwendbare Wissen; aus dem Projekt reicht ein Link. 3 ist eine offene Aufgabe im Projekt, ohne erfundene Zuständigkeit. 4 darf als Idee im Eingang bleiben, ohne sofort ein Projekt anzulegen. Bei 5 erst nach dem Termin und der Quelle fragen: Die Uhrzeit darf nicht heimlich den bestätigten Stand überschreiben.

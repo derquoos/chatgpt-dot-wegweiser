@@ -44,6 +44,18 @@ On Saturday in this example, the person confirms: “The open day went ahead. Th
 
 The event is complete. Returning the box isn't. Keep the reviewed template and wrap-up, not every draft. Decide whether the remaining task needs a handoff.
 
+## Extra test: Which version applies now?
+
+Try this variation **before the wrap-up**. The original walkthrough above stays unchanged. Your project page and Wednesday log say Saturday at **2 p.m.** Now this fictional message arrives:
+
+> Friday · Confirmation from the hall manager: “The open day now starts on Saturday at 3 p.m. Please use the new time.”
+
+> Draft the change: What do you update on the project page, what goes in Friday's daily log, and what stays unchanged on Wednesday? Point to the source. Don't save anything yet.
+
+**How to check:** The project page now shows **3 p.m.** and cites Friday's confirmation. Friday's log records the move from 2 p.m. to 3 p.m. Wednesday's log stays as it was: 2 p.m. was correct at that point. The time change doesn't alter who has agreed to help or who owns registration.
+
+Then ask: **“What time does it start, and how do you know?”** The answer should say 3 p.m. and cite the Friday confirmation. If your Dot can only read Wednesday's log, it should say it couldn't verify the current time. A newer guess doesn't override an older confirmation: the source and what it establishes matter more than the date alone.
+
 ## Find it again later
 
 Give your Dot only the project page and the approved notes it links to. Ask: “What was decided, what is confirmed to have happened, and what's still open?” It should distinguish Saturday at 2 p.m., the completed event and the box that still needs returning. If it can't read a linked note, it should say so instead of filling the gap from an old chat.

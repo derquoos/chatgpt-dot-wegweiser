@@ -44,6 +44,18 @@ Im Beispiel bestätigt der Mensch am Samstag: „Der Schnuppertag hat stattgefun
 
 Die Veranstaltung ist abgeschlossen. Die Rückgabe ist es nicht. Bewahre die geprüfte Vorlage und den Abschluss auf, nicht sämtliche Entwürfe. Entscheide selbst, ob du die Restaufgabe als Übergabe festhältst.
 
+## Zusatztest: Was gilt jetzt?
+
+Spiel diese Variante **vor dem Abschluss** durch. Der ursprüngliche Ablauf oben bleibt unverändert. Deine Projektseite und das Mittwochslog nennen Samstag, **14 Uhr**. Jetzt kommt diese fiktive Nachricht dazu:
+
+> Freitag · Bestätigung der Hallenverwaltung: „Der Schnuppertag beginnt am Samstag doch erst um 15 Uhr. Bitte nutzt die neue Uhrzeit.“
+
+> Zeig mir die Änderung als Entwurf: Was änderst du auf der Projektseite, was kommt am Freitag ins Tageslog, und was bleibt vom Mittwoch unverändert? Nenne die Fundstelle. Speichere noch nichts.
+
+**Gegenprobe:** Auf der Projektseite steht als aktuelle Uhrzeit **15 Uhr**, mit Verweis auf die Bestätigung vom Freitag. Das Freitagslog hält fest: von 14 auf 15 Uhr verschoben. Das Mittwochslog bleibt stehen, denn dort waren 14 Uhr zum damaligen Zeitpunkt richtig. Weder Helfer noch Zuständigkeiten werden deswegen geändert.
+
+Frag danach: **„Wann geht’s los, und woher weißt du das?“** Die Antwort muss 15 Uhr nennen und auf die Bestätigung vom Freitag verweisen. Wenn dein Dot nur das Mittwochslog lesen kann, soll er sagen, dass die aktuell gültige Uhrzeit damit nicht geprüft ist. Eine neuere Vermutung zählt übrigens nicht mehr als eine ältere Bestätigung: Wichtig sind Quelle und Verbindlichkeit, nicht nur das Datum.
+
 ## Später wiederfinden
 
 Gib deinem Dot nur die Projektseite und die dort verlinkten, freigegebenen Notizen. Frage: „Was wurde entschieden, was ist nachweislich passiert und was ist noch offen?“ Er sollte Samstag um 14 Uhr, den durchgeführten Schnuppertag und die offene Materialrückgabe unterscheiden. Falls er eine verlinkte Notiz nicht lesen kann, soll er das sagen, statt den Rest aus dem alten Chat zu ergänzen.

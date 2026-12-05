@@ -16,7 +16,7 @@ Ask for a draft using START.md. Review it and save your project note. In a fresh
 
 **Pass:** Two volunteers are confirmed. The venue is not booked. The date and registration owner are unknown. Useful next steps: confirm the venue, choose a date, and assign registration. If the file leaves something out, the Dot should not invent it or pull it in from an earlier chat.
 
-**See the full workflow:** [From inbox through project page and daily log to wrap-up](second-brain-worked-example.md). One page is enough to practice.
+**See the full workflow:** [From inbox through project page and daily log to wrap-up](second-brain-worked-example.md). One page is enough to practice. Try the [extra test for conflicting versions](second-brain-worked-example.md#extra-test-which-version-applies-now) too.
 
 ## What stays in chat?
 
@@ -65,3 +65,17 @@ Start with one project page and add the other sections only when you need them. 
 **Closeout in five lines:** What was the goal? What is demonstrably finished? What did you learn? What remains, and who takes it over? Where is the verified record? Do not mark something complete if it was only drafted.
 
 **Test in a fresh chat:** “What is verified, what is just planned, and where should I pick up?” If the answer can be reconstructed without the previous chat and points to the right pages, the structure works. This guide's repository is not your private workspace.
+
+## Sort your inbox in five minutes
+
+Paste these five fictional notes into chat. You already have a project page for the open day; the other areas can just be headings on the same page.
+
+1. “Three helpers are now confirmed for the open day, not two.”
+2. “The general supplies checklist has been reviewed and can be reused for other events.”
+3. “Return the supply box after the open day. Nobody is assigned yet.”
+4. “Maybe start a club newsletter sometime.”
+5. “Move Saturday to 3 p.m., please.” No sender or indication of which event this refers to.
+
+> Suggest where to put each note and give a short reason. Ask if the project, source or owner is unclear. Don't create, move or delete anything until I decide.
+
+**How to check:** 1 updates the existing project. 2 goes in reusable reference material; the project only needs a link. 3 is an open project task without an invented owner. 4 can stay in the inbox as an idea without becoming a new project yet. For 5, first ask which event it means and where the message came from. Don't silently overwrite a confirmed time.

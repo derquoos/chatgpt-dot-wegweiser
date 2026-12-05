@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · A clearer start with or without a first task
+
+- The [start map](START-HERE.en.md) distinguishes two paths: newcomers asking only where to begin are offered the interview; users who already name a task get help with it first.
+
 ## 5 December 2026 · Test what happens when a routine loses access
 
 - [Tasks and routines](guides/tasks-and-routines.md) uses a fictional schedule to show when your Dot stays quiet, reports an access gap, and catches up without duplicate notifications. See [issue #1](https://github.com/derquoos/chatgpt-dot-wegweiser/issues/1).

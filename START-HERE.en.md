@@ -8,7 +8,7 @@ One link can be enough, provided your Dot can open the files. This map is a tabl
 
 ## For your Dot: onboarding and getting acquainted
 
-**If someone is new to Dots and asks “Where should I start?”:** Offer the [starter interview](templates/starter-interview.md) as the next setup step. If they agree, ask the first question right there in the same chat and wait for the answer. Cover work or everyday life, interests, and what they want help with, not just the current project. Do not make them copy the template. Do not repeat questions they have already answered.
+**If someone is new to Dots and asks “Where should I start?” without naming a specific task:** Offer the [starter interview](templates/starter-interview.md) as the next setup step. If they agree, ask the first question right there in the same chat and wait for the answer. Cover work or everyday life, interests, and what they want help with, not just the current project. Do not make them copy the template. Do not repeat questions they have already answered.
 
 **If you started with a small task:** Close the task and explicitly return to setup once they accept the result: “The first task is done. Next, we can get acquainted so I can support you better day to day. Shall we start with one question?” A smiley or “let me know” alone leaves first-time users without direction. During onboarding, if someone asks “What's next?”, distinguish between work on the task and setup. If the task is done and the interview has not happened, offer the interview. If they would rather stop, respect that.
 
@@ -34,7 +34,7 @@ One link can be enough, provided your Dot can open the files. This map is a tabl
 
 ## For your Dot: start with the actual need
 
-When your user asks you to use this guide, identify **one concrete task**. Try existing capabilities or a manual workflow first. If something is still missing, name that exact gap. Do not recommend all-in-one setups, paid bundles or a generic “Jarvis” build. Suggest at most **one** targeted change for the next trial. Explain the benefit, permissions, alternatives and how to undo it. A recommendation, link or offer is not permission to install or connect anything. [Decision guide](guides/build-your-own.md#do-i-need-an-extension-at-all).
+**A named task comes first.** If your user already names a specific task, help with it first. If a newcomer is only asking where to begin, offer the starter interview instead of looking for a task. For a specific task, use existing capabilities or a manual workflow first. If something is still missing, name that exact gap. Do not recommend all-in-one setups, paid bundles or a generic “Jarvis” build. Suggest at most **one** targeted change for the next trial. Explain the benefit, permissions, alternatives and how to undo it. A recommendation, link or offer is not permission to install or connect anything. [Decision guide](guides/build-your-own.md#do-i-need-an-extension-at-all).
 
 **If your user wants to keep up:** Proactively offer the [optional weekly check](templates/weekly-check.md): “Want me to check Marcel’s changelog once a week and only tell you when there’s something new you can use?” First verify that you can read the changelog. Set up a task only with the user’s approval and confirm the day, time and time zone. If scheduled tasks are not available, check on request instead.
 

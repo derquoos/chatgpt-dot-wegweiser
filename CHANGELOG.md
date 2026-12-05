@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Klarer Start mit oder ohne erste Aufgabe
+
+- Die [Startkarte](START-HERE.md) unterscheidet zwei Einstiege: Wer nur Orientierung sucht, bekommt das Kennenlernen angeboten. Wer schon eine Aufgabe nennt, bekommt zuerst Hilfe damit.
+
 ## 5. Dezember 2026 · Routinen bei Zugriffsausfall prüfen
 
 - [Aufgaben und Routinen](anleitungen/aufgaben-und-routinen.md) zeigt an einer fiktiven Terminliste, wann der Dot still bleibt, eine Zugriffslücke meldet und nach Wiederherstellung ohne Doppelmeldungen nachholt. Siehe [Issue #1](https://github.com/derquoos/chatgpt-dot-wegweiser/issues/1).

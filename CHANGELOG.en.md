@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Pause a project and take a page with you
+
+- [Pause a project](guides/second-brain-worked-example.md#pause-a-project-and-pick-it-up-again): leave three lines for your return and recheck old deadlines.
+- [Markdown trial](guides/second-brain.md#take-a-project-page-with-you-as-markdown): test a copy first and check access to sources separately.
+
 ## 5 December 2026 · Two projects, one Dot chat
 
 - [Practice switching projects](guides/second-brain.md#two-projects-in-the-same-chat): keep two fictional snapshots separate, switch back and ask when the project is unclear.

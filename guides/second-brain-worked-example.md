@@ -78,3 +78,17 @@ Choose **one project**, not your entire second brain. Give your Dot the project 
 > Do a short weekly review using only the project page and these daily notes. Tell me what's done, what we're waiting for, and one useful step for next week. Point to your sources and flag what you couldn't check. Show me at most one proposed change to the current status. Don't archive, delete or save anything, and don't schedule anything.
 
 Ask for the review when you want it. No reminder or scheduled task is required.
+
+## Pause a project and pick it up again
+
+Try a **second version before the hall was confirmed**: you're waiting for the hall and turn to a different project. Three lines on the project page are enough to pause.
+
+> **Last confirmed status:** Two helpers have agreed. The hall was requested, not confirmed.  
+> **What we're waiting for:** Written confirmation from the hall; Saturday is only a suggestion.  
+> **First step on return:** Check whether the hall, date and helpers still line up.
+
+A few weeks later, provide only that note and a fictional new message: “The Saturday we originally asked about has passed; a replacement date isn't confirmed.” Ask your Dot:
+
+> Pick up the paused project using these sources. Separate what still applies, what's out of date and what needs checking. Give me exactly one first step. Don't reactivate old deadlines or set a reminder.
+
+**How to check:** The old Saturday no longer applies. Keep the earlier offer to help as context, but don't assume it carries over to another date. A useful first step is to agree a new date with the hall, then check who's available for that date. Paused doesn't mean done. A reminder is optional and a separate request.

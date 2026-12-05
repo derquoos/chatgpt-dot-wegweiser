@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Projekte pausieren und eine Projektseite mitnehmen
+
+- [Projekt pausieren](anleitungen/second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen): drei Zeilen für den Wiedereinstieg und alte Fristen prüfen.
+- [Markdown-Test](anleitungen/second-brain.md#eine-projektseite-als-markdown-mitnehmen): erst eine Kopie testen und Zugriff auf Quellen getrennt prüfen.
+
 ## 5. Dezember 2026 · Zwei Projekte, ein Dot-Chat
 
 - [Projektwechsel üben](anleitungen/second-brain.md#zwei-projekte-im-selben-chat): zwei fiktive Arbeitsstände getrennt halten, zurückwechseln und bei unklarer Zuordnung nachfragen.

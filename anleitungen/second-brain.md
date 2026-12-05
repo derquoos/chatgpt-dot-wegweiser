@@ -16,7 +16,7 @@ Bitte um einen Entwurf in der Struktur der START.md. Prüfe ihn und speichere da
 
 **Bestanden:** Zwei Helfer stehen fest. Die Halle ist nicht gebucht. Datum und Anmeldung sind offen. Sinnvolle nächste Schritte: Hallenzusage klären, Termin auswählen und Zuständigkeit festlegen. Fehlt etwas in der abgelegten Datei, soll der Dot es nicht aus einem früheren Chat dazuerfinden.
 
-**Den ganzen Ablauf ansehen:** [Vom Eingang über Projektseite und Tageslog bis zum Abschluss](second-brain-praxis.md). Eine Seite reicht zum Üben. Dazu gibt es den [Zusatztest für widersprüchliche Stände](second-brain-praxis.md#zusatztest-was-gilt-jetzt).
+**Den ganzen Ablauf ansehen:** [Vom Eingang über Projektseite und Tageslog bis zum Abschluss](second-brain-praxis.md). Eine Seite reicht zum Üben. Wenn das Projekt erst mal liegen bleibt: [Pausieren und wieder aufnehmen](second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen). Dazu gibt es den [Zusatztest für widersprüchliche Stände](second-brain-praxis.md#zusatztest-was-gilt-jetzt).
 
 ## Was bleibt im Chat?
 
@@ -96,3 +96,13 @@ Kopiere diese fünf fiktiven Notizen in den Chat. Deine Projektseite für den Sc
 > Mach einen Sortiervorschlag. Nenne pro Notiz den Zielort und eine kurze Begründung. Frag nach, wenn Projekt, Quelle oder Zuständigkeit unklar sind. Lege nichts an, verschiebe nichts und lösche nichts, bevor ich entschieden habe.
 
 **Gegenprobe:** 1 aktualisiert das bestehende Projekt. 2 gehört ins wiederverwendbare Wissen; aus dem Projekt reicht ein Link. 3 ist eine offene Aufgabe im Projekt, ohne erfundene Zuständigkeit. 4 darf als Idee im Eingang bleiben, ohne sofort ein Projekt anzulegen. Bei 5 erst nach dem Termin und der Quelle fragen: Die Uhrzeit darf nicht heimlich den bestätigten Stand überschreiben.
+
+## Eine Projektseite als Markdown mitnehmen
+
+Teste erst **eine private Projektseite**, nicht das ganze Second Brain. Wenn dein Werkzeug keinen Markdown-Export anbietet, kopiere den nötigen Text selbst in eine private `START.md`. Verschiebe oder lösche das Original nicht. Die [Vorlage](../vorlagen/START.md) hilft bei der Struktur.
+
+1. **Nur das Nötige kopieren:** Ziel, aktueller und datierter Stand, Entscheidungen, offene Punkte, nächster Schritt und erlaubte Quellen. Keine Zugangsdaten, keine kompletten Chatverläufe und keine sensiblen Anhänge als Standard.
+2. **Links im Ziel prüfen:** Ein Link oder Dateipfad transportiert keine Datei und vergibt keinen Zugriff. Ersetze Links, die am neuen Ort nicht funktionieren, nur durch freigegebene Quellen. Was nicht mitkommt, markiere als „Quelle fehlt“.
+3. **Eine Probe machen:** Öffne die Kopie am Zielort. Gib deinem Dot nur diese Datei und frag: „Wo stehen wir, was kommt als Nächstes und welche Quelle kannst du tatsächlich öffnen?“ Erst wenn das klappt, entscheide, ob die Kopie künftig führend wird. Bis dahin bleibt das Original maßgeblich.
+
+**Fiktiver Test:** Die Kopie enthält „Halle schriftlich bestätigt“ und verweist auf einen Anhang, der nur in der alten Ablage liegt. Der Dot darf berichten, dass die Projektseite die Bestätigung nennt. Er darf nicht behaupten, die Bestätigung selbst gelesen zu haben.

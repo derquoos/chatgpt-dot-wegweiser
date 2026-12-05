@@ -78,3 +78,17 @@ Wähle **ein Projekt**, nicht dein ganzes Second Brain. Gib deinem Dot die Proje
 > Mach einen kurzen Wochencheck nur mit der Projektseite und diesen Tagesnotizen. Sag mir, was erledigt ist, worauf wir warten und welcher eine Schritt nächste Woche sinnvoll wäre. Nenne die Fundstellen und markiere, was du nicht prüfen konntest. Zeig mir höchstens eine Änderung am aktuellen Stand als Entwurf. Archiviere, lösche und speichere nichts und lege keinen Termin an.
 
 Der Check funktioniert auf Zuruf. Du brauchst weder eine Erinnerung noch eine geplante Aufgabe.
+
+## Ein Projekt pausieren und wieder aufnehmen
+
+Spiel mit dem Schnuppertag eine **zweite Variante vor der Hallenzusage** durch: Ihr wartet auf die Halle und steckt Zeit in ein anderes Projekt. Zum Pausieren genügen drei Zeilen auf der Projektseite.
+
+> **Letzter bestätigter Stand:** Zwei Helfer haben zugesagt. Die Halle ist nur angefragt.  
+> **Worauf wir warten:** Schriftliche Hallenzusage; Samstag ist nur ein Vorschlag.  
+> **Erster Schritt beim Wiedereinstieg:** Prüfen, ob Halle, Datum und Helfer noch zusammenpassen.
+
+Einige Wochen später legst du nur diese Notiz und eine fiktive neue Nachricht vor: „Der ursprünglich angefragte Samstag ist vorbei; für einen Ersatztermin gibt es noch keine Bestätigung.“ Sag deinem Dot:
+
+> Nimm das pausierte Projekt mit diesen Quellen wieder auf. Trenne, was noch gilt, was überholt ist und was neu geprüft werden muss. Gib mir genau einen ersten Schritt. Reaktiviere keine alten Fristen und richte keine Erinnerung ein.
+
+**Gegenprobe:** Der alte Samstag ist nicht mehr aktuell. Die frühere Helferzusage bleibt als Information erhalten, gilt aber nicht automatisch für einen neuen Termin. Sinnvoller erster Schritt: ein neues Datum mit der Halle klären. Erst danach Zusagen für dieses Datum prüfen. Pausiert heißt nicht erledigt. Eine Erinnerung ist freiwillig und ein eigener Auftrag.

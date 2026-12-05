@@ -16,7 +16,7 @@ Ask for a draft using START.md. Review it and save your project note. In a fresh
 
 **Pass:** Two volunteers are confirmed. The venue is not booked. The date and registration owner are unknown. Useful next steps: confirm the venue, choose a date, and assign registration. If the file leaves something out, the Dot should not invent it or pull it in from an earlier chat.
 
-**See the full workflow:** [From inbox through project page and daily log to wrap-up](second-brain-worked-example.md). One page is enough to practice. Try the [extra test for conflicting versions](second-brain-worked-example.md#extra-test-which-version-applies-now) too.
+**See the full workflow:** [From inbox through project page and daily log to wrap-up](second-brain-worked-example.md). One page is enough to practice. If work needs to wait, [pause a project and pick it up again](second-brain-worked-example.md#pause-a-project-and-pick-it-up-again). Try the [extra test for conflicting versions](second-brain-worked-example.md#extra-test-which-version-applies-now) too.
 
 ## What stays in chat?
 
@@ -96,3 +96,13 @@ Paste these five fictional notes into chat. You already have a project page for 
 > Suggest where to put each note and give a short reason. Ask if the project, source or owner is unclear. Don't create, move or delete anything until I decide.
 
 **How to check:** 1 updates the existing project. 2 goes in reusable reference material; the project only needs a link. 3 is an open project task without an invented owner. 4 can stay in the inbox as an idea without becoming a new project yet. For 5, first ask which event it means and where the message came from. Don't silently overwrite a confirmed time.
+
+## Take a project page with you as Markdown
+
+Test with **one private project page**, not your entire second brain. If your tool doesn't export Markdown, copy the necessary text into a private `START.md` yourself. Don't move or delete the original. Use the [template](../templates/START.md) for a starting structure.
+
+1. **Copy only what's needed:** goal, dated current status, decisions, open items, next step and approved sources. Don't include credentials, full chat histories or sensitive attachments by default.
+2. **Check links at the destination:** a link or file path doesn't carry the file or grant access. Replace links that don't work at the new location only with authorized sources. Mark anything you can't take with you as “source missing.”
+3. **Test before switching:** Open the copy at the destination. Give your Dot only that file and ask, “Where do things stand, what's next, and which source can you actually open?” If the test works, decide whether the copy should become the source of truth. Until then, the original stays authoritative.
+
+**Fictional test:** The copy says “hall confirmed in writing” and links to an attachment that only exists in the old workspace. Your Dot can report what the project page says, but it can't claim to have read the confirmation itself.

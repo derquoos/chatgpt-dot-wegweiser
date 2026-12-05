@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · A five-minute first try
+
+- The [short conversation](guides/use-cases.md#five-minute-test-you-can-correct-your-dot-at-any-time) shows how to correct a first reply in the same chat and stop when you're done. No app connection needed.
+
 ## 5 December 2026 · Teams and conversation notes in practice
 
 - [Teams](guides/everyday-apps.md#teams-as-a-next-step): Separate decisions, tasks and open questions in a fictional chat. Connecting Teams is optional.

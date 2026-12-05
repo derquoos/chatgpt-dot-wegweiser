@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Fünf Minuten für den ersten Aha-Moment
+
+- Der [Mini-Dialog](anleitungen/praxisfaelle.md#5-minuten-test-du-kannst-deinen-dot-jederzeit-korrigieren) zeigt, wie du eine erste Antwort im selben Chat korrigierst und dann einfach aufhörst. Keine Verbindung nötig.
+
 ## 5. Dezember 2026 · Teams und Gesprächsnotizen vertiefen
 
 - [Teams](anleitungen/apps-im-alltag.md#teams-als-n%C3%A4chster-schritt): In einem fiktiven Chat Beschlüsse, Aufgaben und offene Fragen trennen. Echtes Teams bleibt freiwillig.

@@ -16,6 +16,18 @@ Ist dein Bereich nicht dabei? Beschreib ihn in einem Satz und sag, was heute lei
 
 Danach kannst du dein [Profil vertiefen](../vorlagen/startinterview.md) oder den geprüften Stand im [Second Brain](second-brain.md) festhalten.
 
+## 5-Minuten-Test: Du kannst deinen Dot jederzeit korrigieren
+
+Tippe oder diktiere diese Sätze nacheinander. Du brauchst weder eine App-Verbindung noch echte Daten.
+
+**Du:** „Hilf mir, den Einkauf fürs Wochenende zu planen.“  
+**Dot:** „Ich kann dir eine Liste für Frühstück, Mittag und Abend machen.“  
+**Du:** „Nur fürs Frühstück, für zwei Personen. Kaffee haben wir schon.“  
+**Dot:** „Dann nur: vier Brötchen, vier Eier, Obst und etwas fürs Brötchen. Den Kaffee lasse ich weg.“  
+**Du:** „So passt’s. Für heute reicht’s.“
+
+Die Antworten sind Beispiele. Entscheidend ist, dass dein Dot auf die Korrektur eingeht: Frühstück statt Wochenendeinkauf, für zwei Personen, ohne Kaffee. Du brauchst keinen neuen Chat und keinen besonderen Prompt. Wenn er trotzdem zu viel vorschlägt, sag einfach: „Mach die Liste kürzer und nenne nur, was noch fehlt.“ Nach „Für heute reicht’s“ musst du nichts speichern oder planen.
+
 ## Praxisübung: Eine Vorlage wiederverwenden
 
 Du brauchst dafür keine App-Verbindung und keine echten Vereinsdaten. Beginne im selben Dot-Chat und nutze diese zwei Aufträge:

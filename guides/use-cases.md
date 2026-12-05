@@ -16,6 +16,18 @@ If your field is not listed, describe it in a sentence and say what should get e
 
 Afterward, [build out your profile](../templates/starter-interview.md) or save the reviewed result in your [second brain](second-brain.md).
 
+## Five-minute test: You can correct your Dot at any time
+
+Type or dictate these messages one at a time. No app connection or real data needed.
+
+**You:** “Help me plan the weekend shopping.”  
+**Dot:** “I can make a list for breakfast, lunch and dinner.”  
+**You:** “Just breakfast, for two people. We already have coffee.”  
+**Dot:** “Then just four rolls, four eggs, some fruit and a topping for the rolls. I'll leave coffee off the list.”  
+**You:** “Looks good. That's enough for today.”
+
+The replies are examples. What matters is that your Dot follows the correction: breakfast instead of the full weekend shop, for two people, no coffee. You don't need a new chat or a special prompt. If it still suggests too much, say, “Make it shorter and list only what we still need.” After “That's enough for today,” you don't need to save or schedule anything.
+
 ## Practice: Reuse a template
 
 You don't need to connect an app or use real club data. Start in the same Dot chat and try these two requests:

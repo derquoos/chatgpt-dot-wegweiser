@@ -78,6 +78,8 @@ Du kannst jederzeit sagen: „Für heute reicht’s. Sag mir kurz, wo wir stehen
 - **Im Auto:** OpenAI nennt [Apple CarPlay](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay) auch für Dot-Anrufe. Prüfe im Stand, ob dein Dot dort verfügbar ist. Unterwegs nur freihändig, wenn es erlaubt ist und dich nicht ablenkt. Keine Einrichtung, Bildschirmbedienung oder Freigaben während der Fahrt.
 - **Abkürzung auf dem iPhone:** Falls verfügbar, kannst du über die [Kurzbefehle-Aktion zum Öffnen deines Dot](https://learn.chatgpt.com/docs/dots/channels) direkt Chat, Diktat oder Anruf starten.
 
+Für fiktive oder freigegebene Transkripte, Handyaufzeichnungen und KI-Diktiergeräte: [Vom gesprochenen Wort zum brauchbaren Protokoll](anleitungen/gespraechsnotizen.md).
+
 ## Was du verbinden kannst
 
 Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps. [Kalender einmal lesen und bei Bedarf als Routine prüfen](anleitungen/apps-im-alltag.md#kalender-lesen) oder [eine Testmail finden, entwerfen und bewusst senden](anleitungen/apps-im-alltag.md#e-mail-vorbereiten-und-senden).
@@ -132,7 +134,7 @@ Wir liefern [Anleitungen, Bauaufträge und Prüffragen](anleitungen/selber-bauen
 
 ## Was kommt noch?
 
-Geplant sind vertiefte Praxisbeispiele für E-Mail, Kalender, Teams und Übergaben zwischen Assistenten. Später zeigen wir, wie du einen eigenen kleinen Hintergrundjob planst und überprüfst. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.
+Den [Teams-Praxisfall für Fortgeschrittene](anleitungen/apps-im-alltag.md#teams-als-n%C3%A4chster-schritt) kannst du schon ausprobieren. Weitere Beispiele für Übergaben zwischen Assistenten sind geplant. Später zeigen wir, wie du einen eigenen kleinen Hintergrundjob planst und überprüfst. Außerdem: Recherche, Gegenprüfung, Werkzeuge mit fiktiven Daten und kreative Veröffentlichungen. [Die ganze Roadmap](ROADMAP.md). Fertige Ergänzungen landen im Änderungslog.
 
 ## Hilf mit, den Wegweiser besser zu machen
 

@@ -60,6 +60,18 @@ If sending isn't available or you don't want to approve it, you can copy and sen
 
 ## Teams as a next step
 
-Reading and replying need separate tests. If Teams is available, choose one authorized chat or channel and ask your Dot to find a known test message with a link. That doesn't show that it covers all chats or can send for you. Ask for a draft first. A detailed Teams workflow will follow.
+**An optional exercise for experienced users.** You can try it in chat without connecting Teams. Copy this fictional thread:
+
+> Alex: “We could move the club evening to Friday.”  
+> Kim: “Friday is confirmed. I'll book the room by Wednesday.”  
+> Sam: “Do we still need a drinks list?”  
+>
+> Separate decisions, agreed tasks and open questions. Point to the message that supports each item. Don't invent an owner or deadline, and don't publish anything.
+
+**How to check the result:** Friday is confirmed. Kim will book the room by Wednesday; the booking isn't done yet. The drinks list is open. The earlier suggestion and the later confirmation are not two separate decisions.
+
+**Optional with Teams:** If your organization approves access and your Dot can read Teams, choose one authorized thread. Ask it to state which portion it checked and link to the source messages. Missing replies or attachments aren't proof that they don't exist. Have your Dot draft any reply first. Sending is a separate step that requires the right permission and your explicit approval of the destination and text.
+
+Working with a spoken meeting instead of a chat? See the [conversation notes guide](conversation-notes.md). A handoff often needs only the outcome, owner, deadline and an authorized source reference. Don't copy the entire chat into another workspace.
 
 A [private GitHub mailbox](private-mailbox.md) is another option: two people use their respective Dots to help read, draft and review. It is not an official bot-to-bot channel, or a way to contact Marcel.

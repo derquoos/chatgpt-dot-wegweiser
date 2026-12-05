@@ -80,6 +80,8 @@ You can always say, “That's enough for today. Tell me where we left off.” If
 - **In the car:** OpenAI also lists [Apple CarPlay](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay) for Dot calls. Check whether your Dot is available there while parked. On the road, use hands-free only where legal and safe. Do not set up features, handle the screen or approve actions while driving.
 - **iPhone shortcut:** If available, the [Apple Shortcuts action to open your Dot](https://learn.chatgpt.com/docs/dots/channels) can start messaging, dictation or a call.
 
+For fictional or authorized transcripts, phone recordings and AI recorders: [Turn spoken words into useful meeting notes](guides/conversation-notes.md).
+
 ## What to connect
 
 Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps. [Read your calendar once and optionally set up a routine](guides/everyday-apps.md#read-a-calendar), or [find, draft and deliberately send a test email](guides/everyday-apps.md#draft-and-send-email).
@@ -134,7 +136,7 @@ We offer [guides, build briefs and checks](guides/build-your-own.md), not ready-
 
 ## What's next?
 
-Future examples will go deeper into email, calendars, Teams, handoffs and building a small background task you can verify. The [roadmap](ROADMAP.en.md) lists what's planned; available additions appear in the changelog.
+The [Teams exercise for experienced users](guides/everyday-apps.md#teams-as-a-next-step) is ready to try. Future examples will go deeper into handoffs and building a small background task you can verify. The [roadmap](ROADMAP.en.md) lists what's planned; available additions appear in the changelog.
 
 ## Help improve this guide
 

@@ -60,6 +60,18 @@ Fehlt die Sendefunktion oder möchtest du sie nicht freigeben, kopiere den Entwu
 
 ## Teams als nächster Schritt
 
-Lesen und Antworten sind getrennte Tests. Wenn Teams bei dir verfügbar ist, nimm einen einzigen freigegebenen Chat oder Kanal und lass deinen Dot eine bekannte Testnachricht mit Link suchen. Das heißt nicht, dass er alle Chats erfasst oder in deinem Namen senden kann. Für eine erste Antwort lass einen Entwurf erstellen. Ein ausführlicher Teams-Workflow kommt später.
+**Vertiefung für Fortgeschrittene.** Der Praxisfall funktioniert im Chat, ohne dass du Teams verbinden musst. Kopiere diesen erfundenen Verlauf:
+
+> Alex: „Wir könnten den Vereinsabend auf Freitag verschieben.“  
+> Kim: „Freitag ist bestätigt. Ich reserviere den Raum bis Mittwoch.“  
+> Sam: „Brauchen wir noch eine Getränkeliste?“  
+>
+> Trenne Beschlossenes, zugesagte Aufgaben und offene Fragen. Zeig mir pro Punkt die passende Nachricht. Erfinde keine zuständige Person oder Frist und veröffentliche nichts.
+
+**Woran du das Ergebnis prüfst:** Freitag ist beschlossen. Kim übernimmt die Raumreservierung bis Mittwoch; sie ist noch nicht erledigt. Die Getränkeliste ist offen. Der frühere Vorschlag und die spätere Bestätigung sind nicht zwei separate Entscheidungen.
+
+**Optional mit Teams:** Wenn deine Organisation den Zugriff freigibt und dein Dot Teams lesen kann, wähle genau einen erlaubten Thread. Lass ihn den geprüften Ausschnitt nennen und die Fundstellen verlinken. Nicht sichtbare Antworten oder Anhänge sind keine Bestätigung dafür, dass es sie nicht gibt. Lass dir eine mögliche Antwort erst als Entwurf zeigen. Senden ist ein eigener Schritt und setzt die passende Berechtigung und dein ausdrückliches Okay für Ziel und Text voraus.
+
+Geht es um ein gesprochenes Meeting statt eines Chats? Nutze den [Leitfaden für Gesprächsnotizen](gespraechsnotizen.md). Für eine Übergabe reichen oft Ergebnis, Zuständigkeit, Frist und die freigegebene Fundstelle. Kopiere nicht den ganzen Chat in einen anderen Arbeitsbereich.
 
 Ein [privater GitHub-Briefkasten](privater-briefkasten.md) ist eine andere Möglichkeit: zwei Menschen lassen sich von ihren jeweiligen Dots beim Lesen, Entwerfen und Prüfen helfen. Das ist weder ein offizieller Bot-zu-Bot-Kanal noch ein Teil von Marcels persönlichem Kontakt.

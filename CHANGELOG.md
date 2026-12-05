@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Teams und Gesprächsnotizen vertiefen
+
+- [Teams](anleitungen/apps-im-alltag.md#teams-als-n%C3%A4chster-schritt): In einem fiktiven Chat Beschlüsse, Aufgaben und offene Fragen trennen. Echtes Teams bleibt freiwillig.
+- [Gesprächsnotizen](anleitungen/gespraechsnotizen.md): Fiktives Meeting auswerten, Ergebnisse gegenlesen und Diktat, Handy-/Teams-Aufzeichnung und KI-Diktiergerät unterscheiden.
+
 ## 5. Dezember 2026 · Von der gesprochenen Idee zum ersten Schritt
 
 - Die [30-Sekunden-Übung](README.md#eine-idee-in-30-sekunden-festhalten) macht aus einer gesprochenen oder getippten Idee ein klares Ziel, eine Rückfrage und einen ersten Schritt. Keine App-Verbindung nötig.

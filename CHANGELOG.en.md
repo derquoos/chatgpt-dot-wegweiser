@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Teams and conversation notes in practice
+
+- [Teams](guides/everyday-apps.md#teams-as-a-next-step): Separate decisions, tasks and open questions in a fictional chat. Connecting Teams is optional.
+- [Conversation notes](guides/conversation-notes.md): Review a fictional meeting and distinguish dictation, phone/Teams recordings and AI recorders.
+
 ## 5 December 2026 · From a spoken idea to a first step
 
 - The [30-second exercise](README.en.md#capture-an-idea-in-30-seconds) turns a spoken or typed idea into a goal, one follow-up question and a first step. No app connection needed.

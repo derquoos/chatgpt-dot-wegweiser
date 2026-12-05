@@ -8,9 +8,9 @@ These are **planned** practical examples, not finished features or promises for 
 | --- | --- |
 | Everyday use | [Tasks and routines](guides/tasks-and-routines.md) is the starting point. Further examples will cover morning briefings and other verifiable everyday workflows. |
 | More on email and calendars | Distinguish reading, drafting, approval and sending. Prepare for calendar events and find conflicts without changing anything by default. |
-| Teams in practice | Read one authorized chat or channel, show sources and draft replies. Check what your account permits and what needs approval. |
+| Further Teams examples | The [Teams practice exercise](guides/everyday-apps.md#teams-as-a-next-step) is available. Next: turn reviewed chat findings into a clear handoff. |
 | A second brain across projects | Separate your inbox, active projects, reference material, sources and decisions. Continue from a project page or a Markdown folder without duplicating context. |
-| Voice and conversation notes | Turn your dictated ideas or authorized notes into actions and decisions, and check names, commitments and open items against the source. |
+| Further conversation note examples | The [conversation notes guide](guides/conversation-notes.md) is available. Next: retrieve and follow up on confirmed decisions and tasks. |
 | Collaboration and handoffs | Build on private mailboxes, make ownership and outcomes clear and review handoffs before another Dot or tool acts. |
 | Codex and Python in the background | The [folder check build brief](beispiele/python-ordnercheck/README.en.md) is already available. A follow-up will help you design your own background job: local or cloud, dry run, logging and an off switch. No ready-made hooks or plugins. |
 | Research, second opinions and model choice | Verify a claim against sources, ask a second AI for counterarguments, and explain when a different model actually helps. |

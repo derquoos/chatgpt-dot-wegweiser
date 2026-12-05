@@ -68,6 +68,21 @@ Starte mit der Projektseite. Lege neue Bereiche erst an, wenn du sie brauchst. D
 
 **Dranbleiben, ohne alles neu zu sortieren:** [Der 10-Minuten-Wochencheck](second-brain-praxis.md#der-10-minuten-wochencheck) hält eine ausgewählte Projektseite aktuell.
 
+## Zwei Projekte im selben Chat
+
+Du kannst mit deinem Dot das Thema wechseln, ohne für jede Frage einen neuen Chat anzulegen. Halte die Arbeitsstände trotzdem getrennt: eine eigene Seite oder ein eigener Abschnitt pro Projekt. Zum Üben reichen hier im Chat diese beiden fiktiven Projektstände. Du musst nichts speichern oder verbinden.
+
+| Projekt | Was feststeht | Was offen ist |
+| --- | --- | --- |
+| Vereinsabend | Raum bestätigt, Checkliste geprüft. | Kim fragt bis Donnerstag bei den Helfern nach. Getränke sind noch nicht geklärt. |
+| Urlaub | Unterkunft bestätigt. | Die Anreise steht noch nicht fest; Zug und Auto vergleichen. |
+
+1. **Wechseln:** „Wir sind jetzt beim Urlaub. Hilf mir, den nächsten Schritt zur Anreise vorzubereiten. Buche nichts.“
+2. **Zurückwechseln:** „Zurück zum Vereinsabend. Was ist dort noch offen? Sag mir, welchen Projektstand du dafür benutzt hast.“
+3. **Unklarheit testen:** „Schreib den nächsten Termin ins Projekt.“ Ohne eindeutiges Projekt oder bestätigten Termin soll der Dot nachfragen und nichts speichern.
+
+**Gegenprobe:** Beim Vereinsabend geht es um Helfer und Getränke, nicht um Zug oder Auto. Bei diesem Test stammen die Angaben aus der Tabelle im Chat, nicht aus einer gespeicherten Projektseite. Wenn du später echte Seiten verwendest und die richtige nicht geöffnet werden kann, soll der Dot sie gezielt anfragen, statt aus dem anderen Projekt weiterzuerzählen.
+
 ## Den Eingang in fünf Minuten sortieren
 
 Kopiere diese fünf fiktiven Notizen in den Chat. Deine Projektseite für den Schnuppertag gibt es schon; die anderen Bereiche können einfach Überschriften auf derselben Seite sein.

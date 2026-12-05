@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Zwei Projekte, ein Dot-Chat
+
+- [Projektwechsel üben](anleitungen/second-brain.md#zwei-projekte-im-selben-chat): zwei fiktive Arbeitsstände getrennt halten, zurückwechseln und bei unklarer Zuordnung nachfragen.
+
 ## 5. Dezember 2026 · Eine Projektseite in zehn Minuten aktuell halten
 
 - Der [freiwillige Wochencheck](anleitungen/second-brain-praxis.md#der-10-minuten-wochencheck) trennt Erledigtes, wartende Punkte und einen nächsten Schritt. Er funktioniert ohne Erinnerungen oder automatische Ablage.

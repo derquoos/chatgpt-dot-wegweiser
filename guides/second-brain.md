@@ -68,6 +68,21 @@ Start with one project page and add the other sections only when you need them. 
 
 **Keep it current without sorting everything again:** Use the [10-minute weekly review](second-brain-worked-example.md#the-10-minute-weekly-review) for one project page.
 
+## Two projects in the same chat
+
+You can switch topics with your Dot without starting a new chat for every question. Keep the projects' working notes separate: one page or section per project. To practice, use these two fictional project snapshots in the same chat. No saving or app connection needed.
+
+| Project | Confirmed | Open |
+| --- | --- | --- |
+| Club evening | Room confirmed, checklist reviewed. | Kim will check with the helpers by Thursday. Drinks are not settled. |
+| Vacation | Accommodation confirmed. | Travel isn't settled; compare train and car. |
+
+1. **Switch:** “Let's work on the vacation now. Help me prepare the next step for getting there. Don't book anything.”
+2. **Switch back:** “Back to the club evening. What's still open there? Tell me which project notes you used.”
+3. **Test an ambiguous request:** “Add the next date to the project.” Without a clear project or confirmed date, your Dot should ask and save nothing.
+
+**How to check:** The club evening is about helpers and drinks, not trains or cars. In this trial, those details come from the table in chat, not a saved project page. Later, if the right project page can't be opened, your Dot should ask for it rather than filling the gap with details from the other project.
+
 ## Sort your inbox in five minutes
 
 Paste these five fictional notes into chat. You already have a project page for the open day; the other areas can just be headings on the same page.

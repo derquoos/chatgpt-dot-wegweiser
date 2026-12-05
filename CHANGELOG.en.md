@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Two projects, one Dot chat
+
+- [Practice switching projects](guides/second-brain.md#two-projects-in-the-same-chat): keep two fictional snapshots separate, switch back and ask when the project is unclear.
+
 ## 5 December 2026 · Keep one project page current in ten minutes
 
 - The [optional weekly review](guides/second-brain-worked-example.md#the-10-minute-weekly-review) separates what's done, what is waiting and one next step. It needs no reminders or automatic filing.

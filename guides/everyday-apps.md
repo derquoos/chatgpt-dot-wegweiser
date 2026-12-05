@@ -24,9 +24,29 @@ Ask your Dot to confirm the time, time zone and end of the trial. If your accoun
 
 ## Draft and send email
 
-1. **Read test:** “Find a harmless test email I received in this mailbox on ‹date›. Give me the sender, subject and link. Don't change anything.” Confirm the account.
-2. **First draft:** “Draft a reply with paragraphs. Show me the recipient, subject and text. Don't send it yet.” Text shown in chat is not necessarily a saved draft in the mailbox.
-3. **Can my Dot send automatically?** Not just because a mailbox is connected. The specific app must support sending, the account must have permission, and approvals or rules must cover the action. Start recurring work with drafts or reporting only. Use automatic sending only once that specific case is supported and deliberately approved. Define recipients, the trigger, the data to use and the boundaries. Without confirmed permission, keep it as a draft.
+Make your first trial with **your own mailbox and a harmless test email**. Email yourself with the subject “Dot test: club evening” and the message “Can you prepare the checklist by Friday?” No attachments or real client data. If you don't want to connect a mailbox yet, paste only the fictional message into chat and start by drafting.
+
+### 1. Find it: verify the mailbox
+
+> Search my ‹account› mailbox for the test email “Dot test: club evening” from ‹date›. Tell me the mailbox, sender, subject and received time, with a link if you have one. If you find nothing, tell me where you searched. Don't change or send anything.
+
+Open the email yourself and compare it with the answer. “No match in the mailbox I checked” is not the same as “I couldn't read the mailbox.”
+
+### 2. Draft it: don't send yet
+
+> Draft a short reply: I'll bring the checklist on Friday. Show me To, CC, the subject and the full message with paragraph breaks. For this trial, don't save anything to my mailbox and don't send it.
+
+Check To and CC in particular: for this test, only your own address should be in **To**. Leave CC and BCC empty. Text in chat isn't a saved Outlook or Gmail draft. If you want a draft in your mailbox, ask for that explicitly and verify where it was saved. Then check the paragraph breaks there.
+
+### 3. Send deliberately: optional and only to yourself
+
+If you're happy with the preview and want to test sending, approve that exact draft and recipient:
+
+> Send exactly the draft you showed me, once, to my own test address ‹my address›. No CC, BCC or attachments. If you can't send it or aren't sure it went through, tell me. Don't retry automatically.
+
+If sending isn't available or you don't want to approve it, you can copy and send the draft yourself. Check **Sent**, and for this self-test check the receiving inbox too. A saved copy in Sent doesn't prove delivery. If the sending status is unclear, check the mailbox before trying again.
+
+**For later:** If you want to try an email routine, start with a short read-only summary or a draft. Connecting a mailbox isn't an instruction to send or approval for future messages.
 
 ## Teams as a next step
 

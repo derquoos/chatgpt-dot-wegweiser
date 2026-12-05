@@ -72,7 +72,7 @@ Du kannst jederzeit sagen: „Für heute reicht’s. Sag mir kurz, wo wir stehen
 
 ## Was du verbinden kannst
 
-Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps. [Kalender einmal lesen und bei Bedarf als Routine prüfen](anleitungen/apps-im-alltag.md#kalender-lesen).
+Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps. [Kalender einmal lesen und bei Bedarf als Routine prüfen](anleitungen/apps-im-alltag.md#kalender-lesen) oder [eine Testmail finden, entwerfen und bewusst senden](anleitungen/apps-im-alltag.md#e-mail-vorbereiten-und-senden).
 
 Lass dir bei Bedarf sagen, ob eine Info aus eurem Gespräch stammt oder dein Dot sie in einer verbundenen App nachgesehen hat. Eine Verbindung allein bedeutet nicht, dass er die App im Hintergrund beobachtet.
 

@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Der erste E-Mail-Test
+
+- Die [E-Mail-Übung](anleitungen/apps-im-alltag.md#e-mail-vorbereiten-und-senden) führt mit einer Mail an dich selbst durch Lesen, Entwurf, Freigabe und Versandkontrolle. Kein automatischer Neuversand bei unklarem Status.
+
 ## 5. Dezember 2026 · Erster Kalendercheck, schnelle Hilfe und Issue-Beispiel
 
 - [Kalender lesen](anleitungen/apps-im-alltag.md#kalender-lesen) trennt App verbinden, einmal nachsehen und eine Routine bewusst beauftragen.

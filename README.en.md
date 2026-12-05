@@ -74,7 +74,7 @@ You can always say, “That's enough for today. Tell me where we left off.” If
 
 ## What to connect
 
-Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps. [Read your calendar once and optionally set up a routine](guides/everyday-apps.md#read-a-calendar).
+Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps. [Read your calendar once and optionally set up a routine](guides/everyday-apps.md#read-a-calendar), or [find, draft and deliberately send a test email](guides/everyday-apps.md#draft-and-send-email).
 
 Ask whether a relevant detail came from your chat or from an app your Dot actually checked. Connecting an app does not mean your Dot is monitoring it in the background.
 

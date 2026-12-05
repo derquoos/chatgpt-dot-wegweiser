@@ -24,9 +24,29 @@ Lass dir Uhrzeit, Zeitzone und Ende bestätigen. Wenn geplante Prüfungen für d
 
 ## E-Mail vorbereiten und senden
 
-1. **Lesetest:** „Suche in diesem Postfach eine harmlose Testmail, die ich am ‹Datum› bekommen habe. Gib mir Absender, Betreff und Link, ohne etwas zu ändern.“ Prüfe, dass es das richtige Konto ist.
-2. **Erster Entwurf:** „Schreib mir eine Antwort mit Absätzen. Zeig mir Empfänger, Betreff und Text. Noch nicht senden.“ Ein Text im Chat ist nicht unbedingt ein Entwurf im Postfach.
-3. **Kann mein Dot automatisch senden?** Nicht allein, weil das Postfach verbunden ist. Die konkrete App muss Senden unterstützen, dein Konto muss dazu berechtigt sein und Freigaben bzw. mögliche Regeln müssen dazu passen. Wenn du eine wiederkehrende Aufgabe planst, lass zuerst Entwürfe erstellen oder dir nur berichten. Nutze automatisches Senden erst, wenn es für genau diesen Fall unterstützt und bewusst freigegeben ist. Lege Empfänger, Anlass, Daten und Grenzen fest. Ohne bestätigte Freigabe bleibt es ein Entwurf.
+Mach den ersten Versuch mit **deinem eigenen Postfach und einer harmlosen Testmail**. Schick dir selbst eine Mail mit dem Betreff „Dot-Test: Vereinsabend“ und dem Inhalt „Kannst du die Checkliste bis Freitag vorbereiten?“. Keine Anhänge, keine echten Kundendaten. Wenn du noch kein Postfach verbinden willst, kopiere nur den fiktiven Text in den Chat und beginne beim Entwurf.
+
+### 1. Finden: das richtige Postfach prüfen
+
+> Suche in meinem Postfach ‹Konto› nach der Testmail „Dot-Test: Vereinsabend“ von ‹Datum›. Nenne mir Postfach, Absender, Betreff und Empfangszeit, möglichst mit Link. Wenn du nichts findest, sag, wo du gesucht hast. Ändere und sende nichts.
+
+Öffne die Mail selbst und vergleiche sie mit der Antwort. „Kein Treffer im geprüften Postfach“ ist etwas anderes als „Ich konnte das Postfach nicht lesen“.
+
+### 2. Entwerfen: noch nicht senden
+
+> Entwirf eine kurze Antwort: Ich bringe die Checkliste am Freitag mit. Zeig mir An, CC, Betreff und den vollständigen Text mit Absätzen. Lege für diesen Versuch nichts im Postfach ab und sende nichts.
+
+Prüfe insbesondere An und CC: Bei diesem Test gehört nur deine eigene Adresse in **An**, CC und BCC bleiben leer. Ein Text im Chat ist noch kein Outlook- oder Gmail-Entwurf. Wenn du einen Entwurf im Postfach möchtest, bitte ausdrücklich darum und lass dir bestätigen, wo er gespeichert wurde. Prüfe danach dort die Absätze.
+
+### 3. Bewusst senden: freiwillig und nur an dich selbst
+
+Wenn dir die Vorschau gefällt und du den Versand wirklich testen willst, gib genau diese Fassung und deinen Empfänger frei:
+
+> Sende jetzt genau den gezeigten Entwurf einmal an meine Testadresse ‹eigene Adresse›. Ohne CC, BCC oder Anhänge. Wenn du nicht senden kannst oder das Ergebnis nicht sicher ist, sag mir das. Versuche es nicht automatisch noch einmal.
+
+Fehlt die Sendefunktion oder möchtest du sie nicht freigeben, kopiere den Entwurf und sende ihn selbst, wenn du willst. Prüfe zum Abschluss **Gesendet** und bei diesem Selbsttest auch den Eingang. Eine gespeicherte Kopie unter „Gesendet“ beweist noch keine Zustellung. Ist der Versandstatus unklar, prüfe zuerst das Postfach, bevor du es erneut versuchst.
+
+**Für später:** Wenn du eine Mail-Routine ausprobieren willst, beginne mit einer kurzen Leseübersicht oder einem Entwurf. Die Verbindung zum Postfach ist weder ein Versandauftrag noch eine Freigabe für künftige Nachrichten.
 
 ## Teams als nächster Schritt
 

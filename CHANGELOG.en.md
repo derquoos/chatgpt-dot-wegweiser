@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Your first email test
+
+- The [email exercise](guides/everyday-apps.md#draft-and-send-email) uses a message to yourself to practice finding, drafting, approving and verifying a send. No automatic retry when the sending status is unclear.
+
 ## 5 December 2026 · First calendar check, quick fixes, and a sample issue
 
 - [Read a calendar](guides/everyday-apps.md#read-a-calendar) distinguishes connecting an app, checking once, and deliberately scheduling a routine.

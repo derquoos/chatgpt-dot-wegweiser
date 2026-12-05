@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · First calendar check, quick fixes, and a sample issue
+
+- [Read a calendar](guides/everyday-apps.md#read-a-calendar) distinguishes connecting an app, checking once, and deliberately scheduling a routine.
+- [Quick fixes](README.en.md#stuck) has three copyable prompts, and the [help template](templates/ask-marcel.md#example-turn-a-real-sticking-point-into-a-github-issue) shows a complete fictional issue draft.
+
 ## 5 December 2026 · Reuse a template on a second task
 
 - An optional [practice exercise](guides/use-cases.md#practice-reuse-a-template) shows how to test reuse and tell whether your Dot actually found the template.

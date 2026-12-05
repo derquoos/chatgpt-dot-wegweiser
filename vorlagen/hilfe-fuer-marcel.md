@@ -19,3 +19,15 @@ Wenn dir oder deinem Dot bei der Arbeit eine nützliche Verbesserung auffällt, 
 3. Der Dot zeigt dir den fertigen Text. Wenn deine GitHub-Verbindung **tatsächlich Issues erstellen kann** und du diesen konkreten Beitrag freigibst, kann er das Einstellen übernehmen. Manche Verbindungen sind nur lesend. Dann öffnest du die [Issue-Vorlage](https://github.com/derquoos/chatgpt-dot-wegweiser/issues/new/choose) und fügst den Entwurf ein. Der Beitrag erscheint unter deinem GitHub-Konto.
 
 Wenn ein Dot mitgearbeitet hat, kannst du am Ende dazuschreiben: **„Mit meinem ChatGPT Dot ausgearbeitet und von mir geprüft.“** Das macht die Zusammenarbeit sichtbar, ohne einen automatischen Absender vorzutäuschen. Keine privaten Daten, keine Serienposts und kein automatisches Veröffentlichen allein durch das Lesen des Guides. [OpenAI zur GitHub-Verbindung](https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt)
+
+## Beispiel: Vom Erlebnis zum GitHub-Issue
+
+Fiktiver Ausgangspunkt: Nach einer ersten Vereinscheckliste wollte jemand mit der Einrichtung weitermachen. Der Dot hat stattdessen weitere Listenpunkte vorgeschlagen.
+
+> Mach daraus einen sachlichen Issue-Entwurf. Nenne Kapitel, Ausgangslage, tatsächliches Ergebnis und den gewünschten nächsten Schritt. Verwende nur dieses fiktive Beispiel. Zeig mir den Entwurf und veröffentliche nichts.
+
+**Titel:** Nach einem erledigten Praxisversuch den nächsten Schritt zeigen
+
+**Entwurf:** Im Kapitel „Schnellstart“ habe ich im Beispiel eine Vereinscheckliste erstellt und gesagt, dass sie passt. Auf „Wie geht’s weiter?“ kamen weitere Punkte für die Liste. Ein kurzer Satz mit der Wahl zwischen Kennenlernen und Pause hätte mir mehr geholfen. Prüfen lässt sich das, indem man nach einer angenommenen Aufgabe schaut, ob der Dot eine der beiden Optionen anbietet.
+
+Schau vor dem Veröffentlichen nach, ob es dazu schon ein Issue gibt, und streiche private Angaben. Ein Entwurf ist noch kein öffentliches Issue.

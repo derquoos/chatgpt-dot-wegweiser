@@ -74,7 +74,7 @@ You can always say, “That's enough for today. Tell me where we left off.” If
 
 ## What to connect
 
-Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps. [Try the email, calendar and Teams checks](guides/everyday-apps.md).
+Start with a real need, such as “read me my next calendar event.” Connect only the calendar you need and use a harmless test to check the account, permissions and actual access. Reading is not the same as sending or making changes. Availability can vary by account, plan and workspace. The first run above needs no connected apps. [Read your calendar once and optionally set up a routine](guides/everyday-apps.md#read-a-calendar).
 
 Ask whether a relevant detail came from your chat or from an app your Dot actually checked. Connecting an app does not mean your Dot is monitoring it in the background.
 
@@ -93,6 +93,12 @@ The [start map](START-HERE.en.md) is the default route. The prompts below are op
 Pasting the link doesn't set up continuous sync. Ask your Dot to reopen it when you want updates. The [changelog](CHANGELOG.en.md) tracks what has actually been added. If you don't want to check manually, you can ask your Dot for an [optional weekly check](templates/weekly-check.md).
 
 ## Stuck?
+
+**The link won't open:** “Tell me which file you could open and which one you couldn't. Give me a direct link to the missing file so I can paste the relevant section here.”
+
+**Your Dot picked the wrong template:** “My goal is ‹goal›. Which template did you actually read? Link to the file and tell me which template would fit my goal better.”
+
+**The task is done but there's no next step:** “The task is done. I'd like to continue setting up my Dot. Offer me the short starter interview instead of continuing the task.”
 
 Ask your Dot to draft a question or suggestion using the [help template](templates/ask-marcel.md). If you spot a useful improvement, your Dot can [suggest contributing on GitHub](templates/ask-marcel.md#have-an-idea-your-dot-can-draft-the-suggestion). You don't need a GitHub account to read the guide. Review it, then open a [GitHub issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues). Once the repository is public, issues and replies are public as well. Leave out sensitive details. For a direct conversation with me and BoB, use the Gmail address on the [contact page](KONTAKT.md#english). This does not automatically connect your Dot to BoB.
 

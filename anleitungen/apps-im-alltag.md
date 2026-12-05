@@ -6,7 +6,21 @@ Verbinde nicht alles auf einmal. Fang mit einer Frage an, die du selbst nachprü
 
 ## Kalender lesen
 
-Verbinde, wenn angeboten, die App für das Kalendersystem, das du tatsächlich nutzt. Starte mit: „Lies im Kalender ‹Name› nach, was morgen zwischen 8 und 18 Uhr ansteht. Nenne Uhrzeit und Zeitzone. Ändere nichts.“ Vergleiche einen Termin mit deinem Kalender. Ein erfolgreicher Lesetest bedeutet nicht, dass der Dot Termine erstellen, Einladungen verschicken oder alle freigegebenen Kalender sehen kann.
+Verbinde, wenn angeboten, die App für das Kalendersystem, das du tatsächlich nutzt. Wähle das passende Konto und nimm zum Test einen einzigen Kalender mit einem Termin, den du selbst überprüfen kannst.
+
+**1. Verbunden ist noch nicht geprüft.** Ein verbundenes Konto zeigt nicht, welche Kalender dein Dot tatsächlich lesen kann.
+
+**2. Erst einmal auf Zuruf lesen.** Kopiere den Satz und ersetze ‹Name› durch den Namen deines Kalenders:
+
+> Lies in meinem Kalender ‹Name› nach, was morgen zwischen 8 und 18 Uhr in meiner Zeitzone ansteht. Gib mir die Uhrzeiten und sag, welchen Kalender du tatsächlich gelesen hast. Wenn du nicht darauf zugreifen kannst oder nicht alles siehst, sag mir das. Ändere und sende nichts.
+
+Vergleiche einen Termin mit deinem Kalender. Ein erfolgreicher Lesetest beweist nicht, dass dein Dot alle freigegebenen Kalender sieht, Termine ändern oder Einladungen verschicken kann.
+
+**3. Eine Routine erst danach, wenn du sie brauchst.** Für einen kurzen Test kannst du beispielsweise sagen:
+
+> Prüfe den Kalender ‹Name› an den nächsten drei Werktagen um 17 Uhr in meiner Zeitzone auf Termine für den Folgetag. Gib mir eine kurze Vorschau, ohne etwas zu ändern oder jemanden anzuschreiben. Wenn du den Kalender nicht lesen kannst, sag mir das statt „keine Termine“. Beende die Prüfung nach dem dritten Lauf.
+
+Lass dir Uhrzeit, Zeitzone und Ende bestätigen. Wenn geplante Prüfungen für dein Konto oder diesen Kalender nicht möglich sind, bleib beim Test auf Zuruf. [Mehr zu Aufgaben, Routinen und Zugriffslücken](aufgaben-und-routinen.md).
 
 ## E-Mail vorbereiten und senden
 

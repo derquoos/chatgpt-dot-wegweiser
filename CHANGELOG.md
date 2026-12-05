@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Erster Kalendercheck, schnelle Hilfe und Issue-Beispiel
+
+- [Kalender lesen](anleitungen/apps-im-alltag.md#kalender-lesen) trennt App verbinden, einmal nachsehen und eine Routine bewusst beauftragen.
+- [Schnelle Hilfe](README.md#du-h%C3%A4ngst-fest) bietet drei Sätze zum Kopieren; die [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md#beispiel-vom-erlebnis-zum-github-issue) zeigt einen vollständigen, fiktiven Issue-Entwurf.
+
 ## 5. Dezember 2026 · Eine Vorlage ein zweites Mal nutzen
 
 - Eine freiwillige [Praxisübung](anleitungen/praxisfaelle.md#praxis%C3%BCbung-eine-vorlage-wiederverwenden) zeigt, wie du Wiederverwendung prüfst und erkennst, ob dein Dot die Vorlage tatsächlich gefunden hat.

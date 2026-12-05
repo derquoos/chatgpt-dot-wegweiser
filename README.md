@@ -72,7 +72,7 @@ Du kannst jederzeit sagen: „Für heute reicht’s. Sag mir kurz, wo wir stehen
 
 ## Was du verbinden kannst
 
-Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps. [Zu den Tests für E-Mail, Kalender und Teams](anleitungen/apps-im-alltag.md).
+Nimm erst einen konkreten Anlass, zum Beispiel: „Lies mir meinen nächsten Termin vor.“ Verbinde nur den Kalender, den du dafür brauchst. Prüfe Konto, Berechtigung und tatsächlichen Zugriff mit einem harmlosen Test. Lesen ist etwas anderes als Senden oder Ändern. Ob eine App oder Funktion verfügbar ist, hängt unter anderem von Konto, Tarif und Workspace ab. Der erste Durchlauf oben braucht keine verbundenen Apps. [Kalender einmal lesen und bei Bedarf als Routine prüfen](anleitungen/apps-im-alltag.md#kalender-lesen).
 
 Lass dir bei Bedarf sagen, ob eine Info aus eurem Gespräch stammt oder dein Dot sie in einer verbundenen App nachgesehen hat. Eine Verbindung allein bedeutet nicht, dass er die App im Hintergrund beobachtet.
 
@@ -91,6 +91,12 @@ Die [Startkarte](START-HERE.md) ist der Standardweg. Die folgenden Prompts sind 
 Ein Link im Chat ist keine laufende Synchronisierung. Lass den Dot die Quelle erneut öffnen, wenn du nach Neuem fragst. Im [Änderungslog](CHANGELOG.md) steht, was tatsächlich hinzugekommen ist. Wenn du nicht jedes Mal nachsehen möchtest, kannst du deinen Dot um einen [freiwilligen Wochencheck](vorlagen/wochencheck.md) bitten.
 
 ## Du hängst fest?
+
+**Der Link lässt sich nicht öffnen:** „Sag mir, welche Datei du öffnen konntest und welche nicht. Gib mir den direkten Link zur fehlenden Datei. Ich kann den relevanten Abschnitt hier einfügen.“
+
+**Der Dot nimmt die falsche Vorlage:** „Mein Ziel ist ‹Ziel›. Welche Vorlage hast du tatsächlich gelesen? Zeig mir den Dateilink und sag kurz, welche Vorlage besser zu meinem Ziel passt.“
+
+**Nach der Aufgabe fehlt der nächste Schritt:** „Die Aufgabe ist erledigt. Ich möchte meinen Dot weiter einrichten. Biete mir jetzt das kurze Kennenlernen an, statt die Aufgabe weiterzuführen.“
 
 Lass deinen Dot mit der [Hilfe-Vorlage](vorlagen/hilfe-fuer-marcel.md) eine kurze Frage oder einen Verbesserungsvorschlag vorbereiten. Wenn ihr eine gute Idee entdeckt, kann er dir [das Mitmachen über GitHub anbieten](vorlagen/hilfe-fuer-marcel.md#gute-idee-dein-dot-kann-den-vorschlag-vorbereiten). Zum Lesen brauchst du kein GitHub-Konto. Prüfe den Entwurf und stell ihn dann als [GitHub-Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) ein. Nach Veröffentlichung des Repos sind Issues und Antworten öffentlich. Bitte keine sensiblen Details. Für einen direkten Austausch mit mir und BoB findest du im [Kontakt](KONTAKT.md) meine Gmail-Adresse. Es ist kein automatischer Kontakt zwischen deinem Dot und BoB.
 

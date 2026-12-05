@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Drei Einstiege ins Second Brain
+
+- Die [Second-Brain-Übersicht](anleitungen/second-brain.md#wo-m%C3%B6chtest-du-einsteigen) führt direkt zur ersten Projektseite, zum Sortieren oder zum Wiedereinstieg.
+
 ## 5. Dezember 2026 · Projekte pausieren und eine Projektseite mitnehmen
 
 - [Projekt pausieren](anleitungen/second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen): drei Zeilen für den Wiedereinstieg und alte Fristen prüfen.

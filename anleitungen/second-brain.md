@@ -6,6 +6,12 @@ Ein Second Brain ist hier einfach dein gepflegter Arbeitsstand, nicht eine Samml
 
 Du kannst mit einer freigegebenen Seite in ChatGPT arbeiten oder Markdown selbst in einem Ordner speichern. Ein lokaler Ordner, dein Dot und dein Handy teilen nicht automatisch denselben Zugriff. Prüfe im gewünschten Gerät, ob der Dot die richtige Seite öffnen kann, oder gib ihm ausdrücklich die passende Datei. Bewahre Passwörter und sensible Originale nicht in der Projektvorlage oder einem öffentlichen Repo auf.
 
+## Wo möchtest du einsteigen?
+
+- **Ich fange an.** [Eine erste Projektseite entwerfen](#%C3%BCbung-schnuppertag-im-verein). Eine Notiz und eine Seite reichen.
+- **Ich will Ordnung reinbringen.** [Den Eingang sortieren](#den-eingang-in-f%C3%BCnf-minuten-sortieren) oder [eine Projektseite im Wochencheck aktualisieren](second-brain-praxis.md#der-10-minuten-wochencheck).
+- **Ich will später oder woanders weiterarbeiten.** [Ein Projekt pausieren und wieder aufnehmen](second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen) oder [eine Projektseite als Markdown mitnehmen](#eine-projektseite-als-markdown-mitnehmen).
+
 ## Übung: Schnuppertag im Verein
 
 Gib deinem Dot diese fiktive Notiz:

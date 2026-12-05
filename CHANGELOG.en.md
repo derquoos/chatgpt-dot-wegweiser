@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Three starting points for your second brain
+
+- The [second brain overview](guides/second-brain.md#where-would-you-like-to-start) takes you straight to the first project page, getting organized or picking up where you left off.
+
 ## 5 December 2026 · Pause a project and take a page with you
 
 - [Pause a project](guides/second-brain-worked-example.md#pause-a-project-and-pick-it-up-again): leave three lines for your return and recheck old deadlines.

@@ -6,6 +6,12 @@ A second brain here simply means keeping a current working record, not collectin
 
 Use an accessible project page in ChatGPT or save Markdown in a folder yourself. A local folder, your Dot and your phone don't automatically share access. Verify that your Dot can open the right page on the device you plan to use, or explicitly attach the right file. Keep passwords and sensitive source documents out of the template and any public repository.
 
+## Where would you like to start?
+
+- **I'm starting out.** [Draft a first project page](#exercise-a-club-open-day). One note and one page are enough.
+- **I want to get organized.** [Sort your inbox](#sort-your-inbox-in-five-minutes) or [update a project page in the weekly review](second-brain-worked-example.md#the-10-minute-weekly-review).
+- **I want to pick this up later or somewhere else.** [Pause a project and pick it up again](second-brain-worked-example.md#pause-a-project-and-pick-it-up-again) or [take a project page with you as Markdown](#take-a-project-page-with-you-as-markdown).
+
 ## Exercise: a club open day
 
 Give your Dot this fictional note:

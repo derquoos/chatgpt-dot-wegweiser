@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · From a spoken idea to a first step
+
+- The [30-second exercise](README.en.md#capture-an-idea-in-30-seconds) turns a spoken or typed idea into a goal, one follow-up question and a first step. No app connection needed.
+
 ## 5 December 2026 · Start with sample data, no app connection needed
 
 - [Calendar and email](guides/everyday-apps.md) start with examples you can paste directly into chat. Access to your own data is optional.

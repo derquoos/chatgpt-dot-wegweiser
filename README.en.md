@@ -38,6 +38,14 @@ You have a Dot. What should you tell it first? I'm Marcel, and I've been working
 
 The curiosity comes from you, but you don't need a plan yet. Start with something familiar from your day. For me, BoB is often my first point of contact for an idea: it asks a follow-up, helps me make sense of the idea, and gets me to the first real step. Use this guide as a reference whether you're experimenting or returning to a project.
 
+### Capture an idea in 30 seconds
+
+Say the idea as it comes to you. If you'd rather not dictate, type it. The details can wait.
+
+> For our club evening, everyone brings something. We never know whether we'll have enough drinks. I'd like to fix that without giving anyone extra work. Sum up my goal in one sentence, ask me one follow-up question, then suggest one small first step. Don't save, schedule or send anything yet.
+
+A useful question would be, “Do you need to know before shopping, or is the evening itself soon enough?” Then one manageable step is enough, such as listing three things to confirm by Thursday. Only then decide whether to start, keep it for later, or drop it. A draft becomes a saved note or reminder only if you ask.
+
 The aim is to grow this guide into a **shared knowledge archive for ChatGPT Dot**. Not just with my examples, but with yours: What surprised you? What template is missing? What did your Dot do well? A small tip, a reproducible workflow or a correction can be as useful as a full chapter. **You are welcome to contribute, even on your first try.**
 
 **A starting point for your Dot:** The [start map](START-HERE.en.md) helps it recommend the right next step. If you discover something useful together, it can offer to draft [a suggestion for GitHub Issues](templates/ask-marcel.md#have-an-idea-your-dot-can-draft-the-suggestion). You review what goes public. That's how we learn with our Dots and from one another.

@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Von der gesprochenen Idee zum ersten Schritt
+
+- Die [30-Sekunden-Übung](README.md#eine-idee-in-30-sekunden-festhalten) macht aus einer gesprochenen oder getippten Idee ein klares Ziel, eine Rückfrage und einen ersten Schritt. Keine App-Verbindung nötig.
+
 ## 5. Dezember 2026 · Mit Beispieldaten starten, ohne Apps zu verbinden
 
 - [Kalender und E-Mail](anleitungen/apps-im-alltag.md) beginnen mit kopierbaren Beispielen im Chat. Zugriff auf eigene Daten ist freiwillig.

@@ -36,6 +36,14 @@ Du hast jetzt einen Dot. Was gibst du ihm zuerst mit? Ich bin Marcel und arbeite
 
 Die Neugier kommt von dir. Du musst aber noch keinen fertigen Plan haben. Fang mit etwas aus deinem Alltag an, das du schon kennst. Bei mir ist BoB oft der beste erste Gesprächspartner dafür: Er stellt eine Rückfrage, sortiert die Idee mit mir und hilft mir, den ersten Schritt wirklich zu machen. Dieser Wegweiser ist das Nachschlagewerk dafür, egal ob du gerade ausprobierst oder an einem Projekt weiterarbeitest.
 
+### Eine Idee in 30 Sekunden festhalten
+
+Sprich die Idee so ein, wie sie dir gerade durch den Kopf geht. Wenn du nicht diktieren möchtest, tipp sie. Details können später kommen.
+
+> Für unseren Vereinsabend bringt jeder irgendwas mit. Am Ende wissen wir nicht, ob genug Getränke da sind. Ich hätte gern eine Lösung, die niemanden mit Extraaufwand nervt. Fass mein Ziel in einem Satz zusammen, stell mir eine Rückfrage und schlag danach einen ersten kleinen Schritt vor. Speichere, plane und verschicke noch nichts.
+
+Eine gute Rückfrage wäre: „Musst du das vor dem Einkauf wissen oder reicht es am Abend selbst?“ Danach reicht ein machbarer Schritt, etwa drei Dinge sammeln, die bis Donnerstag geklärt sein müssen. Erst dann entscheidest du: anfangen, für später festhalten oder liegen lassen. Erst auf deinen Wunsch wird aus dem Entwurf eine Notiz oder Erinnerung.
+
 Aus diesem Wegweiser soll ein **großes, gemeinsames Wissensarchiv für ChatGPT Dot** werden. Nicht nur mit meinen Beispielen, sondern mit euren: Was hat euch überrascht? Welche Vorlage fehlt? Wo hat euer Dot etwas gut gelöst? Ein kleiner Tipp, ein nachvollziehbarer Ablauf oder eine Korrektur hilft genauso wie ein ganzes Kapitel. **Mitmachen ist ausdrücklich erwünscht, auch beim ersten Versuch.**
 
 **Ein Einstieg für deinen Dot:** Die [Startkarte](START-HERE.md) hilft ihm, dir den passenden nächsten Schritt vorzuschlagen. Wenn euch beim Arbeiten etwas Nützliches auffällt, kann er dir anbieten, daraus [eine Idee für GitHub Issues](vorlagen/hilfe-fuer-marcel.md#gute-idee-dein-dot-kann-den-vorschlag-vorbereiten) zu machen. Du prüfst, was öffentlich wird. So lernen wir mit unseren Dots und voneinander.

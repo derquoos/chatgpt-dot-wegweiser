@@ -1,0 +1,53 @@
+# Second Brain in der Praxis: vom Eingang bis zum Abschluss
+
+[Second Brain](second-brain.md) · [English](../guides/second-brain-worked-example.md)
+
+Dieses Beispiel führt den fiktiven Schnuppertag aus der [Grundübung](second-brain.md#%C3%BCbung-schnuppertag-im-verein) weiter. Du kannst alles mit deinem Dot im Chat durchspielen. Keine App, keine echten Vereinsdaten und keine fünf Ordner nötig. Eine einzige Projektseite mit Abschnitten reicht.
+
+## 1. Eingang: Rohnotiz nicht mit einem Beschluss verwechseln
+
+> Zwei Helfer haben zugesagt. Halle angefragt, aber noch keine Antwort. Vielleicht Samstag. Wer macht die Anmeldung?
+
+Lass deinen Dot daraus einen Projektentwurf machen. Die lose Notiz bleibt zunächst im Eingang. „Vielleicht Samstag“ ist ein Vorschlag, kein Termin. Niemand hat die Anmeldung übernommen. Prüfe den Entwurf und entscheide dann, wo er liegen soll.
+
+## 2. Projektseite: Den aktuellen Stand festhalten
+
+> **Ziel:** Einen Schnuppertag im Verein vorbereiten.  
+> **Bestätigt:** Zwei Helfer.  
+> **Offen:** Halle, Termin und Anmeldung.  
+> **Nächster Schritt:** Auf die schriftliche Hallenzusage warten und dann Termin und Anmeldung klären.  
+> **Quelle:** Fiktive Eingangsnotiz.
+
+Die Projektseite zeigt den jeweils aktuellen Stand. Wenn etwas Neues bestätigt wird, aktualisiere diese Seite. Verweise aus dem Tageslog auf sie, statt dieselbe Liste an zwei Stellen zu pflegen.
+
+## 3. Tageslog: Was sich heute geändert hat
+
+Im Beispiel meldet der Mensch am Mittwoch: „Die Hallenzusage für Samstag, 14 Uhr, liegt schriftlich vor. Kim übernimmt die Anmeldung.“ Erst jetzt wird daraus ein bestätigter Stand.
+
+> **Mittwoch · erledigt:** Hallenzusage geprüft.  
+> **Entschieden:** Samstag, 14 Uhr; Kim übernimmt die Anmeldung.  
+> **Offen:** Anmeldeliste noch nicht fertig.  
+> **Nächster Schritt:** Kim klärt die Liste vor dem Termin.  
+> **Quelle:** Fiktive Mittwochsnotiz; aktuellen Stand auf der Projektseite verlinken.
+
+Das Tageslog hält fest, **was sich wann geändert hat**. Die Projektseite beantwortet **wo wir jetzt stehen**.
+
+## 4. Abschluss: Ergebnis und Restaufgabe trennen
+
+Im Beispiel bestätigt der Mensch am Samstag: „Der Schnuppertag hat stattgefunden. Die Checkliste hat funktioniert. Beim nächsten Mal sollten wir die Anmeldung früher klären. Die Materialkiste muss noch zurück.“
+
+> **Ziel:** Schnuppertag durchführen.  
+> **Ergebnis:** Am Samstag durchgeführt, laut fiktiver Abschlussnotiz.  
+> **Gelernt:** Zuständigkeit für die Anmeldung früher festlegen.  
+> **Offen:** Materialkiste zurückbringen; zuständige Person noch klären.  
+> **Wiederverwenden:** Geprüfte Checkliste im Wissen ablegen und von der Projektseite aus verlinken.
+
+Die Veranstaltung ist abgeschlossen. Die Rückgabe ist es nicht. Bewahre die geprüfte Vorlage und den Abschluss auf, nicht sämtliche Entwürfe. Entscheide selbst, ob du die Restaufgabe als Übergabe festhältst.
+
+## Später wiederfinden
+
+Gib deinem Dot nur die Projektseite und die dort verlinkten, freigegebenen Notizen. Frage: „Was wurde entschieden, was ist nachweislich passiert und was ist noch offen?“ Er sollte Samstag um 14 Uhr, den durchgeführten Schnuppertag und die offene Materialrückgabe unterscheiden. Falls er eine verlinkte Notiz nicht lesen kann, soll er das sagen, statt den Rest aus dem alten Chat zu ergänzen.
+
+**Zum Nachmachen:**
+
+> Lass uns dieses Beispiel Schritt für Schritt durchspielen. Zeig mir nach jeder neuen Notiz, was auf die Projektseite gehört und was nur ins Tageslog kommt. Markiere Vorschläge, bestätigte Entscheidungen und offene Aufgaben getrennt. Zeig mir zuerst Entwürfe und speichere oder verschiebe nichts ohne mein Okay.

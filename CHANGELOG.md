@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Ein kompletter Second-Brain-Durchlauf
+
+- Der [fiktive Schnuppertag](anleitungen/second-brain-praxis.md) zeigt Eingang, Projektseite, Tageslog, Abschluss und Wiederfinden an einem durchgehenden Beispiel.
+
 ## 5. Dezember 2026 · Wissen gezielt behalten und Aufgaben weitergeben
 
 - Das [Second Brain](anleitungen/second-brain.md#was-bleibt-im-chat) zeigt, was im Chat bleibt, was man ablegt und wie man es später wiederfindet.

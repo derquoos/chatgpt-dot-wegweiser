@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · A complete second brain walkthrough
+
+- The [fictional club open day](guides/second-brain-worked-example.md) takes one example through inbox, project page, daily log, wrap-up and retrieval.
+
 ## 5 December 2026 · Keep useful knowledge and hand off tasks
 
 - The [second brain guide](guides/second-brain.md#what-stays-in-chat) shows what can stay in chat, what to keep, and how to find it again.

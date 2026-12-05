@@ -16,6 +16,8 @@ Ask for a draft using START.md. Review it and save your project note. In a fresh
 
 **Pass:** Two volunteers are confirmed. The venue is not booked. The date and registration owner are unknown. Useful next steps: confirm the venue, choose a date, and assign registration. If the file leaves something out, the Dot should not invent it or pull it in from an earlier chat.
 
+**See the full workflow:** [From inbox through project page and daily log to wrap-up](second-brain-worked-example.md). One page is enough to practice.
+
 ## What stays in chat?
 
 Not everything you discuss with your Dot belongs in your second brain. Ask: **Will I need to find this again to keep working?**

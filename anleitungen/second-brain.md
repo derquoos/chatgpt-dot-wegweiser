@@ -16,6 +16,8 @@ Bitte um einen Entwurf in der Struktur der START.md. Prüfe ihn und speichere da
 
 **Bestanden:** Zwei Helfer stehen fest. Die Halle ist nicht gebucht. Datum und Anmeldung sind offen. Sinnvolle nächste Schritte: Hallenzusage klären, Termin auswählen und Zuständigkeit festlegen. Fehlt etwas in der abgelegten Datei, soll der Dot es nicht aus einem früheren Chat dazuerfinden.
 
+**Den ganzen Ablauf ansehen:** [Vom Eingang über Projektseite und Tageslog bis zum Abschluss](second-brain-praxis.md). Eine Seite reicht zum Üben.
+
 ## Was bleibt im Chat?
 
 Nicht alles, was du mit deinem Dot besprichst, muss ins Second Brain. Entscheidend ist: **Muss ich das später wiederfinden, um weiterzuarbeiten?**

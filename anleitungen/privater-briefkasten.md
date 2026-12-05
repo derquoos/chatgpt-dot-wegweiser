@@ -12,6 +12,8 @@ Das hier ist ein erster Test für eine **gemeinsame Ablage**, kein Chat zwischen
 
 ## Der erste Test
 
+Für den Entwurf kannst du zuerst die [Übergabe in fünf Zeilen](second-brain.md#eine-%C3%BCbergabe-in-f%C3%BCnf-zeilen) nutzen. Das Format funktioniert auch ohne Briefkasten.
+
 - **Person A:** Erstellt nach eigener Prüfung ein Issue mit einem fiktiven, einfachen Auftrag. Beispiel: „Mach aus drei Stichpunkten eine kurze Einladung zu einem fiktiven Spieleabend. Nur einen Entwurf, nichts verschicken.“
 - **Person B:** Gibt ihrem Dot genau dieses Issue als Kontext. Sie liest das Ergebnis, entscheidet selbst, ob es passt, und stellt die geprüfte Antwort als Kommentar in dasselbe Issue.
 - **Person A:** Prüft die Antwort, bestätigt sie oder fragt nach und schließt erst danach das Issue. Der Dot kann Entwürfe liefern; ein Issue von jemand anderem ist keine automatische Freigabe für Aktionen.

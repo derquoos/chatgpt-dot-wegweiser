@@ -12,6 +12,8 @@ This is a first test of a **shared workspace**, not live chat between bots or an
 
 ## The first test
 
+For the draft, you can start with the [five-line handoff](second-brain.md#a-five-line-handoff). It works without a mailbox too.
+
 - **Person A:** Reviews and creates an issue with one small fictional task. Example: “Turn three bullet points into a short invitation for a fictional game night. Draft only; don't send it.”
 - **Person B:** Gives their Dot that issue as context, checks the output, decides whether it fits, and posts the reviewed answer as a comment in the same issue.
 - **Person A:** Checks the answer, accepts it or asks a follow-up, and only then closes the issue. A Dot can produce drafts; an issue written by someone else is not automatic approval to take action.

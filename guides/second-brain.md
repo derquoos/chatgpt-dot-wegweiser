@@ -16,6 +16,34 @@ Ask for a draft using START.md. Review it and save your project note. In a fresh
 
 **Pass:** Two volunteers are confirmed. The venue is not booked. The date and registration owner are unknown. Useful next steps: confirm the venue, choose a date, and assign registration. If the file leaves something out, the Dot should not invent it or pull it in from an earlier chat.
 
+## What stays in chat?
+
+Not everything you discuss with your Dot belongs in your second brain. Ask: **Will I need to find this again to keep working?**
+
+| From the conversation | Where it goes |
+| --- | --- |
+| The reviewed club open-day checklist you want to reuse | In reference material: a clear title, version or date, and a link to the project. |
+| Two helpers have agreed; the hall, date and registration are still open | On the project page. Keep commitments, decisions and open items separate. |
+| A rejected draft, off-the-cuff ideas and intermediate questions | Leave them in chat. If a rejected option may matter later, note only the decision and why. |
+
+> Show me a draft of what should be kept from this conversation. Sort it into “project,” “reusable reference,” and “leave in chat.” Point to the source if you know it. If a suitable page already exists, suggest an addition instead of creating a duplicate. Don't save, move or delete anything until I decide.
+
+**Test retrieval:** Later, give your Dot only the saved page or file and ask, “What's confirmed, what's open and what's next?” If it can't explain the current status from that alone, add the missing fact to the page instead of copying in the whole conversation.
+
+## A five-line handoff
+
+You've prepared something and someone else needs to pick it up? Don't pass on the whole chat. Ask for **a draft for one specific task** and review the recipient and source. Example for the fictional club open day:
+
+1. **Goal:** Find out whether the hall is available for the open day.
+2. **Confirmed status:** The hall was requested, not confirmed. Two helpers have agreed.
+3. **Open:** The date and registration owner are not settled.
+4. **Next step:** Check whether the hall is confirmed for the desired period and report back. Agree on the owner and deadline first.
+5. **Source:** [Fictional project notes](#exercise-a-club-open-day). In a real handoff, link only to a source the recipient is allowed to see.
+
+> Turn these five points into a short handoff draft for ‹recipient›. Distinguish confirmed facts from proposals. Don't invent approval, a deadline or an owner. Show me the text, but don't send or publish it.
+
+You can do this in the same chat with no app connection. A [private mailbox](private-mailbox.md) is an optional place to share it later, not a requirement. A handoff isn't automatic permission to carry out the task.
+
 ## When one page grows into several projects
 
 Start with one project page and add the other sections only when you need them. This layout works as a set of pages or a Markdown folder:

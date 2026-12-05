@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Wissen gezielt behalten und Aufgaben weitergeben
+
+- Das [Second Brain](anleitungen/second-brain.md#was-bleibt-im-chat) zeigt, was im Chat bleibt, was man ablegt und wie man es später wiederfindet.
+- Eine [Übergabe in fünf Zeilen](anleitungen/second-brain.md#eine-%C3%BCbergabe-in-f%C3%BCnf-zeilen) funktioniert im Chat, mit oder ohne privaten Briefkasten.
+
 ## 5. Dezember 2026 · Ausprobieren, korrigieren, nachprüfen
 
 - [Drei Übungen für den Anfang](anleitungen/praxisfaelle.md#drei-%C3%BCbungen-f%C3%BCr-den-anfang) verbinden die ersten Schritte. Die neue Gegenprobe prüft eine überzeugend formulierte Antwort am fiktiven Vereinsbrief.

@@ -16,6 +16,34 @@ Bitte um einen Entwurf in der Struktur der START.md. Prüfe ihn und speichere da
 
 **Bestanden:** Zwei Helfer stehen fest. Die Halle ist nicht gebucht. Datum und Anmeldung sind offen. Sinnvolle nächste Schritte: Hallenzusage klären, Termin auswählen und Zuständigkeit festlegen. Fehlt etwas in der abgelegten Datei, soll der Dot es nicht aus einem früheren Chat dazuerfinden.
 
+## Was bleibt im Chat?
+
+Nicht alles, was du mit deinem Dot besprichst, muss ins Second Brain. Entscheidend ist: **Muss ich das später wiederfinden, um weiterzuarbeiten?**
+
+| Aus dem Gespräch | Wohin damit? |
+| --- | --- |
+| Die geprüfte Checkliste für den Schnuppertag, die du wiederverwenden willst | Ins Wissen: aussagekräftiger Titel, Stand und Link zum Projekt. |
+| Zwei Helfer haben zugesagt; Halle, Datum und Anmeldung sind offen | Auf die Projektseite. Zusagen, Entscheidungen und offene Punkte getrennt halten. |
+| Ein verworfener Entwurf, spontane Ideen und die Zwischenfragen | Im Chat lassen. Wenn eine verworfene Option später wichtig ist, nur die Entscheidung und den Grund notieren. |
+
+> Zeig mir als Entwurf, was aus diesem Gespräch bleiben sollte. Sortiere es nach „Projekt“, „wiederverwendbares Wissen“ und „im Chat lassen“. Nenne die Fundstelle, wenn du sie kennst. Wenn schon eine passende Seite existiert, schlag eine Ergänzung vor, statt eine Kopie anzulegen. Speichere, verschiebe und lösche nichts, bevor ich entschieden habe.
+
+**Wiederfindetest:** Gib deinem Dot später nur die abgelegte Seite oder Datei und frag: „Was steht fest, was ist offen und wo geht es weiter?“ Wenn er den aktuellen Stand nicht daraus erklären kann, ergänze die fehlende Info am Ablageort, statt den ganzen Chat dazuzukopieren.
+
+## Eine Übergabe in fünf Zeilen
+
+Du hast etwas vorbereitet, aber jemand anderes soll weiterarbeiten? Übermittle nicht den ganzen Chat. Bitte um **einen Entwurf für genau eine Aufgabe** und prüfe Empfänger und Fundstelle. Beispiel für den fiktiven Schnuppertag:
+
+1. **Ziel:** Klären, ob die Halle für den Schnuppertag genutzt werden kann.
+2. **Bestätigter Stand:** Die Halle wurde angefragt, aber noch nicht bestätigt. Zwei Helfer haben zugesagt.
+3. **Offen:** Datum und Zuständigkeit für die Anmeldung stehen nicht fest.
+4. **Nächster Schritt:** Prüfe, ob für den gewünschten Zeitraum eine Hallenzusage vorliegt, und melde den Stand zurück. Zuständigkeit und Frist dafür erst gemeinsam festlegen.
+5. **Fundstelle:** [Fiktive Projektbasis](#%C3%BCbung-schnuppertag-im-verein). Im echten Fall nur eine Quelle verlinken, die der Empfänger sehen darf.
+
+> Mach mir aus diesen fünf Punkten einen kurzen Übergabeentwurf für ‹Empfänger›. Trenne Bestätigtes von Vorschlägen. Erfinde keine Freigabe, Frist oder Zuständigkeit. Zeig mir den Text, aber verschicke und veröffentliche nichts.
+
+Das geht im selben Chat und ohne App-Verbindung. Ein [privater Briefkasten](privater-briefkasten.md) ist später eine mögliche Ablage, keine Voraussetzung. Die Übergabe ist auch keine automatische Freigabe, etwas auszuführen.
+
 ## Wenn aus einer Seite mehrere Projekte werden
 
 Starte mit der Projektseite. Lege neue Bereiche erst an, wenn du sie brauchst. Diese Struktur funktioniert als Seitenübersicht oder Markdown-Ordner:

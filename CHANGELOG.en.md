@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Keep useful knowledge and hand off tasks
+
+- The [second brain guide](guides/second-brain.md#what-stays-in-chat) shows what can stay in chat, what to keep, and how to find it again.
+- A [five-line handoff](guides/second-brain.md#a-five-line-handoff) works in chat, with or without a private mailbox.
+
 ## 5 December 2026 · Try, correct and check
 
 - [Three beginner exercises](guides/use-cases.md#three-exercises-to-get-started) link the first steps. The new check compares a confident-sounding answer with the fictional club letter.

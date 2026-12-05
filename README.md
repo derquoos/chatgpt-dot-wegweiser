@@ -12,7 +12,7 @@
 
 **Neu bei Dot?** [Einrichten und ausprobieren](#dein-erster-durchlauf). **Schon eingerichtet?** [Zum passenden Schritt springen](START-HERE.md). **Schon tief drin?** [Briefkasten-Pilot prüfen](anleitungen/privater-briefkasten.md), [App-Grenzen nachschlagen](anleitungen/apps-im-alltag.md) oder einen fehlenden Praxisfall als [Issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues) vorschlagen.
 
-**Kein Technikprojekt nötig:** Ob Kita, Steuerkanzlei, Bank, Handwerk oder Ehrenamt: [Finde einen ersten Versuch für deinen Alltag](anleitungen/praxisfaelle.md).
+**Kein Technikprojekt nötig:** Ob Kita, Steuerkanzlei, Bank, Handwerk oder Ehrenamt: [Finde einen ersten Versuch für deinen Alltag](anleitungen/praxisfaelle.md), oder starte mit [drei kurzen Anfängerübungen](anleitungen/praxisfaelle.md#drei-%C3%BCbungen-f%C3%BCr-den-anfang).
 
 **Zum Ausprobieren:** „Ich arbeite nicht in der IT. Hilf mir, eine wiederkehrende Aufgabe aus meinem Alltag zu vereinfachen, ohne etwas zu installieren.“
 

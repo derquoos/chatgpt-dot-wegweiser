@@ -14,7 +14,7 @@
 
 **New to Dot?** [Set it up and try it](#your-first-run). **Already set up?** [Jump to the stage that fits](START-HERE.en.md). **Experienced?** [Review the mailbox pilot](guides/private-mailbox.md), [check app limits](guides/everyday-apps.md) or suggest a missing use case in an [issue](https://github.com/derquoos/chatgpt-dot-wegweiser/issues).
 
-**No tech project needed:** Childcare, tax practice, banking, trades or volunteering: [find a first trial for your everyday work](guides/use-cases.md).
+**No tech project needed:** Childcare, tax practice, banking, trades or volunteering: [find a first trial for your everyday work](guides/use-cases.md), or start with [three short beginner exercises](guides/use-cases.md#three-exercises-to-get-started).
 
 **Try this:** “I don’t work in IT. Help me simplify one recurring task in my day without installing anything.”
 

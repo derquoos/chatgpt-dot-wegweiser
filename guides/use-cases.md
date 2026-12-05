@@ -4,6 +4,14 @@
 
 This guide is not just for people in tech. Pick a task whose result **you can judge yourself**. You do not need to write code, connect an app or upload real records.
 
+## Three exercises to get started
+
+1. **Try:** [Capture an idea in 30 seconds](../README.en.md#capture-an-idea-in-30-seconds).
+2. **Correct:** [Narrow down an answer in the same chat](#five-minute-test-you-can-correct-your-dot-at-any-time).
+3. **Check:** [Compare an answer with its source](#check-an-answer-in-two-minutes).
+
+Pick one, or try them in order. You don't need connected apps or your own documents.
+
 | You want help with … | A small first trial | What to keep out |
 | --- | --- | --- |
 | Childcare and education | Plan a movement week with a materials list, rainy-day alternatives and a short daily log. | Children's names, photos and developmental records. |
@@ -39,6 +47,16 @@ Paste the fictional club letter and the question into your Dot. There's no file 
 **How to check the answer:** You're asked to sign up. The cake is optional; mention it only if you're bringing one. The letter says “by the end of next week,” but without its send date that isn't a reliable calendar date. The time and how to sign up aren't stated. “Ask the club” would be advice, not an instruction in the letter.
 
 For a real letter, start with only the relevant excerpt and leave out names, numbers and other private details. Verify important deadlines and obligations against the original. Once the details are clear, decide whether to prepare a reply or take action yourself.
+
+## Check an answer in two minutes
+
+Use the [fictional club letter](#understand-a-letter) above. Imagine your Dot replied, “You must sign up by Friday at 6 p.m. and bring a cake.” It sounds confident. That doesn't make it correct.
+
+> Check your statement against the letter. Quote the exact wording for each claim. Say what the letter states, what you're inferring, and what you can't verify. Then give me a corrected answer. Don't take any action.
+
+**What to check:** Sign up, yes. “Friday at 6 p.m.” isn't supported; the letter only says “by the end of next week.” Cake is optional. If the key passage is missing or inaccessible, your Dot should say so instead of making up a source.
+
+When it matters, read the quoted passage yourself. A correction helps only if you can see why the new answer is better supported.
 
 ## Practice: Reuse a template
 

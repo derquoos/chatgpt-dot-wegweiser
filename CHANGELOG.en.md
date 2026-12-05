@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Try, correct and check
+
+- [Three beginner exercises](guides/use-cases.md#three-exercises-to-get-started) link the first steps. The new check compares a confident-sounding answer with the fictional club letter.
+
 ## 5 December 2026 · Understand a letter
 
 - The [fictional club letter](guides/use-cases.md#understand-a-letter) shows how to verify tasks, deadlines and missing details against the text. No upload or app connection needed.

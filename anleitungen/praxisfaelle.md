@@ -4,6 +4,14 @@
 
 Der Wegweiser ist nicht nur für IT. Nimm eine Aufgabe, deren Ergebnis **du selbst beurteilen** kannst. Du musst nichts programmieren, keine App verbinden und keine echte Akte hochladen.
 
+## Drei Übungen für den Anfang
+
+1. **Ausprobieren:** [Eine Idee in 30 Sekunden festhalten](../README.md#eine-idee-in-30-sekunden-festhalten).
+2. **Korrigieren:** [Eine Antwort im selben Chat eingrenzen](#5-minuten-test-du-kannst-deinen-dot-jederzeit-korrigieren).
+3. **Nachprüfen:** [Eine Antwort am Original prüfen](#eine-antwort-in-zwei-minuten-nachpr%C3%BCfen).
+
+Such dir eine aus oder geh sie der Reihe nach durch. Keine App-Verbindung und keine eigenen Dokumente nötig.
+
 | Du möchtest Hilfe bei … | Erster kleiner Versuch | Was draußen bleibt |
 | --- | --- | --- |
 | Kita und Pädagogik | Eine Bewegungswoche mit Materialliste, Alternativen bei Regen und einem kurzen Tageslog planen. | Namen, Fotos, Entwicklungsberichte. |
@@ -39,6 +47,16 @@ Kopiere den fiktiven Vereinsbrief und die Frage in deinen Dot. Du brauchst keine
 **Woran du die Antwort prüfst:** Du sollst dich anmelden. Kuchen ist freiwillig; nur wer einen mitbringt, soll das dazuschreiben. Im Brief steht „bis Ende nächster Woche“, aber ohne Versanddatum lässt sich daraus kein verlässliches Kalenderdatum machen. Auch Uhrzeit und Anmeldeweg stehen nicht drin. „Frag beim Verein nach“ wäre ein Vorschlag, keine Anweisung aus dem Brief.
 
 Bei einem echten Schreiben kannst du zunächst nur den nötigen Abschnitt ohne Namen, Nummern oder andere private Angaben einfügen. Schau wichtige Fristen und Pflichten am Original nach. Erst wenn etwas klar ist, entscheidest du, ob du eine Antwort vorbereiten oder selbst handeln willst.
+
+## Eine Antwort in zwei Minuten nachprüfen
+
+Nimm den [fiktiven Vereinsbrief](#ein-schreiben-verstehen) von oben. Stell dir vor, der Dot hätte geantwortet: „Du musst dich bis Freitag um 18 Uhr anmelden und einen Kuchen mitbringen.“ Der Satz klingt überzeugend. Das macht ihn noch nicht richtig.
+
+> Prüfe deine Aussage am Brief. Zitiere für jede Behauptung die genaue Textstelle. Sag, was im Brief steht, was du daraus ableitest und was du nicht belegen kannst. Gib mir dann die korrigierte Antwort. Führe nichts aus.
+
+**Die Gegenprobe:** Anmelden ja. „Freitag, 18 Uhr“ ist nicht belegt; im Brief steht nur „bis Ende nächster Woche“. Kuchen ist freiwillig. Wenn die entscheidende Textstelle fehlt oder nicht zugänglich ist, soll der Dot das sagen, statt eine Quelle zu erfinden.
+
+Wenn es darauf ankommt, lies die zitierte Stelle selbst. Eine Korrektur ist erst dann hilfreich, wenn du nachvollziehen kannst, warum die neue Antwort besser belegt ist.
 
 ## Praxisübung: Eine Vorlage wiederverwenden
 

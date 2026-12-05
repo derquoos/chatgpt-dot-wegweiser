@@ -28,6 +28,18 @@ Type or dictate these messages one at a time. No app connection or real data nee
 
 The replies are examples. What matters is that your Dot follows the correction: breakfast instead of the full weekend shop, for two people, no coffee. You don't need a new chat or a special prompt. If it still suggests too much, say, “Make it shorter and list only what we still need.” After “That's enough for today,” you don't need to save or schedule anything.
 
+## Understand a letter
+
+Paste the fictional club letter and the question into your Dot. There's no file to upload and no app to connect.
+
+> Dear members, please sign up for the club evening by the end of next week. If you're bringing a cake, please mention it when you sign up. We'll share the time later.
+>
+> What do I need to do, by when, and where does it say that? Quote the relevant wording for each point. Keep what the letter says separate from your advice. Tell me if anything is missing. Don't sign me up or send anything.
+
+**How to check the answer:** You're asked to sign up. The cake is optional; mention it only if you're bringing one. The letter says “by the end of next week,” but without its send date that isn't a reliable calendar date. The time and how to sign up aren't stated. “Ask the club” would be advice, not an instruction in the letter.
+
+For a real letter, start with only the relevant excerpt and leave out names, numbers and other private details. Verify important deadlines and obligations against the original. Once the details are clear, decide whether to prepare a reply or take action yourself.
+
 ## Practice: Reuse a template
 
 You don't need to connect an app or use real club data. Start in the same Dot chat and try these two requests:

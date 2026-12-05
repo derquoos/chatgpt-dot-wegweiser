@@ -28,6 +28,18 @@ Tippe oder diktiere diese Sätze nacheinander. Du brauchst weder eine App-Verbin
 
 Die Antworten sind Beispiele. Entscheidend ist, dass dein Dot auf die Korrektur eingeht: Frühstück statt Wochenendeinkauf, für zwei Personen, ohne Kaffee. Du brauchst keinen neuen Chat und keinen besonderen Prompt. Wenn er trotzdem zu viel vorschlägt, sag einfach: „Mach die Liste kürzer und nenne nur, was noch fehlt.“ Nach „Für heute reicht’s“ musst du nichts speichern oder planen.
 
+## Ein Schreiben verstehen
+
+Kopiere den fiktiven Vereinsbrief und die Frage in deinen Dot. Du brauchst keine Datei hochzuladen und keine App zu verbinden.
+
+> Liebe Mitglieder, meldet euch bitte bis Ende nächster Woche für den Vereinsabend an. Wer einen Kuchen mitbringt, schreibt das bitte bei der Anmeldung dazu. Die Uhrzeit teilen wir später mit.
+>
+> Was muss ich tun, bis wann, und wo steht das? Zitiere zu jedem Punkt die passende Textstelle. Trenne, was im Brief steht, von deinem Vorschlag. Wenn eine Information fehlt, sag es. Melde mich nicht an und verschicke nichts.
+
+**Woran du die Antwort prüfst:** Du sollst dich anmelden. Kuchen ist freiwillig; nur wer einen mitbringt, soll das dazuschreiben. Im Brief steht „bis Ende nächster Woche“, aber ohne Versanddatum lässt sich daraus kein verlässliches Kalenderdatum machen. Auch Uhrzeit und Anmeldeweg stehen nicht drin. „Frag beim Verein nach“ wäre ein Vorschlag, keine Anweisung aus dem Brief.
+
+Bei einem echten Schreiben kannst du zunächst nur den nötigen Abschnitt ohne Namen, Nummern oder andere private Angaben einfügen. Schau wichtige Fristen und Pflichten am Original nach. Erst wenn etwas klar ist, entscheidest du, ob du eine Antwort vorbereiten oder selbst handeln willst.
+
 ## Praxisübung: Eine Vorlage wiederverwenden
 
 Du brauchst dafür keine App-Verbindung und keine echten Vereinsdaten. Beginne im selben Dot-Chat und nutze diese zwei Aufträge:

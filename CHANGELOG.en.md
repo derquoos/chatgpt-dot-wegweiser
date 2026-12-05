@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Understand a letter
+
+- The [fictional club letter](guides/use-cases.md#understand-a-letter) shows how to verify tasks, deadlines and missing details against the text. No upload or app connection needed.
+
 ## 5 December 2026 · A five-minute first try
 
 - The [short conversation](guides/use-cases.md#five-minute-test-you-can-correct-your-dot-at-any-time) shows how to correct a first reply in the same chat and stop when you're done. No app connection needed.

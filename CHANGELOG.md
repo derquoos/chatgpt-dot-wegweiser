@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Ein Schreiben verstehen
+
+- Der [fiktive Vereinsbrief](anleitungen/praxisfaelle.md#ein-schreiben-verstehen) zeigt, wie du Aufgaben, Fristen und fehlende Angaben am Text prüfst. Kein Upload und keine Verbindung nötig.
+
 ## 5. Dezember 2026 · Fünf Minuten für den ersten Aha-Moment
 
 - Der [Mini-Dialog](anleitungen/praxisfaelle.md#5-minuten-test-du-kannst-deinen-dot-jederzeit-korrigieren) zeigt, wie du eine erste Antwort im selben Chat korrigierst und dann einfach aufhörst. Keine Verbindung nötig.

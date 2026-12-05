@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Test what happens when a routine loses access
+
+- [Tasks and routines](guides/tasks-and-routines.md) uses a fictional schedule to show when your Dot stays quiet, reports an access gap, and catches up without duplicate notifications. See [issue #1](https://github.com/derquoos/chatgpt-dot-wegweiser/issues/1).
+
 ## 4 December 2026 · An example conversation for onboarding
 
 - The README and [start map](START-HERE.en.md) show how to go from a first task to the first interview question, then on to a private start page. A source note distinguishes chat context from information actually read in an app.

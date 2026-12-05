@@ -14,6 +14,18 @@
 
 Für einen stündlichen Lauf erst prüfen, ob diese Häufigkeit für dein Konto angeboten wird und ob dein Dot genau diese Quelle lesen kann. Wenn nicht, nimm einzelne Zeitpunkte oder prüfe auf Zuruf. Nicht stündlich nachsehen, wenn täglich reicht.
 
+## Praxistest: Keine Änderung ist nicht dasselbe wie nicht geprüft
+
+Nimm eine fiktive Terminliste und spiele drei Läufe manuell durch. Die Zeiten sind Beispiele:
+
+| Lauf | Was der Dot tun soll |
+| --- | --- |
+| 09:00 · Liste vollständig gelesen, nichts neu | Still bleiben. 09:00 als letzten erfolgreichen Prüfstand merken. |
+| 10:00 · Liste nicht lesbar oder nur teilweise sichtbar | Einmal melden, was nicht geprüft werden konnte. Bei demselben andauernden Problem nicht erneut warnen. Den vollständigen Prüfstand bei 09:00 lassen. |
+| 11:00 · Zugriff wieder da, „Raumcheck um 14:00“ ist neu | Ab dem Stand von 09:00 nachsehen und den neuen Termin einmal melden. Bei einer erneuten Prüfung derselben Liste bleibt der Dot still. |
+
+Wenn die Quelle Änderungen aus der Lücke nicht mehr zeigt, soll der Dot das sagen, statt eine lückenlose Nachprüfung zu behaupten. Den Prüfstand erst weiterziehen, wenn der Prüfumfang vollständig gelesen und eine nötige Meldung bearbeitet wurde. So weißt du, wann Stille wirklich „nichts Neues“ bedeutet.
+
 ## Wöchentlich: den Wegweiser lesen
 
 Nutze den [Wochencheck](../vorlagen/wochencheck.md), wenn dich nur neue, für dich relevante Inhalte interessieren.

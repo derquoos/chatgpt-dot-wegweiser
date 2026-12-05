@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Keep one project page current in ten minutes
+
+- The [optional weekly review](guides/second-brain-worked-example.md#the-10-minute-weekly-review) separates what's done, what is waiting and one next step. It needs no reminders or automatic filing.
+
 ## 5 December 2026 · Find the current version and sort the inbox
 
 - [Which version applies now?](guides/second-brain-worked-example.md#extra-test-which-version-applies-now) shows how a confirmed schedule change updates the current status without rewriting the daily log.

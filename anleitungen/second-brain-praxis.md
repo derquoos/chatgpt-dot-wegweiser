@@ -63,3 +63,18 @@ Gib deinem Dot nur die Projektseite und die dort verlinkten, freigegebenen Notiz
 **Zum Nachmachen:**
 
 > Lass uns dieses Beispiel Schritt für Schritt durchspielen. Zeig mir nach jeder neuen Notiz, was auf die Projektseite gehört und was nur ins Tageslog kommt. Markiere Vorschläge, bestätigte Entscheidungen und offene Aufgaben getrennt. Zeig mir zuerst Entwürfe und speichere oder verschiebe nichts ohne mein Okay.
+
+## Der 10-Minuten-Wochencheck
+
+Wähle **ein Projekt**, nicht dein ganzes Second Brain. Gib deinem Dot die Projektseite und die Tagesnotizen seit dem letzten Check. Zum Üben kannst du die fiktive Abschlussnotiz oben und diesen Nachtrag nehmen:
+
+> Montag: Kim hat beim Materialwart nachgefragt, wann die Kiste zurückgegeben werden kann. Er hat noch nicht geantwortet.  
+> Donnerstag: Die geprüfte Checkliste liegt im Wissensbereich. Zur Kiste gibt es in diesen Notizen keinen neuen Stand.
+
+1. **2 Minuten: Umfang klären.** Welche Seite und welche Notizen lagen vor? Was fehlt? Fehlende Notizen sind kein Beleg dafür, dass nichts passiert ist.
+2. **5 Minuten: Drei Dinge unterscheiden.** Erledigt: Schnuppertag und abgelegte Checkliste. Wartet: Rückmeldung des Materialwarts; die Kiste ist nicht als zurückgegeben belegt. Vorschlag für nächste Woche: Rückgabezeit klären. Dass Kim nachgefragt hat, belegt nicht, dass Kim die Rückgabe übernimmt.
+3. **3 Minuten: Eine Änderung entscheiden.** Zum Beispiel: Die offene Restaufgabe auf der Projektseite von „noch zu klären“ auf „wartet auf Rückmeldung“ setzen, mit Verweis auf die Montagsnotiz. Wenn sich nichts geändert hat, bleibt der Stand stehen. Alte Tageslogs musst du nicht neu schreiben.
+
+> Mach einen kurzen Wochencheck nur mit der Projektseite und diesen Tagesnotizen. Sag mir, was erledigt ist, worauf wir warten und welcher eine Schritt nächste Woche sinnvoll wäre. Nenne die Fundstellen und markiere, was du nicht prüfen konntest. Zeig mir höchstens eine Änderung am aktuellen Stand als Entwurf. Archiviere, lösche und speichere nichts und lege keinen Termin an.
+
+Der Check funktioniert auf Zuruf. Du brauchst weder eine Erinnerung noch eine geplante Aufgabe.

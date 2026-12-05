@@ -63,3 +63,18 @@ Give your Dot only the project page and the approved notes it links to. Ask: “
 **Try it yourself:**
 
 > Walk me through this example one step at a time. After each new note, show what belongs on the project page and what only belongs in the daily log. Keep proposals, confirmed decisions and open tasks separate. Show me drafts first and don't save or move anything without my approval.
+
+## The 10-minute weekly review
+
+Choose **one project**, not your entire second brain. Give your Dot the project page and the daily notes since your last review. To practice, use the fictional wrap-up above and these follow-up notes:
+
+> Monday: Kim asked the person in charge of equipment when the box could be returned. No reply yet.  
+> Thursday: The reviewed checklist is in the reference section. These notes contain no new information about the box.
+
+1. **2 minutes: define the scope.** Which page and notes are available? What is missing? Missing notes aren't proof that nothing happened.
+2. **5 minutes: separate three things.** Done: the open day and the saved checklist. Waiting: a reply from the person in charge of equipment; there's no proof the box was returned. One suggestion for next week: confirm a return time. Kim asking about it doesn't mean Kim owns the return.
+3. **3 minutes: decide on one change.** For example, update the remaining task on the project page from “still to clarify” to “waiting for a reply,” linking to Monday's note. If nothing changed, leave the current status alone. There's no need to rewrite old daily logs.
+
+> Do a short weekly review using only the project page and these daily notes. Tell me what's done, what we're waiting for, and one useful step for next week. Point to your sources and flag what you couldn't check. Show me at most one proposed change to the current status. Don't archive, delete or save anything, and don't schedule anything.
+
+Ask for the review when you want it. No reminder or scheduled task is required.

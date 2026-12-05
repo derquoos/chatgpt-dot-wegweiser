@@ -66,6 +66,8 @@ Start with one project page and add the other sections only when you need them. 
 
 **Test in a fresh chat:** “What is verified, what is just planned, and where should I pick up?” If the answer can be reconstructed without the previous chat and points to the right pages, the structure works. This guide's repository is not your private workspace.
 
+**Keep it current without sorting everything again:** Use the [10-minute weekly review](second-brain-worked-example.md#the-10-minute-weekly-review) for one project page.
+
 ## Sort your inbox in five minutes
 
 Paste these five fictional notes into chat. You already have a project page for the open day; the other areas can just be headings on the same page.

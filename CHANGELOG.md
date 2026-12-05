@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Eine Projektseite in zehn Minuten aktuell halten
+
+- Der [freiwillige Wochencheck](anleitungen/second-brain-praxis.md#der-10-minuten-wochencheck) trennt Erledigtes, wartende Punkte und einen nächsten Schritt. Er funktioniert ohne Erinnerungen oder automatische Ablage.
+
 ## 5. Dezember 2026 · Den richtigen Stand finden und den Eingang sortieren
 
 - [Was gilt jetzt?](anleitungen/second-brain-praxis.md#zusatztest-was-gilt-jetzt) zeigt, wie ein bestätigter neuer Termin den aktuellen Stand ändert, ohne das Tageslog umzuschreiben.

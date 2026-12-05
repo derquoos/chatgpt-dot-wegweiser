@@ -66,6 +66,8 @@ Starte mit der Projektseite. Lege neue Bereiche erst an, wenn du sie brauchst. D
 
 **Kontrollfrage im frischen Chat:** „Was ist belegt, was wurde nur geplant und wo geht es weiter?“ Wenn die Antwort ohne alten Chat nachvollziehbar ist und auf die richtigen Seiten verweist, trägt deine Ablage. Das Wiki oder Repo dieses Wegweisers ist nicht deine private Ablage.
 
+**Dranbleiben, ohne alles neu zu sortieren:** [Der 10-Minuten-Wochencheck](second-brain-praxis.md#der-10-minuten-wochencheck) hält eine ausgewählte Projektseite aktuell.
+
 ## Den Eingang in fünf Minuten sortieren
 
 Kopiere diese fünf fiktiven Notizen in den Chat. Deine Projektseite für den Schnuppertag gibt es schon; die anderen Bereiche können einfach Überschriften auf derselben Seite sein.

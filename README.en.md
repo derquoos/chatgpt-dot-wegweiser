@@ -110,6 +110,8 @@ The [learning guide](guides/learning.md) shows how AI can help explain and pract
 
 ## Tasks in everyday life
 
+Finished your first task? This optional [practice exercise](guides/use-cases.md#practice-reuse-a-template) shows how to check whether your Dot can find and adapt a template next time.
+
 From a [daily log to a time-limited hourly watch](guides/tasks-and-routines.md): define when your Dot should act, when it should stay quiet, and how to stop.
 
 ## Build your own instead of installing blindly

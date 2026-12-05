@@ -108,6 +108,8 @@ Der [Lernbereich](anleitungen/lernen.md) zeigt, wie KI beim Verstehen und Üben 
 
 ## Aufgaben im Alltag
 
+Schon eine erste Aufgabe geschafft? In dieser freiwilligen [Praxisübung](anleitungen/praxisfaelle.md#praxis%C3%BCbung-eine-vorlage-wiederverwenden) probierst du aus, ob dein Dot eine Vorlage beim nächsten Mal wiederfindet und anpasst.
+
 Vom [Tageslog bis zum befristeten Stundencheck](anleitungen/aufgaben-und-routinen.md): Was soll der Dot wann tun, wann soll er schweigen und wie hörst du wieder auf?
 
 ## Selber bauen, statt blind installieren

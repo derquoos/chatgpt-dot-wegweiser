@@ -15,3 +15,21 @@ Der Wegweiser ist nicht nur für IT. Nimm eine Aufgabe, deren Ergebnis **du selb
 Ist dein Bereich nicht dabei? Beschreib ihn in einem Satz und sag, was heute leichter werden soll. Dein Dot soll **eine** Rückfrage stellen, einen passenden ersten Auftrag vorschlagen und erklären, woran ihr ein brauchbares Ergebnis erkennt. Maßgeblich sind die Freigaben deiner Organisation und dein eigenes Urteil. Eine Arbeitshilfe ist keine fachliche Freigabe.
 
 Danach kannst du dein [Profil vertiefen](../vorlagen/startinterview.md) oder den geprüften Stand im [Second Brain](second-brain.md) festhalten.
+
+## Praxisübung: Eine Vorlage wiederverwenden
+
+Du brauchst dafür keine App-Verbindung und keine echten Vereinsdaten. Beginne im selben Dot-Chat und nutze diese zwei Aufträge:
+
+**Beim ersten Mal**
+
+> Mach mir eine kurze Checkliste „Vereinsabend – Demovorlage“: Raum öffnen, einen Becher pro Person bereitstellen und danach den Raum aufräumen. Wir rechnen mit 12 Personen. Zeig mir die Vorlage hier im Chat.
+
+Prüfe, ob die Liste passt. Für diesen Test reicht sie im Chat. Wenn du sie dauerhaft ablegen willst, entscheide selbst, wo sie hin soll.
+
+**Beim nächsten Mal**
+
+> Nimm unsere Checkliste „Vereinsabend – Demovorlage“. Diesmal sind wir 20 statt 12. Zeig mir die überarbeitete Liste und sag mir kurz, welche Vorlage du tatsächlich gefunden hast.
+
+**So erkennst du, ob es geklappt hat:** Die Liste nennt 20 Becher, Raum öffnen und Aufräumen bleiben erhalten. Dein Dot nennt die gefundene Vorlage und fragt nur nach Informationen, die er wirklich braucht. Findet er sie nicht oder ist unklar, welche Version gemeint ist, sagt er das und bittet um die Vorlage oder den genauen Link. Eine neue Liste ist kein Nachweis, dass er die alte gefunden hat.
+
+Du kannst beide Schritte direkt zum Üben machen. Ob du die Vorlage auch später ohne neue Erklärung wiederverwenden kannst, zeigt erst der zweite Versuch an einem anderen Tag.

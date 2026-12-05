@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 5. Dezember 2026 · Eine Vorlage ein zweites Mal nutzen
+
+- Eine freiwillige [Praxisübung](anleitungen/praxisfaelle.md#praxis%C3%BCbung-eine-vorlage-wiederverwenden) zeigt, wie du Wiederverwendung prüfst und erkennst, ob dein Dot die Vorlage tatsächlich gefunden hat.
+
 ## 5. Dezember 2026 · Klarer Start mit oder ohne erste Aufgabe
 
 - Die [Startkarte](START-HERE.md) unterscheidet zwei Einstiege: Wer nur Orientierung sucht, bekommt das Kennenlernen angeboten. Wer schon eine Aufgabe nennt, bekommt zuerst Hilfe damit.

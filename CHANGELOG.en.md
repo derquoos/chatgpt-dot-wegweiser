@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 5 December 2026 · Reuse a template on a second task
+
+- An optional [practice exercise](guides/use-cases.md#practice-reuse-a-template) shows how to test reuse and tell whether your Dot actually found the template.
+
 ## 5 December 2026 · A clearer start with or without a first task
 
 - The [start map](START-HERE.en.md) distinguishes two paths: newcomers asking only where to begin are offered the interview; users who already name a task get help with it first.

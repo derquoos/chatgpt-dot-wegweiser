@@ -1,6 +1,6 @@
 # Project name
 
-[Guide](../README.en.md) · [Deutsch](../vorlagen/START.md)
+[Guide](https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/README.en.md) · [Deutsch](https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/vorlagen/START.md)
 
 **Goal:** What should the outcome be?
 

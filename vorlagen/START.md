@@ -1,6 +1,6 @@
 # Projektname
 
-[Wegweiser](../README.md) · [English](../templates/START.md)
+[Wegweiser](https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/README.md) · [English](https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/templates/START.md)
 
 **Ziel:** Was soll am Ende herauskommen?
 

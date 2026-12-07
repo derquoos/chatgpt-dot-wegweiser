@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 7 December 2026 · Reuse a childcare daily note template
+
+- The [fictional childcare exercise](guides/use-cases.md#reuse-a-childcare-daily-note-template) shows how to keep only the format and try it later with new notes. Missing information stays open.
+
 ## 5 December 2026 · Three starting points for your second brain
 
 - The [second brain overview](guides/second-brain.md#where-would-you-like-to-start) takes you straight to the first project page, getting organized or picking up where you left off.

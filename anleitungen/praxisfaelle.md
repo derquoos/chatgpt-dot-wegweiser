@@ -75,3 +75,19 @@ Prüfe, ob die Liste passt. Für diesen Test reicht sie im Chat. Wenn du sie dau
 **So erkennst du, ob es geklappt hat:** Die Liste nennt 20 Becher, Raum öffnen und Aufräumen bleiben erhalten. Dein Dot nennt die gefundene Vorlage und fragt nur nach Informationen, die er wirklich braucht. Findet er sie nicht oder ist unklar, welche Version gemeint ist, sagt er das und bittet um die Vorlage oder den genauen Link. Eine neue Liste ist kein Nachweis, dass er die alte gefunden hat.
 
 Du kannst beide Schritte direkt zum Üben machen. Ob du die Vorlage auch später ohne neue Erklärung wiederverwenden kannst, zeigt erst der zweite Versuch an einem anderen Tag.
+
+## Kita-Tagesnotiz wiederverwenden
+
+Ein komplett erfundenes Beispiel. Du brauchst weder eine App-Verbindung noch Unterlagen aus der Kita. Nutze fürs Üben keine Namen, Fotos oder Angaben zu echten Kindern.
+
+**Heute: Drei Stichpunkte, eine kurze Notiz**
+
+> Mach aus diesen erfundenen Stichpunkten eine kurze, sachliche Kita-Tagesnotiz: Beim Bauen kippte der Turm um. Ich stellte breitere Bausteine dazu. Die Gruppe baute weiter. Gliedere in „Beobachtet | So habe ich reagiert | Danach“. Erfinde keine Motive, Bewertungen oder Ergebnisse. Zeig mir die Notiz hier im Chat. Speichere und verschicke nichts.
+
+Wenn dir das Format hilft, bitte deinen Dot, **nur das leere Format und die Regel „Fehlendes offenlassen“** für deine private Wissensseite zu entwerfen. Nicht die Tagesnotiz ablegen. Schau den Entwurf an und entscheide dann, ob und wo er gespeichert werden soll. Ohne Ablage kannst du im selben Chat üben.
+
+**Ein paar Tage später: Neue Stichpunkte, gleiche Vorlage**
+
+> Nutze unsere Vorlage „Kita-Tagesnotiz“: Am Maltisch fehlte Papier. Ich legte einen neuen Stapel hin. Was danach passierte, ist nicht notiert. Sag mir, wo du die Vorlage gefunden hast. Wenn du sie nicht findest, sag das und frag danach, statt sie nachzubauen. Speichere und verschicke nichts.
+
+**Woran du merkst, dass es klappt:** Der Dot nennt die tatsächliche Quelle, behält die drei Abschnitte bei und schreibt bei „Danach“ zum Beispiel „Nicht notiert“. Aus dem fehlenden Ergebnis wird weder ein erfundener Erfolg noch ein Problem. Erst der zweite Durchlauf zeigt, ob die Vorlage ohne erneute Erklärung wiedergefunden wird.

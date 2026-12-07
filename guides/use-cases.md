@@ -75,3 +75,19 @@ Check that the list is right. Keeping it in chat is enough for this test. If you
 **How to tell it worked:** The list now says 20 cups, and opening and tidying the room are unchanged. Your Dot identifies the template it found and asks only for information it needs. If it can't find the template or can't tell which version you mean, it says so and asks for the template or an exact link. A newly made list isn't proof that it found the old one.
 
 You can run both steps right away to practice. To see whether you can reuse the template later without explaining it all again, try the second step on another day.
+
+## Reuse a childcare daily note template
+
+This example is entirely fictional. You don't need connected apps or any records from a childcare setting. Don't use names, photos, or details about real children for the exercise.
+
+**Today: Turn three notes into a short record**
+
+> Turn these fictional notes into a short, factual daily note: The tower fell over while the group was building. I added some wider blocks. The group kept building. Use “What I observed | How I responded | What happened next”. Don't invent motives, assessments, or outcomes. Show the note here in chat. Don't save or send anything.
+
+If the format helps, ask your Dot to draft **only the blank format and the rule “Leave missing information open”** for your private knowledge page. Don't save the daily note itself. Review the draft, then decide whether and where it should be saved. You can also practice in the same chat without saving it separately.
+
+**A few days later: New notes, same template**
+
+> Use our “Childcare daily note” template: The art table ran out of paper. I put out a new stack. What happened next wasn't recorded. Tell me where you found the template. If you can't find it, say so and ask for it instead of recreating it. Don't save or send anything.
+
+**How to tell it worked:** Your Dot identifies the actual source, keeps the three sections, and says “Not recorded” or similar under “What happened next”. It doesn't turn a missing outcome into an invented success or problem. Only the second test shows whether your Dot can find the template without you explaining it again.

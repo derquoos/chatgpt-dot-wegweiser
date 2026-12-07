@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 7. Dezember 2026 · Eine Kita-Tagesnotiz wiederverwenden
+
+- Die [fiktive Kita-Übung](anleitungen/praxisfaelle.md#kita-tagesnotiz-wiederverwenden) zeigt, wie du nur das Format behältst und es später mit neuen Stichpunkten testest. Fehlende Angaben bleiben offen.
+
 ## 5. Dezember 2026 · Drei Einstiege ins Second Brain
 
 - Die [Second-Brain-Übersicht](anleitungen/second-brain.md#wo-m%C3%B6chtest-du-einsteigen) führt direkt zur ersten Projektseite, zum Sortieren oder zum Wiedereinstieg.

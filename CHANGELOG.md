@@ -7,6 +7,8 @@
 - Vor Upload, Download oder App-Verbindung [Konto und Arbeitsbereich prüfen](anleitungen/apps-im-alltag.md#vor-dem-verbinden-oder-hochladen-konto-prüfen).
 - Das [fiktive Morgenbriefing](anleitungen/apps-im-alltag.md#erster-praxistest-ein-kurzes-morgenbriefing) trennt dringende Mails, Handlungsbedarf und reine Infos, auch in CC. Keine App-Verbindung nötig.
 
+- Die [Zusatzübung zum Relevanzfilter](anleitungen/apps-im-alltag.md#zusatzübung-nur-melden-was-sich-ändert) lässt den Newsletter weg und meldet nur die vorgezogene Frist mit Textbeleg. Kein Postfach nötig.
+
 ## 7. Dezember 2026 · Eine Kita-Tagesnotiz wiederverwenden
 
 - Die [fiktive Kita-Übung](anleitungen/praxisfaelle.md#kita-tagesnotiz-wiederverwenden) zeigt, wie du nur das Format behältst und es später mit neuen Stichpunkten testest. Fehlende Angaben bleiben offen.

@@ -76,6 +76,17 @@ To see if an email summary would save you work, try these three fictional emails
 
 **Check the result:** A is urgent and due at 11 a.m. B needs action even though you're in CC, but there's no stated deadline. C is for information only. If you later try this with a connected mailbox, select just a few non-sensitive emails and verify one deadline against the original. If you need a reply, ask for a draft in chat first. Saving a draft in Outlook or Gmail takes a separate request; sending remains a separate step.
 
+#### Follow-up exercise: Only report what changed
+
+You don't need a connected inbox or a scheduled task. Paste this into your chat:
+
+> It's Wednesday. Yesterday, my reply about the club evening was due on Friday. Today, two fictional emails arrived:  
+> A, club newsletter: “This week we're sharing photos from the summer party.”  
+> B, about the same reply: “Please send us your reply by noon on Thursday instead.”  
+> What do I need to know? Report only the change that matters to me. Point to the text that supports it. Use only these examples, don't check an inbox, don't save or send anything, and don't set a reminder.
+
+**Check the result:** Only email B matters: the deadline moved up from Friday to **noon on Thursday**. The sentence in B supports the new deadline; the newsletter stays out of the reply. Try this in chat to see which notifications help before setting up a routine.
+
 ## Teams as a next step
 
 **An optional exercise for experienced users.** You can try it in chat without connecting Teams. Copy this fictional thread:

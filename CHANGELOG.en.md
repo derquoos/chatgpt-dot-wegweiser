@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 8 December 2026 · The right account and your first email check
+
+- [Check the account and workspace](guides/everyday-apps.md#check-the-active-account-before-using-files-or-apps) before uploading, downloading or connecting an app.
+- The [fictional morning briefing](guides/everyday-apps.md#first-practical-test-a-short-morning-briefing) separates urgent messages, action items and information, including messages where you're in CC. No app connection needed.
+
 ## 7 December 2026 · Reuse a childcare daily note template
 
 - The [fictional childcare exercise](guides/use-cases.md#reuse-a-childcare-daily-note-template) shows how to keep only the format and try it later with new notes. Missing information stays open.

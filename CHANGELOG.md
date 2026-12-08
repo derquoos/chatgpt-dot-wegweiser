@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 8. Dezember 2026 · Richtiges Konto und erster Mail-Check
+
+- Vor Upload, Download oder App-Verbindung [Konto und Arbeitsbereich prüfen](anleitungen/apps-im-alltag.md#vor-dem-verbinden-oder-hochladen-konto-prüfen).
+- Das [fiktive Morgenbriefing](anleitungen/apps-im-alltag.md#erster-praxistest-ein-kurzes-morgenbriefing) trennt dringende Mails, Handlungsbedarf und reine Infos, auch in CC. Keine App-Verbindung nötig.
+
 ## 7. Dezember 2026 · Eine Kita-Tagesnotiz wiederverwenden
 
 - Die [fiktive Kita-Übung](anleitungen/praxisfaelle.md#kita-tagesnotiz-wiederverwenden) zeigt, wie du nur das Format behältst und es später mit neuen Stichpunkten testest. Fehlende Angaben bleiben offen.

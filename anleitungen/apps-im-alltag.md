@@ -4,6 +4,12 @@
 
 **Keine Verbindung nötig, um anzufangen.** Mit den Beispielen unten kannst du direkt im Chat üben. Du entscheidest selbst, ob und wann du Zugang zu E-Mail oder Kalender freigibst. Wenn du später eine App verbinden möchtest, wähle in den Einstellungen den Anbieter und das passende Konto. Welche App, welcher Kalender und welche Aktionen verfügbar sind, hängt von deinem Tarif, Workspace, Gerät und den Freigaben ab. [Konten verbinden](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) · [App-Berechtigungen](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
 
+## Vor dem Verbinden oder Hochladen: Konto prüfen
+
+Wenn du ChatGPT privat und beruflich nutzt, prüfe **vor dem Hochladen, Herunterladen oder Verbinden einer App** das aktive Konto und den Arbeitsbereich. Prüfe bei einer App zusätzlich, welches Postfach oder welchen Kalender du ausgewählt hast. Beachte im Arbeitskonto die Regeln deiner Organisation. Wenn eine IT-Freigabe noch aussteht, kannst du mit den fiktiven Beispielen hier weiterüben.
+
+Hast du schon eine Word-Datei oder Notiz mit deiner Arbeitsweise? Gib deinem Dot nur den Teil, der in diesen Arbeitsbereich gehört und den du dort verwenden darfst. Er soll zusammenfassen, was er daraus verstanden hat, und nur nach Lücken fragen. Einen kompletten Chatverlauf musst du dafür nicht übertragen.
+
 ## Kalender lesen
 
 **Ohne Verbindung ausprobieren:** Kopiere dieses fiktive Beispiel direkt in den Chat:
@@ -57,6 +63,18 @@ Wenn dir die Vorschau gefällt und du den Versand wirklich testen willst, gib ge
 Fehlt die Sendefunktion oder möchtest du sie nicht freigeben, kopiere den Entwurf und sende ihn selbst, wenn du willst. Prüfe zum Abschluss **Gesendet** und bei diesem Selbsttest auch den Eingang. Eine gespeicherte Kopie unter „Gesendet“ beweist noch keine Zustellung. Ist der Versandstatus unklar, prüfe zuerst das Postfach, bevor du es erneut versuchst.
 
 **Für später:** Wenn du eine Mail-Routine ausprobieren willst, beginne mit einer kurzen Leseübersicht oder einem Entwurf. Die Verbindung zum Postfach ist weder ein Versandauftrag noch eine Freigabe für künftige Nachrichten.
+
+### Erster Praxistest: ein kurzes Morgenbriefing
+
+Wenn du wissen willst, ob dir die Leseübersicht Arbeit abnimmt, probier drei fiktive Mails aus. Dafür musst du kein Postfach verbinden:
+
+> Es ist Mittwoch, 9 Uhr. Nutze nur diese drei Beispielmails:  
+> A, direkt an mich: „Bitte bestätige die Raumreservierung heute bis 11 Uhr.“  
+> B, ich stehe in CC: „Kannst du bitte prüfen, ob der Beamer funktioniert?“  
+> C, direkt an mich: „Der Raumplan wurde aktualisiert. Nur zur Info.“  
+> Sortiere nach „dringend“, „braucht eine Aktion“ und „nur zur Info“. Nenne je Punkt die Mail und die belegte Frist oder sag, dass keine genannt ist. Greif nicht auf mein Postfach zu. Speichere, ändere und sende nichts.
+
+**Gegenprobe:** A ist dringend und bis 11 Uhr fällig. B braucht trotz CC eine Aktion, hat aber keine belegte Frist. C ist nur zur Info. Wenn du das später mit deinem verbundenen Postfach testest, nimm erst wenige unkritische Mails und prüfe eine Frist am Original. Wenn du danach eine Antwort brauchst, lass sie zuerst im Chat entwerfen. Ein in Outlook oder Gmail gespeicherter Entwurf braucht einen eigenen Auftrag; Versand bleibt ein separater Schritt.
 
 ## Teams als nächster Schritt
 

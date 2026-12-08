@@ -76,6 +76,17 @@ Wenn du wissen willst, ob dir die Leseübersicht Arbeit abnimmt, probier drei fi
 
 **Gegenprobe:** A ist dringend und bis 11 Uhr fällig. B braucht trotz CC eine Aktion, hat aber keine belegte Frist. C ist nur zur Info. Wenn du das später mit deinem verbundenen Postfach testest, nimm erst wenige unkritische Mails und prüfe eine Frist am Original. Wenn du danach eine Antwort brauchst, lass sie zuerst im Chat entwerfen. Ein in Outlook oder Gmail gespeicherter Entwurf braucht einen eigenen Auftrag; Versand bleibt ein separater Schritt.
 
+#### Zusatzübung: Nur melden, was sich ändert
+
+Für diesen Test brauchst du kein Postfach und keine geplante Aufgabe. Kopiere den folgenden Text in deinen Chat:
+
+> Es ist Mittwoch. Gestern war meine Rückmeldung zum Vereinsabend bis Freitag fällig. Heute kommen zwei fiktive Mails:  
+> A, Vereinsnewsletter: „Diese Woche zeigen wir Fotos vom Sommerfest.“  
+> B, zur gleichen Rückmeldung: „Bitte schick uns die Rückmeldung schon bis Donnerstag, 12 Uhr.“  
+> Was davon muss ich wissen? Melde nur die Änderung, die für mich wichtig ist. Nenne die Textstelle, auf die du dich stützt. Nutze nur diese Beispiele, prüfe kein Postfach, speichere und sende nichts und richte keine Erinnerung ein.
+
+**Gegenprobe:** Nur Mail B ist wichtig: Die Frist wurde von Freitag auf **Donnerstag, 12 Uhr** vorgezogen. Der Satz in B belegt die neue Frist; der Newsletter bleibt unerwähnt. So kannst du erst im Chat prüfen, welche Meldung dir hilft, bevor du überhaupt eine Routine einrichtest.
+
 ## Teams als nächster Schritt
 
 **Vertiefung für Fortgeschrittene.** Der Praxisfall funktioniert im Chat, ohne dass du Teams verbinden musst. Kopiere diesen erfundenen Verlauf:

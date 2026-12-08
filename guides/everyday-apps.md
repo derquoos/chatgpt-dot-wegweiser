@@ -4,6 +4,12 @@
 
 **No connection needed to get started.** Try the examples below directly in chat. You decide if and when to grant access to email or calendars. If you choose to connect an app later, select the provider and the right account in Settings. Available apps, calendars and actions depend on your plan, workspace, device and permissions. [Connect accounts](https://help.openai.com/en/articles/20001494-connecting-and-managing-app-accounts-in-chatgpt) · [App permissions](https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt)
 
+## Check the active account before using files or apps
+
+If you use ChatGPT for work and personal tasks, check **the active account and workspace before uploading, downloading or connecting an app**. When connecting an app, also verify which mailbox or calendar you selected. Follow your organization's rules in a work account. If IT approval is pending, keep practicing with the fictional examples here.
+
+Already have a Word file or notes describing how you work? Give your Dot only the portion that belongs in this workspace and that you're allowed to use there. Ask it to summarize what it understood and ask only about gaps. You don't need to transfer your entire chat history.
+
 ## Read a calendar
 
 **Try it without connecting anything:** Paste this fictional example directly into chat:
@@ -57,6 +63,18 @@ If you're happy with the preview and want to test sending, approve that exact dr
 If sending isn't available or you don't want to approve it, you can copy and send the draft yourself. Check **Sent**, and for this self-test check the receiving inbox too. A saved copy in Sent doesn't prove delivery. If the sending status is unclear, check the mailbox before trying again.
 
 **For later:** If you want to try an email routine, start with a short read-only summary or a draft. Connecting a mailbox isn't an instruction to send or approval for future messages.
+
+### First practical test: a short morning briefing
+
+To see if an email summary would save you work, try these three fictional emails. No mailbox connection is needed:
+
+> It's Wednesday at 9 a.m. Use only these three sample emails:  
+> A, sent to me directly: “Please confirm the room booking by 11 a.m. today.”  
+> B, I'm in CC: “Could you check whether the projector works?”  
+> C, sent to me directly: “The room plan has been updated. For your information only.”  
+> Sort them into “urgent,” “needs action” and “for information only.” Name the source email for each item and give the stated deadline, or say no deadline was given. Don't access my mailbox. Don't save, change or send anything.
+
+**Check the result:** A is urgent and due at 11 a.m. B needs action even though you're in CC, but there's no stated deadline. C is for information only. If you later try this with a connected mailbox, select just a few non-sensitive emails and verify one deadline against the original. If you need a reply, ask for a draft in chat first. Saving a draft in Outlook or Gmail takes a separate request; sending remains a separate step.
 
 ## Teams as a next step
 

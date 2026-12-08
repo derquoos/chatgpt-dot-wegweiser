@@ -7,6 +7,8 @@
 - [Check the account and workspace](guides/everyday-apps.md#check-the-active-account-before-using-files-or-apps) before uploading, downloading or connecting an app.
 - The [fictional morning briefing](guides/everyday-apps.md#first-practical-test-a-short-morning-briefing) separates urgent messages, action items and information, including messages where you're in CC. No app connection needed.
 
+- The [follow-up exercise on filtering email](guides/everyday-apps.md#follow-up-exercise-only-report-what-changed) leaves out the newsletter and reports only the earlier deadline, with a quote from the source. No inbox needed.
+
 ## 7 December 2026 · Reuse a childcare daily note template
 
 - The [fictional childcare exercise](guides/use-cases.md#reuse-a-childcare-daily-note-template) shows how to keep only the format and try it later with new notes. Missing information stays open.

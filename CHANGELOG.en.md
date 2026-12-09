@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 9 December 2026 · Use your Dot while you're working
+
+- [New practical guide](guides/dot-at-work.md): small Linux and Git exercises, minimal notes for email, meetings and training, and a test of whether your Dot proposes a useful note and finds it again later. Fictional examples, no app connection needed.
+
+
 ## 8 December 2026 · The right account and your first email check
 
 - [Check the account and workspace](guides/everyday-apps.md#check-the-active-account-before-using-files-or-apps) before uploading, downloading or connecting an app.

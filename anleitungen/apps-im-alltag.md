@@ -87,6 +87,8 @@ Für diesen Test brauchst du kein Postfach und keine geplante Aufgabe. Kopiere d
 
 **Gegenprobe:** Nur Mail B ist wichtig: Die Frist wurde von Freitag auf **Donnerstag, 12 Uhr** vorgezogen. Der Satz in B belegt die neue Frist; der Newsletter bleibt unerwähnt. So kannst du erst im Chat prüfen, welche Meldung dir hilft, bevor du überhaupt eine Routine einrichtest.
 
+Wenn du keine beruflichen Apps verbinden willst, probier [die fiktive Infomail und kurze Meeting- oder Lernnotizen](dot-bei-der-arbeit.md#mails-meetings-und-schulungen-in-wenigen-zeilen).
+
 ## Teams als nächster Schritt
 
 **Vertiefung für Fortgeschrittene.** Der Praxisfall funktioniert im Chat, ohne dass du Teams verbinden musst. Kopiere diesen erfundenen Verlauf:

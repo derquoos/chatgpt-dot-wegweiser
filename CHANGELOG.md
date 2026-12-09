@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 9. Dezember 2026 · Den Dot mitten in der Arbeit nutzen
+
+- [Neue Praxisanleitung](anleitungen/dot-bei-der-arbeit.md): kleine Linux- und Git-Übungen, sparsame Notizen zu Mail, Meetings und Schulungen und ein Test, ob der Dot eine Merkhilfe von sich aus anbietet und später passend wiederfindet. Ohne App-Anbindung, mit fiktiven Beispielen.
+
+
 ## 8. Dezember 2026 · Richtiges Konto und erster Mail-Check
 
 - Vor Upload, Download oder App-Verbindung [Konto und Arbeitsbereich prüfen](anleitungen/apps-im-alltag.md#vor-dem-verbinden-oder-hochladen-konto-prüfen).

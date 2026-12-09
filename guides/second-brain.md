@@ -11,6 +11,7 @@ Use an accessible project page in ChatGPT or save Markdown in a folder yourself.
 - **I'm starting out.** [Draft a first project page](#exercise-a-club-open-day). One note and one page are enough.
 - **I want to get organized.** [Sort your inbox](#sort-your-inbox-in-five-minutes) or [update a project page in the weekly review](second-brain-worked-example.md#the-10-minute-weekly-review).
 - **I want to pick this up later or somewhere else.** [Pause a project and pick it up again](second-brain-worked-example.md#pause-a-project-and-pick-it-up-again) or [take a project page with you as Markdown](#take-a-project-page-with-you-as-markdown).
+- **I want to capture knowledge as I work.** [Turn one step into a quick reference](dot-at-work.md#make-your-second-brain-useful-on-the-next-attempt).
 
 ## Exercise: a club open day
 

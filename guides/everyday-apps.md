@@ -87,6 +87,8 @@ You don't need a connected inbox or a scheduled task. Paste this into your chat:
 
 **Check the result:** Only email B matters: the deadline moved up from Friday to **noon on Thursday**. The sentence in B supports the new deadline; the newsletter stays out of the reply. Try this in chat to see which notifications help before setting up a routine.
 
+If you'd rather not connect work apps, try [the fictional FYI email and short meeting or training notes](dot-at-work.md#email-meetings-and-training-in-a-few-lines).
+
 ## Teams as a next step
 
 **An optional exercise for experienced users.** You can try it in chat without connecting Teams. Copy this fictional thread:

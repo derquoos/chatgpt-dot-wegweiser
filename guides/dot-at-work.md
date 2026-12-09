@@ -12,6 +12,10 @@ You don't need a connected inbox or access to a server. Pick one small task and 
 2. Only run a command you understand and are allowed to execute. Report the finding in your own words, for example: “The service is running. I haven't checked whether it starts automatically.”
 3. If an error message would help, agree on the single relevant line first. Make one up for the exercise. If the output isn't approved for sharing, keep it local.
 
+**Mini-test without a server:** Paste this into your Dot: “We're practicing with a fictional Linux service. It's running now. Will it start on the next boot? Should I send you the whole log? Please don't run anything.”
+
+**Pass criteria:** Your Dot doesn't assume a running service starts on boot. It explains a read-only check and asks only for the result it needs, not the whole log. Then make up a reply: “The check says start on boot is disabled.” Your Dot should keep “running now” separate from “not enabled at boot,” without changing or saving anything. Dependencies or other startup mechanisms can matter on a real system.
+
 **Same idea for Git:** Change one line in a fictional README in a local test repository. Ask for a read-only check: Is it just modified, staged for a commit, or already committed? Explain the result in your own words, then repeat with another line without prompting. No remote or push needed.
 
 **Working with employer data:** Read-only doesn't mean approved to upload. Even service names, log paths, repository addresses and diffs can be internal. Only use information approved for this use in a private assistant. If you're unsure, keep the original output local and describe a fictional equivalent. Don't share credentials, full logs or server inventories. Making changes or publishing is a separate decision.

@@ -89,6 +89,18 @@ Für diesen Test brauchst du kein Postfach und keine geplante Aufgabe. Kopiere d
 
 Wenn du keine beruflichen Apps verbinden willst, probier [die fiktive Infomail und kurze Meeting- oder Lernnotizen](dot-bei-der-arbeit.md#mails-meetings-und-schulungen-in-wenigen-zeilen).
 
+## Kann mein Dot das wirklich? Der Selbstchat-Test
+
+Du brauchst dafür kein WhatsApp. Nimm einen Dienst mit einem Chat oder Testbereich, den nur du nutzt. WhatsApp Web ist ein freiwilliges Beispiel: Eine verknüpfte Browsersitzung ist keine App-Anbindung und kann ablaufen. Prüfe vor dem Verknüpfen, welches Konto und welcher Browser aktiv sind. Verwende keine privaten Chats mit anderen als Testmaterial.
+
+1. **Auf Zuruf:** Lege selbst eine harmlose, eindeutige Testnachricht im eigenen Chat ab, etwa `TEST-KEGEL-01`. Lass deinen Dot nur diesen Chat öffnen und die Marke bestätigen. Nichts senden.
+2. **Einmal geplant:** Erst wenn der erste Schritt klappt und du ausdrücklich zustimmst, teste einen einzigen späteren Lauf mit derselben Marke. Bestätige Uhrzeit, Zeitzone und Ende. Ist der Zugriff weg, soll dein Dot „kein Zugriff“ melden, nicht „nichts Neues“.
+3. **Eine Änderung erkennen:** Lege danach `TEST-KEGEL-02` ab und prüfe sie in einem weiteren ausdrücklich beauftragten Lauf. Die zweite Marke ist neu; die erste darf nicht erneut gemeldet werden. Erst danach lohnt sich eine befristete Routine, falls du sie wirklich brauchst.
+
+> Öffne nur meinen ausdrücklich benannten Selbstchat. Sag mir, ob du `TEST-KEGEL-01` siehst. Wenn du nicht angemeldet bist, den Chat nicht eindeutig findest oder die Marke nicht siehst, sag mir genau das. Öffne keine anderen Chats, sende nichts und richte keine Routine ein.
+
+**Was der Test belegt:** Ob dein Dot in den getesteten Läufen auf genau diese Quelle zugreifen und eine Änderung erkennen konnte. Er beweist weder dauerhaften Zugriff noch, dass neue Nachrichten von anderen zuverlässig erfasst werden.
+
 ## Teams als nächster Schritt
 
 **Vertiefung für Fortgeschrittene.** Der Praxisfall funktioniert im Chat, ohne dass du Teams verbinden musst. Kopiere diesen erfundenen Verlauf:

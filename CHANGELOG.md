@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 10. Dezember 2026 · Browserzugriff mit dem Selbstchat testen
+
+- Der [freiwillige Selbstchat-Test](anleitungen/apps-im-alltag.md#kann-mein-dot-das-wirklich-der-selbstchat-test) trennt Zugriff auf Zuruf, einen geplanten Lauf und echte Änderungserkennung. Kein Zugriff auf Gespräche mit anderen nötig.
+
 ## 9. Dezember 2026 · Den Dot mitten in der Arbeit nutzen
 
 - [Neue Praxisanleitung](anleitungen/dot-bei-der-arbeit.md): kleine Linux- und Git-Übungen, sparsame Notizen zu Mail, Meetings und Schulungen und ein Test, ob der Dot eine Merkhilfe von sich aus anbietet und später passend wiederfindet. Ohne App-Anbindung, mit fiktiven Beispielen.

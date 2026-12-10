@@ -89,6 +89,18 @@ You don't need a connected inbox or a scheduled task. Paste this into your chat:
 
 If you'd rather not connect work apps, try [the fictional FYI email and short meeting or training notes](dot-at-work.md#email-meetings-and-training-in-a-few-lines).
 
+## Can my Dot really do that? The self-chat test
+
+You don't need WhatsApp for this. Pick a service with a chat or test area only you use. WhatsApp Web is an optional example: a linked browser session isn't an app connection and can expire. Before linking, check which account and browser are active. Don't use private conversations with other people as test material.
+
+1. **On demand:** Put a harmless, unique test message in your own chat, such as `TEST-PIN-01`. Ask your Dot to open only that chat and confirm the marker. Don't send anything.
+2. **Schedule one run:** Once the first step works, explicitly authorize a single later check for the same marker. Confirm the time, time zone and end of the test. If access is lost, the Dot should report “no access,” not “nothing new.”
+3. **Detect a change:** Add `TEST-PIN-02` and explicitly request one more check. The second marker is new; the first should not be reported again. Only then consider a time-limited routine if you actually need one.
+
+> Open only the self-chat I named. Tell me whether you can see `TEST-PIN-01`. If you're signed out, can't uniquely identify the chat or can't see the marker, tell me which it is. Don't open other chats, send anything or set up a routine.
+
+**What this proves:** Whether your Dot could access that exact source and detect a change in the runs you tested. It doesn't prove permanent access or reliable detection of incoming messages from other people.
+
 ## Teams as a next step
 
 **An optional exercise for experienced users.** You can try it in chat without connecting Teams. Copy this fictional thread:

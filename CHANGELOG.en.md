@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 10 December 2026 · Test browser access in a self-chat
+
+- The [optional self-chat test](guides/everyday-apps.md#can-my-dot-really-do-that-the-self-chat-test) separates on-demand access, one scheduled check and change detection. It does not need access to anyone else's conversations.
+
 ## 9 December 2026 · Use your Dot while you're working
 
 - [New practical guide](guides/dot-at-work.md): small Linux and Git exercises, minimal notes for email, meetings and training, and a test of whether your Dot proposes a useful note and finds it again later. Fictional examples, no app connection needed.

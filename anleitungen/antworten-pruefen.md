@@ -4,13 +4,13 @@
 
 ## 30 Sekunden: Was steht wirklich da?
 
-**Deine Notiz:** „Die Materialkiste muss zurück. Kim hat nach einem Termin gefragt.“
+**Deine Notiz:** „Kim hat gefragt, wann die Materialkiste zurückgegeben werden kann. Eine Antwort gibt es noch nicht.“
 
-**Fiktive Antwort von BoB:** „Die Kiste muss zurück. Kim bringt sie am Freitag zurück.“
+**BoBs Antwort zum Prüfen:** „Kim bringt die Kiste am Freitag zurück.“
 
-1. Lies die Notiz. Markiere in der Antwort, was dort **nicht** steht.
-2. **Lösung:** Die Kiste muss zurück. Dass Kim sie zurückbringt, ist nicht belegt. Dass es Freitag ist, auch nicht. Wer nach einem Termin fragt, übernimmt damit nicht automatisch die Aufgabe.
-3. **So wäre es genauer:** „Die Kiste muss zurück. Kim hat nach einem Termin gefragt. Zuständigkeit und Termin stehen nicht in der Notiz.“
+**Ist Freitag laut Notiz schon bestätigt?** Nein. Die Stelle „Eine Antwort gibt es noch nicht“ zeigt, dass der Termin offen ist. Wer die Kiste zurückbringt, steht dort ebenfalls nicht.
+
+**So wäre es genauer:** „Kim hat nach einem Rückgabetermin gefragt. Termin und Zuständigkeit sind offen.“
 
 ## Frag bei einer echten Antwort nach
 

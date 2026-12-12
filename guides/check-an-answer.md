@@ -4,11 +4,11 @@
 
 ## 30 seconds: What does the note actually say?
 
-**Your note:** “The equipment box has to go back. Kim asked about a return date.”
+**Your note:** “Kim asked when the equipment box could be returned. No one has replied yet.”
 
-**Fictional answer:** “The box has to go back. Kim is returning it on Friday.”
+**BoB's answer to check:** “Kim is returning the box on Friday.”
 
-Which claims are unsupported? The box does need to go back. The note doesn't say that Kim will return it or that the date is Friday. Asking for a date isn't the same as taking responsibility.
+**Does the note confirm Friday?** No. “No one has replied yet” shows that the date is still open. The note doesn't say who will return the box either.
 
 ## Check a real answer
 

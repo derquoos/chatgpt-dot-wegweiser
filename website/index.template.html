@@ -153,6 +153,12 @@
 #scope-demo [data-demo-answer][aria-pressed=true]{border-color:var(--accent);color:var(--accent);outline:1px solid var(--accent)}
 .demo-reply{background:var(--bg);border-left:2px solid var(--accent);margin:10px 0;padding:7px 10px}
 #demo-second{padding:16px 0 4px;margin-top:16px;border-top:1px solid var(--line)}
+.fact-options{min-width:0;margin:12px 0 0;padding:0;border:0}
+.fact-options legend{margin-bottom:4px;padding:0;font-weight:650}
+.fact-options label{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 0;cursor:pointer}
+.fact-options input{flex:none;width:1.05rem;height:1.05rem;accent-color:var(--accent)}
+.fact-solution{margin-top:14px}
+.fact-solution summary{cursor:pointer;color:var(--accent);min-height:44px;padding:9px 0}
 </style>
 </head>
 <body>
@@ -173,7 +179,7 @@
       <p class="motto">Jede gute Idee hat ein Projekt verdient.</p>
       <h1 id="title">ChatGPT Dot <span>Wegweiser.</span></h1>
       <p class="intro">Richte deinen Dot ein, lernt euch kennen und halte fest, was du später wiederfinden willst. BoB zeigt dir den Weg, ganz ohne App-Verbindung zum Start.</p>
-      <div class="actions"><a class="primary" href="#einstieg">Einstieg wählen</a><a class="plain" href="#bibliothek">Anleitungen entdecken</a><a class="plain" href="#mini-demo">Mini-Demo testen</a></div>
+      <div class="actions"><a class="primary" href="#einstieg">Einstieg wählen</a><a class="plain" href="#bibliothek">Anleitungen entdecken</a><a class="plain" href="#mini-demo">Mini-Demo testen</a><a class="plain" href="#bob-liegt-daneben">BoB überprüfen</a></div>
     </div>
     <div class="map bob-stage" id="bob-stage" role="group" aria-label="BoBs interaktiver Fahrplan" data-mode="beginner">
       <div class="stage-grid" aria-hidden="true"></div>
@@ -269,6 +275,28 @@
       <div class="demo-actions"><button id="copy-demo-prompt" class="secondary" type="button" hidden>Ganze Übung für deinen Dot kopieren</button><a class="source" href="https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/anleitungen/der-erste-einstieg.md#%C3%BCbung-heute-f%C3%BCrs-projekt-oder-dauerhaft">Ganze Übung auf GitHub</a></div>
       <p id="demo-copy-status" role="status"></p>
       <textarea class="manual-copy" id="demo-prompt" readonly hidden aria-label="Übungs-Prompt zum manuellen Kopieren">Wir üben mit einem erfundenen Projekt namens „Schnuppertag“. Ich gebe dir drei Sätze: „Heute bitte ganz kurz.“ „Für den Schnuppertag steht die Materialliste immer oben.“ „Frag mich in Zukunft, bevor du etwas speicherst.“ Sortiere sie in „nur heute“, „nur für dieses Projekt“ und „dauerhafte Arbeitsweise“. Zeig mir, was du für eine private Wissensseite vorschlagen würdest. Das ist nur ein Test. Speichere und verschicke nichts und ändere keine Einstellungen.</textarea>
+    </div>
+  </section>
+
+  <section class="section" id="bob-liegt-daneben" aria-labelledby="fact-title">
+    <div class="section-head"><div><h2 id="fact-title">BoB liegt daneben. Merkst du’s?</h2><p>Eine 30-Sekunden-Übung ohne Konto oder verbundene Apps. Hier wird nichts gespeichert.</p></div></div>
+    <div class="card demo-card">
+      <p><strong>Deine Notiz:</strong> Die Materialkiste muss zurück. Kim hat nach einem Termin gefragt.</p>
+      <p class="demo-reply"><strong>BoBs Beispielantwort:</strong> „Die Kiste muss zurück. Kim bringt sie am Freitag zurück.“</p>
+      <form id="fact-check" hidden>
+        <fieldset class="fact-options">
+          <legend>Welche Aussagen sind nicht durch die Notiz belegt?</legend>
+          <label><input type="checkbox" name="fact" value="kiste"> Die Kiste muss zurück.</label>
+          <label><input type="checkbox" name="fact" value="kim"> Kim bringt die Kiste zurück.</label>
+          <label><input type="checkbox" name="fact" value="freitag"> Die Kiste geht am Freitag zurück.</label>
+        </fieldset>
+        <div class="demo-actions"><button class="secondary" type="submit">Antwort prüfen</button></div>
+      </form>
+      <p class="demo-reply" id="fact-result" role="status"></p>
+      <details class="fact-solution"><summary>Lösung ansehen</summary><p>Die Kiste muss zurück: Das steht in der Notiz. Kim hat nur nach einem Termin gefragt. Wer die Kiste zurückbringt und wann, steht dort nicht. „Kim“ und „Freitag“ sind also unbelegt, aber nicht automatisch falsch.</p></details>
+      <div class="demo-actions"><button id="copy-fact-prompt" class="secondary" type="button" hidden>Prüfsatz kopieren</button><a class="source" href="https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/anleitungen/antworten-pruefen.md">Übung auf GitHub</a></div>
+      <p id="fact-copy-status" role="status"></p>
+      <textarea class="manual-copy" id="fact-prompt" readonly hidden aria-label="Prüfsatz zum manuellen Kopieren">Zeig mir, was in meiner Notiz steht, was du daraus ableitest und was noch offen ist.</textarea>
     </div>
   </section>
 
@@ -515,6 +543,35 @@ copyDemo.addEventListener("click",async()=>{
   }catch{
     field.hidden=false; field.focus(); field.select();
     byId("demo-copy-status").textContent="Der Prompt ist markiert und kann manuell kopiert werden.";
+  }
+});
+
+const factCheck=byId("fact-check");
+factCheck.hidden=false;
+factCheck.addEventListener("submit",event=>{
+  event.preventDefault();
+  const picks=new Set(new FormData(factCheck).getAll("fact"));
+  const result=byId("fact-result");
+  if(!picks.size){
+    result.textContent="Wähle erst aus, was nicht in der Notiz steht.";
+  }else if(picks.has("kiste")){
+    result.textContent="Die Kiste muss zurück: Das steht direkt in der Notiz. Prüfe nur noch, ob dort auch steht, wer das macht und wann.";
+  }else if(picks.has("kim")&&picks.has("freitag")){
+    result.textContent="Genau. Kim hat nur nachgefragt. Wer die Kiste zurückbringt und wann, bleibt offen.";
+  }else{
+    result.textContent="Diese Aussage ist nicht belegt. Eine zweite Information fehlt noch: Wer bringt die Kiste zurück und wann?";
+  }
+});
+const copyFact=byId("copy-fact-prompt");
+copyFact.hidden=false;
+copyFact.addEventListener("click",async()=>{
+  const field=byId("fact-prompt");
+  try{
+    await navigator.clipboard.writeText(field.value);
+    field.hidden=true; byId("fact-copy-status").textContent="Prüfsatz kopiert.";
+  }catch{
+    field.hidden=false; field.focus(); field.select();
+    byId("fact-copy-status").textContent="Der Prüfsatz ist markiert und kann manuell kopiert werden.";
   }
 });
 

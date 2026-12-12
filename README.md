@@ -6,6 +6,8 @@
 
 ![ChatGPT Dot Der Wegweiser: BoB am KI-Interface, signiert von derquoos](assets/bob-titelbild.jpg)
 
+**[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.
+
 ## Schnellstart: Gib deinem Dot den Link
 
 **Gib deinem Dot [diesen Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) und frag ihn: „Wo soll ich anfangen?“** Mit der [Startkarte](START-HERE.md) findet er die passende Datei, wenn er das Repo öffnen kann. Du musst nicht jede Vorlage einzeln kopieren.

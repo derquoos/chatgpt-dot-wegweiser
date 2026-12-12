@@ -2,16 +2,16 @@
 
 [Try the interactive exercise in German](https://derquoos.github.io/chatgpt-dot-wegweiser/#bob-liegt-daneben) · [Deutsch](../anleitungen/antworten-pruefen.md)
 
-## 30 seconds: What does the note actually say?
+## 30 seconds: Was the date agreed?
 
-**Your note:** “Kim asked when the equipment box could be returned. No one has replied yet.”
+**Said in the meeting:** “I'll ask whether Friday works for the meeting.”
 
-**BoB's answer to check:** “Kim is returning the box on Friday.”
+**BoB's fictional minutes:** “Meeting date: Friday.”
 
-**Does the note confirm Friday?** No. “No one has replied yet” shows that the date is still open. The note doesn't say who will return the box either.
+**Was Friday agreed?** No. “I'll ask” signals a follow-up, not a commitment. A better note: “Check whether Friday works. Date still open.”
 
-## Check a real answer
+## Check a real meeting summary
 
-> Show me what my note states, what you're inferring, and what is still unknown.
+> Show me the line in the transcript about the date. Was it suggested, asked about, or agreed?
 
-Compare any date, number, or assignment with the original wording before relying on it. Unsupported doesn't necessarily mean false. No personal data or connected apps are needed for the exercise.
+The same check works for actions and owners. This exercise needs no personal data or connected apps.

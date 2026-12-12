@@ -2,18 +2,18 @@
 
 [Zur interaktiven Übung](https://derquoos.github.io/chatgpt-dot-wegweiser/#bob-liegt-daneben) · [English](../guides/check-an-answer.md)
 
-## 30 Sekunden: Was steht wirklich da?
+## 30 Sekunden: Wurde der Termin vereinbart?
 
-**Deine Notiz:** „Kim hat gefragt, wann die Materialkiste zurückgegeben werden kann. Eine Antwort gibt es noch nicht.“
+Prüfe beim Lesen eines KI-Protokolls, ob ein Termin wirklich vereinbart wurde, bevor du ihn einträgst.
 
-**BoBs Antwort zum Prüfen:** „Kim bringt die Kiste am Freitag zurück.“
+**Im Meeting gesagt:** „Ich frage nach, ob Freitag für die Besprechung passt.“
 
-**Ist Freitag laut Notiz schon bestätigt?** Nein. Die Stelle „Eine Antwort gibt es noch nicht“ zeigt, dass der Termin offen ist. Wer die Kiste zurückbringt, steht dort ebenfalls nicht.
+**BoBs fiktives Protokoll:** „Termin für die Besprechung: Freitag.“
 
-**So wäre es genauer:** „Kim hat nach einem Rückgabetermin gefragt. Termin und Zuständigkeit sind offen.“
+**Wurde Freitag im Meeting fest vereinbart?** Nein. „Ich frage nach“ kündigt eine Rückfrage an, keine Zusage. Im Protokoll sollte stehen: „Freitag wird angefragt. Termin noch offen.“
 
-## Frag bei einer echten Antwort nach
+## Frag bei einem echten Protokoll nach
 
-> Zeig mir, was in meiner Notiz steht, was du daraus ableitest und was noch offen ist.
+> Zeig mir im Transkript die Stelle zum Termin. Wurde er vorgeschlagen, angefragt oder fest vereinbart?
 
-Vergleiche bei Zahlen, Terminen und Zuständigkeiten den Beleg mit der Originalstelle. Eine unbelegte Aussage ist nicht automatisch falsch, aber noch keine Grundlage für eine Zusage, einen Termin oder eine Nachricht. Für die Übung brauchst du weder eigene Daten noch verbundene Apps.
+Das Prinzip gilt auch für Aufgaben und Zuständigkeiten: Ist jemand nur im Gespräch gefallen oder wurde die Aufgabe wirklich übernommen? Für diese Übung brauchst du kein eigenes Transkript und keine verbundenen Apps.

@@ -284,24 +284,24 @@
   </section>
 
   <section class="section" id="bob-liegt-daneben" aria-labelledby="fact-title">
-    <div class="section-head"><div><h2 id="fact-title">BoB liegt daneben. Merkst du’s?</h2><p>Lies die Notiz und prüfe dann BoBs Antwort. Ein Tipp genügt.</p></div></div>
+    <div class="section-head"><div><h2 id="fact-title">BoB liegt daneben. Merkst du’s?</h2><p>Prüfe beim Lesen eines KI-Protokolls, ob ein Termin wirklich vereinbart wurde, bevor du ihn einträgst.</p></div></div>
     <div class="card demo-card">
       <div class="fact-pair">
-        <div class="fact-panel"><h3>1. Die Notiz</h3><p>Kim hat gefragt, wann die Materialkiste zurückgegeben werden kann. Eine Antwort gibt es noch nicht.</p></div>
-        <div class="fact-panel fact-claim"><h3>2. BoBs Antwort zum Prüfen</h3><p>„Kim bringt die Kiste am Freitag zurück.“</p></div>
+        <div class="fact-panel"><h3>1. Was im Meeting gesagt wurde</h3><p>„Ich frage nach, ob Freitag für die Besprechung passt.“</p></div>
+        <div class="fact-panel fact-claim"><h3>2. Was BoB ins Protokoll schreibt</h3><p>„Termin für die Besprechung: Freitag.“</p></div>
       </div>
       <div id="fact-check" role="group" aria-labelledby="fact-question" hidden>
-        <h3 id="fact-question">Ist Freitag laut Notiz schon bestätigt?</h3>
+        <h3 id="fact-question">Wurde Freitag im Meeting fest vereinbart?</h3>
         <div class="demo-actions">
           <button type="button" class="secondary" data-fact-answer="yes" aria-pressed="false">Ja</button>
           <button type="button" class="secondary" data-fact-answer="no" aria-pressed="false">Nein</button>
         </div>
       </div>
       <p class="demo-reply" id="fact-result" role="status"></p>
-      <details class="fact-solution"><summary>Lösung ansehen</summary><p>Nein. In der Notiz steht: „Eine Antwort gibt es noch nicht.“ Weder der Termin noch die Person, die die Kiste zurückbringt, sind bestätigt.</p></details>
+      <details class="fact-solution"><summary>Lösung ansehen</summary><p>Nein. „Ich frage nach“ heißt: Jemand klärt den Termin erst noch. Im Protokoll sollte stehen: „Freitag wird angefragt. Termin noch offen.“</p></details>
       <div class="demo-actions"><button id="copy-fact-prompt" class="secondary" type="button" hidden>Prüfsatz kopieren</button><a class="source" href="https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/anleitungen/antworten-pruefen.md">Übung auf GitHub</a></div>
       <p id="fact-copy-status" role="status"></p>
-      <textarea class="manual-copy" id="fact-prompt" readonly hidden aria-label="Prüfsatz zum manuellen Kopieren">Zeig mir, was in meiner Notiz steht, was du daraus ableitest und was noch offen ist.</textarea>
+      <textarea class="manual-copy" id="fact-prompt" readonly hidden aria-label="Prüfsatz zum manuellen Kopieren">Zeig mir im Transkript die Stelle zum Termin. Wurde er vorgeschlagen, angefragt oder fest vereinbart?</textarea>
     </div>
   </section>
 
@@ -557,8 +557,8 @@ const factButtons=[...factCheck.querySelectorAll("[data-fact-answer]")];
 factButtons.forEach(button=>button.addEventListener("click",()=>{
   factButtons.forEach(choice=>choice.setAttribute("aria-pressed",String(choice===button)));
   byId("fact-result").textContent=button.dataset.factAnswer==="no"
-    ? "Genau. Kim hat nur nachgefragt. In der Notiz steht: „Eine Antwort gibt es noch nicht.“"
-    : "Noch nicht. Schau auf den letzten Satz der Notiz: „Eine Antwort gibt es noch nicht.“";
+    ? "Genau. „Ich frage nach“ ist keine Zusage. Freitag ist noch offen."
+    : "Noch nicht. „Ich frage nach, ob Freitag passt“ kündigt nur eine Rückfrage an.";
 }));
 const copyFact=byId("copy-fact-prompt");
 copyFact.hidden=false;

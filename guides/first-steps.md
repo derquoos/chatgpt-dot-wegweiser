@@ -33,3 +33,11 @@ Give someone new to Dot only the [interactive guide (in German)](https://derquoo
 > Open the guide on your phone. Choose one small exercise and try it with your Dot. Then tell me what you'd do next.
 
 Don't point to the controls during the first attempt. Note three things: **Found an exercise?** **Tried it in Dot?** **Knew what to do next?** Ask afterwards where they got stuck. If Dot isn't available in their account, record that separately; the Dot part wasn't tested. Don't collect chats, screenshots or account details without consent. [Prepare quick feedback](../templates/ask-marcel.md).
+
+## Capture a real before-and-after case
+
+After a phone test, record three things. **Before:** What did the person want to get done? **Sticking point:** Where did they first hesitate or ask for help, if anywhere? **After:** What did they actually finish without guidance? Separate feedback such as “it was clear” from an observation such as “they found the exercise and sent it to Dot.”
+
+Don't fill in missing evidence. Publish only with permission and without names, account details, chat history or screenshots. Until someone tries it, this is a test plan, not a result.
+
+For a follow-up, try [three days with your Dot](three-day-start.md).

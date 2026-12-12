@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 12 December 2026 · A three-day start
+
+- [Three days with your Dot](guides/three-day-start.md): capture one idea, find it again, and decide whether to keep the format. The [phone test](guides/first-steps.md#capture-a-real-before-and-after-case) now includes a before-and-after note for real trials.
+
 ## 10 December 2026 · Test browser access in a self-chat
 
 - The [optional self-chat test](guides/everyday-apps.md#can-my-dot-really-do-that-the-self-chat-test) separates on-demand access, one scheduled check and change detection. It does not need access to anyone else's conversations.

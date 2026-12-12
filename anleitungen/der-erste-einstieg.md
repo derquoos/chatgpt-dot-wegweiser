@@ -35,3 +35,15 @@ Gib einer Person, die Dot gerade erst ausprobiert, nur den [interaktiven Wegweis
 > Öffne den Wegweiser am Handy. Such dir eine kleine Übung aus und probier sie in deinem Dot aus. Sag danach, was du als Nächstes tun würdest.
 
 Beim ersten Durchlauf nicht erklären, wo man tippen muss. Notiere nur drei Dinge: **Übung gefunden?** **Im Dot ausprobiert?** **Nächster Schritt klar?** Wenn die Person hängen bleibt, frag erst danach, was sie erwartet hat. Fehlt der Dot im Konto, notiere das getrennt: Dann wurde der eigentliche Dot-Einstieg nicht getestet. Keine Chats, Screenshots oder Kontodaten ohne Zustimmung übernehmen. Für Feedback reicht die Stelle, an der der erste Hänger kam. [So kannst du einen Hinweis vorbereiten](../vorlagen/hilfe-fuer-marcel.md).
+
+## Einen echten Vorher-Nachher-Fall festhalten
+
+Wenn der Handytest stattgefunden hat, notiere für einen kurzen Erfahrungsbericht:
+
+1. **Vorher:** Was wollte die Person ohne Anleitung erledigen?
+2. **Hänger:** An welcher Stelle hat sie zum ersten Mal gezögert oder Hilfe gebraucht? Falls die Antwort „nirgends“ ist, notiere das genauso.
+3. **Nachher:** Was hat sie anschließend ohne Zuruf tatsächlich geschafft? „Die Seite war verständlich“ ist Feedback; „hat die Übung gefunden und an den Dot geschickt“ ist eine Beobachtung.
+
+Nicht ergänzen, was nicht beobachtet wurde. Einen Erfahrungsbericht nur mit Zustimmung und ohne Namen, Kontodetails, Chatverläufe oder Screenshots veröffentlichen. Ohne echten Durchlauf bleibt es bei der Testanleitung.
+
+Wer anschließend weiterprobieren will, kann [drei Tage lang eine kleine Idee festhalten und wiederfinden](drei-tage-start.md).

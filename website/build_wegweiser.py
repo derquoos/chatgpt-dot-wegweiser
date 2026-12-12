@@ -64,6 +64,34 @@ def headings(markdown):
         used[core] += 1
         yield depth, title, core + (f"-{number}" if number else "")
 
+# Eligibility for the audience filters. New docs remain visible under All.
+AUDIENCES = {
+    "README.md": "beginner",
+    "START-HERE.md": "beginner advanced specialist",
+    "vorlagen/startinterview.md": "beginner",
+    "anleitungen/praxisfaelle.md": "beginner",
+    "anleitungen/lernen.md": "beginner",
+    "anleitungen/second-brain.md": "beginner advanced",
+    "anleitungen/second-brain-praxis.md": "beginner advanced",
+    "vorlagen/START.md": "beginner advanced specialist",
+    "anleitungen/apps-im-alltag.md": "beginner advanced",
+    "anleitungen/aufgaben-und-routinen.md": "beginner advanced",
+    "anleitungen/gespraechsnotizen.md": "beginner advanced",
+    "anleitungen/dot-bei-der-arbeit.md": "advanced specialist",
+    "vorlagen/wochencheck.md": "beginner advanced",
+    "anleitungen/privater-briefkasten.md": "advanced specialist",
+    "anleitungen/selber-bauen.md": "specialist",
+    "vorlagen/hilfe-fuer-marcel.md": "beginner advanced specialist",
+    "anleitungen/der-erste-einstieg.md": "beginner",
+}
+
+def audiences(path):
+    if path in AUDIENCES:
+        return AUDIENCES[path]
+    if path.startswith("beispiele/"):
+        return "specialist"
+    return "beginner advanced specialist"
+
 def card(path, name, fragment, markdown):
     base = REPO + quote(path, safe="/")
     href = base + ("#" + quote(fragment, safe="") if fragment else "")
@@ -72,8 +100,9 @@ def card(path, name, fragment, markdown):
         for depth, title, anchor in headings(markdown):
             if depth in {2, 3} and anchor:
                 links.append(f'<li><a href="{html.escape(base)}#{quote(anchor, safe="")}">{html.escape(title)}</a></li>')
-    tail = '<ul class="catalog-sections">' + "".join(links) + "</ul>" if links else ""
-    return f'<li><a class="catalog-guide" href="{html.escape(href)}">{html.escape(name)}</a>{tail}</li>'
+    tail = ('<details class="catalog-sub"><summary>Abschnitte</summary><ul class="catalog-sections">'
+            + "".join(links) + "</ul></details>") if links else ""
+    return f'<li data-audiences="{audiences(path)}"><a class="catalog-guide" href="{html.escape(href)}">{html.escape(name)}</a>{tail}</li>'
 
 def catalog(root):
     root = root.resolve()
@@ -93,7 +122,7 @@ def catalog(root):
         name = next((title for level, title, _ in headings(md) if level == 1), Path(path).stem)
         group = 3 if path.startswith("beispiele/") else 4
         buckets[group].append(card(path, name, "", md))
-    return "\n".join(f'<details class="catalog-group"><summary>{html.escape(label)}</summary>'
+    return "\n".join(f'<details class="catalog-group" open><summary>{html.escape(label)}</summary>'
                      f'<ul class="catalog-guides">{"".join(items)}</ul></details>'
                      for label, items in zip(GROUPS, buckets) if items)
 

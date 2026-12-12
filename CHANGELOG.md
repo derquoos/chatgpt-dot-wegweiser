@@ -5,6 +5,7 @@
 ## 12. Dezember 2026 · Interaktive Startseite und Starthilfe
 
 - Der [interaktive Wegweiser](https://derquoos.github.io/chatgpt-dot-wegweiser/) zeigt die drei Einstiege, den Fahrplan und eine durchsuchbare Bibliothek. Der Bibliotheksindex wird aus deutschen Repo-Dateien gebaut.
+- Auf der Webseite gibt es eine Mini-Demo zum Behalten, Direktlinks zu den drei Einstiegen und eine Bibliothek mit Gesamtzahl, Suche und Zielgruppenfiltern.
 - [Was soll dein Dot behalten?](anleitungen/der-erste-einstieg.md) mit kurzer Übung, Rettungskarte und Testauftrag für den ersten Einstieg am Handy.
 
 ## 10. Dezember 2026 · Browserzugriff mit dem Selbstchat testen

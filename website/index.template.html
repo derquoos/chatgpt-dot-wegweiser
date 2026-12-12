@@ -134,6 +134,25 @@
   .stage-caption p{flex-basis:100%}
 }
 
+
+.entry-links{display:flex;align-items:center;gap:4px 13px;flex-wrap:wrap;margin-top:12px;font-size:.88rem;color:var(--muted)}
+.entry-links a{color:var(--accent);display:inline-flex;min-height:44px;align-items:center}
+.library-intro{margin-bottom:10px}
+.library-controls,.demo-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.library-controls button{min-height:44px;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.library-controls button[aria-pressed=true]{border-color:var(--accent);color:var(--accent);font-weight:690}
+.library-controls span{font-variant-numeric:tabular-nums;margin-left:4px}
+.guide-count{margin:.65rem 0;font-size:.88rem}
+.catalog-sub{margin-top:4px}
+.catalog-sub summary{font-size:.82rem;padding:2px 0;color:var(--muted);font-weight:550}
+.demo-card{max-width:780px}
+.demo-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:4px 12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.demo-row select{min-width:0;width:100%;min-height:44px;padding:6px;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:7px;font:inherit}
+.demo-row select:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+.demo-feedback{grid-column:1/-1;font-size:.87rem}
+.demo-actions{margin-top:12px}
+.demo-card p:empty{display:none}
+@media(max-width:620px){.demo-row{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -154,7 +173,7 @@
       <p class="motto">Jede gute Idee hat ein Projekt verdient.</p>
       <h1 id="title">ChatGPT Dot <span>Wegweiser.</span></h1>
       <p class="intro">Richte deinen Dot ein, lernt euch kennen und halte fest, was du später wiederfinden willst. BoB zeigt dir den Weg, ganz ohne App-Verbindung zum Start.</p>
-      <div class="actions"><a class="primary" href="#einstieg">Einstieg wählen</a><a class="plain" href="#bibliothek">Anleitungen entdecken</a><a class="plain" href="https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/CHANGELOG.md">Was ist neu?</a></div>
+      <div class="actions"><a class="primary" href="#einstieg">Einstieg wählen</a><a class="plain" href="#bibliothek">Anleitungen entdecken</a><a class="plain" href="#mini-demo">Mini-Demo testen</a></div>
     </div>
     <div class="map bob-stage" id="bob-stage" role="group" aria-label="BoBs interaktiver Fahrplan" data-mode="beginner">
       <div class="stage-grid" aria-hidden="true"></div>
@@ -189,6 +208,12 @@
       <button class="track" type="button" data-track="advanced" aria-pressed="false"><span class="track-icon" aria-hidden="true">⊕</span><span><strong>Fortgeschrittene</strong><small>Mit Mail, Kalender oder Teams</small></span></button>
       <button class="track" type="button" data-track="specialist" aria-pressed="false"><span class="track-icon" aria-hidden="true">⌘</span><span><strong>Spezialisten</strong><small>Mit Codex oder Python</small></span></button>
     </div>
+    <div class="entry-links" aria-label="Teilbare Einstiege">
+      <span>Direktlinks:</span>
+      <a href="?einstieg=anfaenger#fahrplan">Anfänger</a>
+      <a href="?einstieg=fortgeschrittene#fahrplan">Fortgeschrittene</a>
+      <a href="?einstieg=spezialisten#fahrplan">Spezialisten</a>
+    </div>
   </section>
 
   <section class="section" id="fahrplan" aria-labelledby="journey-title">
@@ -216,10 +241,34 @@
     </div>
   </section>
 
+  <section class="section" id="mini-demo" aria-labelledby="mini-demo-title">
+    <div class="section-head"><div><h2 id="mini-demo-title">Mini-Demo: Was soll dein Dot behalten?</h2><p>Ordne drei Sätze zu und lass dir die Lösung zeigen. Das ist eine feste Übung auf der Seite, kein KI-Chat. Nichts wird gespeichert.</p></div></div>
+    <div class="card demo-card">
+      <form id="scope-demo" hidden><div class="demo-row"><label for="demo-scope-0">„Heute bitte ganz kurz.“</label><select id="demo-scope-0" aria-describedby="demo-feedback-0" required><option value="">Zuordnen …</option><option value="day">Nur heute</option><option value="project">Nur für dieses Projekt</option><option value="long">Dauerhafte Arbeitsweise</option></select><p class="demo-feedback" id="demo-feedback-0"></p></div>
+<div class="demo-row"><label for="demo-scope-1">„Für den Schnuppertag steht die Materialliste immer oben.“</label><select id="demo-scope-1" aria-describedby="demo-feedback-1" required><option value="">Zuordnen …</option><option value="day">Nur heute</option><option value="project">Nur für dieses Projekt</option><option value="long">Dauerhafte Arbeitsweise</option></select><p class="demo-feedback" id="demo-feedback-1"></p></div>
+<div class="demo-row"><label for="demo-scope-2">„Frag mich in Zukunft, bevor du etwas speicherst.“</label><select id="demo-scope-2" aria-describedby="demo-feedback-2" required><option value="">Zuordnen …</option><option value="day">Nur heute</option><option value="project">Nur für dieses Projekt</option><option value="long">Dauerhafte Arbeitsweise</option></select><p class="demo-feedback" id="demo-feedback-2"></p></div>
+        <div class="demo-actions"><button type="submit" class="primary">Antworten prüfen</button><button type="reset" class="secondary">Neu versuchen</button></div>
+        <p id="demo-result" role="status"></p>
+      </form>
+      <noscript><p>Auflösung: „Heute“ gilt nur heute, die Materialliste nur fürs Projekt, die Speicherfrage ist eine mögliche dauerhafte Arbeitsweise. Gespeichert wird nichts.</p></noscript>
+      <div class="demo-actions"><button id="copy-demo-prompt" class="secondary" type="button" hidden>Übungs-Prompt kopieren</button><a class="source" href="https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/anleitungen/der-erste-einstieg.md#%C3%BCbung-heute-f%C3%BCrs-projekt-oder-dauerhaft">Ganze Übung auf GitHub</a></div>
+      <p id="demo-copy-status" role="status"></p>
+      <textarea class="manual-copy" id="demo-prompt" readonly hidden aria-label="Übungs-Prompt zum manuellen Kopieren">Wir üben mit einem erfundenen Projekt namens „Schnuppertag“. Ich gebe dir drei Sätze: „Heute bitte ganz kurz.“ „Für den Schnuppertag steht die Materialliste immer oben.“ „Frag mich in Zukunft, bevor du etwas speicherst.“ Sortiere sie in „nur heute“, „nur für dieses Projekt“ und „dauerhafte Arbeitsweise“. Zeig mir, was du für eine private Wissensseite vorschlagen würdest. Das ist nur ein Test. Speichere und verschicke nichts und ändere keine Einstellungen.</textarea>
+    </div>
+  </section>
+
   <section class="section" id="bibliothek" aria-labelledby="library-title">
-    <div class="section-head"><div><h2 id="library-title" tabindex="-1">Anleitungen und Beispiele</h2><p id="library-intro"></p></div></div>
+    <div class="section-head"><div><h2 id="library-title" tabindex="-1">Anleitungen und Beispiele</h2><p>Unten findest du die vollständige Bibliothek. Hier zuerst drei Empfehlungen für deinen gewählten Einstieg.</p></div></div><p id="library-intro" class="library-intro"></p>
     <div class="resources" id="resources"></div>
-    <div class="catalog"><h3>Alle Anleitungen und Übungen</h3><p>Die GitHub-Dateien sind die Originale. Die Bibliothek führt dich direkt zur passenden Stelle; du musst nichts herunterladen oder verbinden, um die Übungen mit Beispieldaten zu machen.</p><div id="guide-filter" class="guide-filter" hidden><label for="guide-query">Bibliothek durchsuchen</label><input id="guide-query" type="search" placeholder="z. B. Git, Kita oder Kalender"><p id="guide-count" role="status"></p></div><!-- WEGWEISER_CATALOG --></div>
+    <div class="catalog"><h3>Alle Anleitungen und Übungen</h3><p>Die GitHub-Dateien sind die Originale. Die Bibliothek führt dich direkt zur passenden Stelle; du musst nichts herunterladen oder verbinden, um die Übungen mit Beispieldaten zu machen.</p><div id="guide-filter" class="guide-filter" hidden><label for="guide-query">Bibliothek durchsuchen</label><input id="guide-query" type="search" placeholder="z. B. Git, Kita oder Kalender"></div>
+      <div class="library-controls" id="library-controls" hidden role="group" aria-label="Bibliothek nach Zielgruppe filtern">
+        <button type="button" data-library-track="all" aria-pressed="true">Alle <span></span></button>
+        <button type="button" data-library-track="beginner" aria-pressed="false">Anfänger <span></span></button>
+        <button type="button" data-library-track="advanced" aria-pressed="false">Fortgeschrittene <span></span></button>
+        <button type="button" data-library-track="specialist" aria-pressed="false">Spezialisten <span></span></button>
+      </div>
+      <p id="guide-count" role="status" class="guide-count"></p>
+      <!-- WEGWEISER_CATALOG --></div>
   </section>
   <noscript><p class="notice">Für die interaktive Auswahl ist JavaScript nötig. Alle Schritte findest du in der <a href="https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/START-HERE.md">Startkarte auf GitHub</a>.</p></noscript>
 </main>
@@ -300,7 +349,9 @@ themeSwitch.addEventListener("click", () => {
   renderTheme();
 });
 renderTheme();
-let track = "beginner";
+const trackLinks = new Map([["anfaenger","beginner"],["fortgeschrittene","advanced"],["spezialisten","specialist"]]);
+let track = trackLinks.get(new URLSearchParams(location.search).get("einstieg")) || "beginner";
+trackButtons.forEach(button => button.setAttribute("aria-pressed", String(button.dataset.track === track)));
 let currentStep = 0;
 const visited = new Set();
 
@@ -362,24 +413,90 @@ bobStage.addEventListener("pointerdown",e=>{
 });
 renderMotion();
 
+
 const guideFilter = byId("guide-filter");
-const guideGroups = [...document.querySelectorAll(".catalog-group")].map(group=>({group, guides:[...group.querySelectorAll(".catalog-guides > li")], wasOpen: group.open}));
-guideFilter.hidden=false;
-let filterActive=false;
+const guideQuery = byId("guide-query");
+const libraryButtons = [...document.querySelectorAll("[data-library-track]")];
+const guideGroups = [...document.querySelectorAll(".catalog-group")].map(group=>({group, guides:[...group.querySelectorAll(".catalog-guides > li")]}));
+const allGuides = guideGroups.flatMap(({guides})=>guides);
+const audIncludes = (guide,target) => target === "all" || (guide.dataset.audiences || "").split(" ").includes(target);
+let libraryTrack = "all";
+let wasSearching = false;
+guideFilter.hidden = false;
+byId("library-controls").hidden = false;
 function normalText(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss");}
-byId("guide-query").addEventListener("input",e=>{
-  const words=normalText(e.target.value.trim()).split(/\s+/).filter(Boolean);
+function renderLibrary({openGroups=false}={}) {
+  const words=normalText(guideQuery.value.trim()).split(/\s+/).filter(Boolean);
   let count=0;
+  let available=0;
   guideGroups.forEach(({group,guides})=>{
-    if(words.length && !filterActive) group.dataset.beforeFilter=String(group.open);
+    if(words.length && !wasSearching) group.dataset.beforeFilter=String(group.open);
     let shown=0;
-    guides.forEach(g=>{const t=normalText(g.textContent);g.hidden=!words.every(w=>t.includes(w));if(!g.hidden) shown++;});
+    guides.forEach(g=>{
+      const inGroup = audIncludes(g,libraryTrack);
+      if(inGroup) available++;
+      const text = normalText(g.textContent);
+      g.hidden = !inGroup || !words.every(w=>text.includes(w));
+      if(!g.hidden) shown++;
+      const sections = g.querySelector(".catalog-sub");
+      if(sections && words.length && !wasSearching) sections.dataset.beforeFilter=String(sections.open);
+      if(sections && words.length && !g.hidden) sections.open=true;
+      else if(sections && wasSearching && !words.length) sections.open=sections.dataset.beforeFilter==="true";
+    });
     count+=shown; group.hidden=shown===0;
-    if(words.length) group.open=shown>0;
-    else if(filterActive) group.open=group.dataset.beforeFilter==="true";
+    if(words.length || openGroups) group.open=shown>0;
+    else if(wasSearching) group.open=group.dataset.beforeFilter==="true";
   });
-  filterActive=words.length>0;
-  byId("guide-count").textContent=words.length ? (count ? count+" passende "+(count===1?"Anleitung":"Anleitungen") : "Keine Treffer. Versuche ein anderes Stichwort.") : "";
+  const result = words.length
+    ? count+" Treffer in "+available+" Anleitungen · "+allGuides.length+" insgesamt"
+    : count+" von "+allGuides.length+" Anleitungen";
+  byId("guide-count").textContent = count ? result : result+" · Keine Treffer. Anderen Suchbegriff oder „Alle“ probieren.";
+  wasSearching=words.length>0;
+}
+libraryButtons.forEach(button=>{
+  const id = button.dataset.libraryTrack;
+  button.querySelector("span").textContent=String(allGuides.filter(g=>audIncludes(g,id)).length);
+  button.addEventListener("click",()=>{
+    libraryTrack=id;
+    libraryButtons.forEach(b=>b.setAttribute("aria-pressed",String(b===button)));
+    renderLibrary({openGroups:true});
+  });
+});
+guideQuery.addEventListener("input",()=>renderLibrary());
+renderLibrary({openGroups:true});
+
+const scopeForm=byId("scope-demo");
+const feedback=[
+  ["day","„Heute“ ist ausdrücklich zeitlich begrenzt."],
+  ["project","Diese Regel nennt den Schnuppertag und gehört nicht zu anderen Projekten."],
+  ["long","„In Zukunft“ beschreibt eine mögliche dauerhafte Arbeitsweise. Gespeichert wird hier nichts."]
+];
+scopeForm.hidden=false;
+scopeForm.addEventListener("submit",event=>{
+  event.preventDefault();
+  let total=0;
+  feedback.forEach(([answer,reason],i)=>{
+    const correct=byId("demo-scope-"+i).value===answer;
+    if(correct) total++;
+    byId("demo-feedback-"+i).textContent=(correct?"Passt. ":"Noch nicht. ")+reason;
+  });
+  byId("demo-result").textContent=total+" von 3 richtig. Du kannst es noch einmal versuchen.";
+});
+scopeForm.addEventListener("reset",()=>{
+  feedback.forEach((_,i)=>{byId("demo-feedback-"+i).textContent="";});
+  byId("demo-result").textContent="";
+});
+const copyDemo=byId("copy-demo-prompt");
+copyDemo.hidden=false;
+copyDemo.addEventListener("click",async()=>{
+  const field=byId("demo-prompt");
+  try{
+    await navigator.clipboard.writeText(field.value);
+    field.hidden=true; byId("demo-copy-status").textContent="Übungs-Prompt kopiert.";
+  }catch{
+    field.hidden=false; field.focus(); field.select();
+    byId("demo-copy-status").textContent="Der Prompt ist markiert und kann manuell kopiert werden.";
+  }
 });
 
 function renderStep() {

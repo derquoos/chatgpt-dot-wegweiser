@@ -104,6 +104,8 @@ Ein Link im Chat ist keine laufende Synchronisierung. Lass den Dot die Quelle er
 
 ## Du hängst fest?
 
+[Zur Rettungskarte](anleitungen/der-erste-einstieg.md#rettungskarte-ich-h%C3%A4nge-fest): Link nicht lesbar, Apps nicht verbunden oder nach der ersten Aufgabe kein nächster Schritt.
+
 **Der Link lässt sich nicht öffnen:** „Sag mir, welche Datei du öffnen konntest und welche nicht. Gib mir den direkten Link zur fehlenden Datei. Ich kann den relevanten Abschnitt hier einfügen.“
 
 **Der Dot nimmt die falsche Vorlage:** „Mein Ziel ist ‹Ziel›. Welche Vorlage hast du tatsächlich gelesen? Zeig mir den Dateilink und sag kurz, welche Vorlage besser zu meinem Ziel passt.“

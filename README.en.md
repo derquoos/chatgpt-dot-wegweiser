@@ -104,6 +104,8 @@ Pasting the link doesn't set up continuous sync. Ask your Dot to reopen it when 
 
 ## Stuck?
 
+[Quick fixes for the first run](guides/first-steps.md#quick-fixes-when-you-get-stuck): unreadable links, unconnected apps or no clear next step.
+
 **The link won't open:** “Tell me which file you could open and which one you couldn't. Give me a direct link to the missing file so I can paste the relevant section here.”
 
 **Your Dot picked the wrong template:** “My goal is ‹goal›. Which template did you actually read? Link to the file and tell me which template would fit my goal better.”

@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 12. Dezember 2026 · Interaktive Startseite und Starthilfe
+
+- Der [interaktive Wegweiser](https://derquoos.github.io/chatgpt-dot-wegweiser/) zeigt die drei Einstiege, den Fahrplan und eine durchsuchbare Bibliothek. Der Bibliotheksindex wird aus deutschen Repo-Dateien gebaut.
+- [Was soll dein Dot behalten?](anleitungen/der-erste-einstieg.md) mit kurzer Übung, Rettungskarte und Testauftrag für den ersten Einstieg am Handy.
+
 ## 10. Dezember 2026 · Browserzugriff mit dem Selbstchat testen
 
 - Der [freiwillige Selbstchat-Test](anleitungen/apps-im-alltag.md#kann-mein-dot-das-wirklich-der-selbstchat-test) trennt Zugriff auf Zuruf, einen geplanten Lauf und echte Änderungserkennung. Kein Zugriff auf Gespräche mit anderen nötig.

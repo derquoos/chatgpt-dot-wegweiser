@@ -27,6 +27,8 @@ Bitte um einen Entwurf in der Struktur der START.md. Prüfe ihn und speichere da
 
 ## Was bleibt im Chat?
 
+[Mini-Übung: Heute, fürs Projekt oder dauerhaft?](der-erste-einstieg.md#%C3%BCbung-heute-f%C3%BCrs-projekt-oder-dauerhaft) Teste mit drei Sätzen, was dein Dot nur jetzt anwenden soll und was sich für die private Wissensseite eignet.
+
 Nicht alles, was du mit deinem Dot besprichst, muss ins Second Brain. Entscheidend ist: **Muss ich das später wiederfinden, um weiterzuarbeiten?**
 
 | Aus dem Gespräch | Wohin damit? |

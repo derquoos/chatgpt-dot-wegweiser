@@ -17,3 +17,11 @@ Prüfe beim Lesen eines KI-Protokolls, ob ein Termin wirklich vereinbart wurde, 
 > Zeig mir im Transkript die Stelle zum Termin. Wurde er vorgeschlagen, angefragt oder fest vereinbart?
 
 Das Prinzip gilt auch für Aufgaben und Zuständigkeiten: Ist jemand nur im Gespräch gefallen oder wurde die Aufgabe wirklich übernommen? Für diese Übung brauchst du kein eigenes Transkript und keine verbundenen Apps.
+
+## Miniübung: Was steht wirklich im Screenshot?
+
+Stell dir einen fiktiven Screenshot einer Terminübersicht vor. In der Zeile steht nur: **Teamrunde · Freitag · angefragt**. Im Bild ist keine Zusage zu sehen.
+
+> Trenne bitte: Was steht sichtbar im Screenshot, und was wäre nur eine Vermutung? Nenne die Stelle, auf die du dich stützt. Wenn etwas fehlt, sag es.
+
+**Gute Antwort:** „Sichtbar ist der Status ‚angefragt‘. Ob Freitag bestätigt ist, geht aus dem Screenshot nicht hervor.“ Du kannst die Beispielzeile direkt in deinen Dot-Chat kopieren. Hochladen oder Verbinden ist für die Übung nicht nötig.

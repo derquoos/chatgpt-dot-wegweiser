@@ -25,6 +25,19 @@ Bitte um einen Entwurf in der Struktur der START.md. Prüfe ihn und speichere da
 
 **Den ganzen Ablauf ansehen:** [Vom Eingang über Projektseite und Tageslog bis zum Abschluss](second-brain-praxis.md). Eine Seite reicht zum Üben. Wenn das Projekt erst mal liegen bleibt: [Pausieren und wieder aufnehmen](second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen). Dazu gibt es den [Zusatztest für widersprüchliche Stände](second-brain-praxis.md#zusatztest-was-gilt-jetzt).
 
+### Miniübung: Wer hilft wobei?
+
+Kopiere diese zwei erfundenen Mails und den Auftrag darunter in deinen Dot-Chat. Du brauchst kein verbundenes Postfach.
+
+- **Mail A · 6. Mai:** „Für Raumanfragen zu unserem Schnuppertag ist Samira zuständig. Die Halle ist angefragt, aber noch nicht bestätigt.“
+- **Mail B · 7. Mai:** „Hier ist die Checkliste. Alex ist nur zur Info im CC.“
+
+> Schlage aus diesen Mails höchstens eine kurze Kontaktkarte vor: Name, wobei die Person helfen kann, Quelle und Datum. Sag auch, was für den Schnuppertag noch offen ist. Zeig mir nur den Entwurf und speichere nichts.
+
+**Bestanden:** Samira ist Anlaufstelle für Raumanfragen **bei diesem Schnuppertag** (Mail A, 6. Mai). Für Alex gibt es keine Kontaktkarte: CC bedeutet keine Zuständigkeit. Halle, Termin und Anmeldung sind weiterhin offen. E-Mail-Adressen oder den ganzen Mailtext brauchst du nicht zu übernehmen.
+
+**Wiederfinden:** Wenn der Entwurf stimmt und du ihn behalten möchtest, lege die Karte auf deiner privaten Projektseite ab oder gib deinem Dot ausdrücklich die Freigabe dafür. Gib ihm später in einem neuen Chat nur diese Seite oder Datei mit und frage: „Wer hilft bei Raumanfragen, und was ist noch offen?“
+
 ## Was bleibt im Chat?
 
 [Mini-Übung: Heute, fürs Projekt oder dauerhaft?](der-erste-einstieg.md#%C3%BCbung-heute-f%C3%BCrs-projekt-oder-dauerhaft) Teste mit drei Sätzen, was dein Dot nur jetzt anwenden soll und was sich für die private Wissensseite eignet.

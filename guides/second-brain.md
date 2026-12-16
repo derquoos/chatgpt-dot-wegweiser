@@ -25,6 +25,19 @@ Ask for a draft using START.md. Review it and save your project note. In a fresh
 
 **See the full workflow:** [From inbox through project page and daily log to wrap-up](second-brain-worked-example.md). One page is enough to practice. If work needs to wait, [pause a project and pick it up again](second-brain-worked-example.md#pause-a-project-and-pick-it-up-again). Try the [extra test for conflicting versions](second-brain-worked-example.md#extra-test-which-version-applies-now) too.
 
+### Mini exercise: Who can help with what?
+
+Paste these two fictional emails and the prompt below into your Dot chat. No mailbox connection needed.
+
+- **Email A · 6 May:** “Samira handles venue enquiries for our club open day. We've asked about the hall, but it isn't confirmed.”
+- **Email B · 7 May:** “Here's the checklist. Alex is copied for information only.”
+
+> Suggest at most one short contact note from these emails: name, what the person can help with, and the source and date. Say what's still open for the event. Show me the draft and don't save anything.
+
+**Pass:** Samira is the contact for venue enquiries **for this open day** (Email A, 6 May). No contact note for Alex: being copied doesn't assign responsibility. The venue, event date and registration owner are still open. No email addresses or full messages are needed in the note.
+
+**Find it again:** If the draft is right and you'd like to keep it, add it to your private project page or explicitly give your Dot permission to do so. Later, give your Dot only that page or file in a fresh chat and ask: “Who handles venue enquiries, and what's still open?”
+
 ## What stays in chat?
 
 Not everything you discuss with your Dot belongs in your second brain. Ask: **Will I need to find this again to keep working?**

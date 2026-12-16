@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 16. Dezember 2026 · Kontakte im Second Brain
+
+- [Miniübung: Wer hilft wobei?](anleitungen/second-brain.md#mini%C3%BCbung-wer-hilft-wobei) zeigt, wie dein Dot aus zwei erfundenen Mails eine belegte Zuständigkeit von einer CC-Erwähnung trennt. Speichern erst nach Freigabe.
+
 ## 15. Dezember 2026 · Screenshot-Gegenprobe
 
 - Die [Miniübung](anleitungen/antworten-pruefen.md) zeigt, wie dein Dot Sichtbares von Vermutungen trennt: „angefragt“ heißt nicht „bestätigt“. Kein Upload und keine App-Verbindung nötig.

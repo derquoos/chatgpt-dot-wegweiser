@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 16 December 2026 · Contacts in your second brain
+
+- [Mini exercise: Who can help with what?](guides/second-brain.md#mini-exercise-who-can-help-with-what) uses two fictional emails to separate an explicitly assigned role from a CC mention. Save only after approval.
+
 ## 15 December 2026 · Check a screenshot against the source
 
 - The [mini exercise](guides/check-an-answer.md) shows how your Dot can separate what is visible from what is inferred: “requested” does not mean “confirmed.” No upload or app connection needed.

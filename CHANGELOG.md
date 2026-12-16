@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 15. Dezember 2026 · Screenshot-Gegenprobe
+
+- Die [Miniübung](anleitungen/antworten-pruefen.md) zeigt, wie dein Dot Sichtbares von Vermutungen trennt: „angefragt“ heißt nicht „bestätigt“. Kein Upload und keine App-Verbindung nötig.
+
 ## 12. Dezember 2026 · Interaktive Startseite und Starthilfe
 
 - [BoB liegt daneben](anleitungen/antworten-pruefen.md): Interaktive Übung zum Prüfen unbelegter Angaben, mit kopierbarem Prüfsatz.

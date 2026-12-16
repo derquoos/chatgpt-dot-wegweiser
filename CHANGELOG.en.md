@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 15 December 2026 · Check a screenshot against the source
+
+- The [mini exercise](guides/check-an-answer.md) shows how your Dot can separate what is visible from what is inferred: “requested” does not mean “confirmed.” No upload or app connection needed.
+
 ## 12 December 2026 · A three-day start
 
 - [Three days with your Dot](guides/three-day-start.md): capture one idea, find it again, and decide whether to keep the format. The [phone test](guides/first-steps.md#capture-a-real-before-and-after-case) now includes a before-and-after note for real trials.

@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 17 December 2026 · Pick up in a fresh chat
+
+- [Mini exercise: Where do I pick up tomorrow?](guides/second-brain.md#mini-exercise-where-do-i-pick-up-tomorrow) uses a fictional project page to identify the confirmed status, flag an unassigned task, and find the next step.
+
 ## 16 December 2026 · Contacts in your second brain
 
 - [Mini exercise: Who can help with what?](guides/second-brain.md#mini-exercise-who-can-help-with-what) uses two fictional emails to separate an explicitly assigned role from a CC mention. Save only after approval.

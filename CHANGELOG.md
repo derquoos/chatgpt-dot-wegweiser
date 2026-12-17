@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 17. Dezember 2026 · Im neuen Chat weiterarbeiten
+
+- [Miniübung: Wo mache ich morgen weiter?](anleitungen/second-brain.md#mini%C3%BCbung-wo-mache-ich-morgen-weiter) testet den Wiedereinstieg mit einer fiktiven Projektseite: bestätigten Stand erkennen, offene Zuständigkeit benennen und den nächsten Schritt finden.
+
 ## 16. Dezember 2026 · Kontakte im Second Brain
 
 - [Miniübung: Wer hilft wobei?](anleitungen/second-brain.md#mini%C3%BCbung-wer-hilft-wobei) zeigt, wie dein Dot aus zwei erfundenen Mails eine belegte Zuständigkeit von einer CC-Erwähnung trennt. Speichern erst nach Freigabe.

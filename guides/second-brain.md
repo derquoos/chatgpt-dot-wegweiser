@@ -10,7 +10,7 @@ Use an accessible project page in ChatGPT or save Markdown in a folder yourself.
 
 - **I'm starting out.** [Draft a first project page](#exercise-a-club-open-day). One note and one page are enough.
 - **I want to get organized.** [Sort your inbox](#sort-your-inbox-in-five-minutes) or [update a project page in the weekly review](second-brain-worked-example.md#the-10-minute-weekly-review).
-- **I want to pick this up later or somewhere else.** [Pause a project and pick it up again](second-brain-worked-example.md#pause-a-project-and-pick-it-up-again) or [take a project page with you as Markdown](#take-a-project-page-with-you-as-markdown).
+- **I want to pick this up later or somewhere else.** [Test a fresh-chat restart](#mini-exercise-where-do-i-pick-up-tomorrow), [pause a project and pick it up again](second-brain-worked-example.md#pause-a-project-and-pick-it-up-again) or [take a project page with you as Markdown](#take-a-project-page-with-you-as-markdown).
 - **I want to capture knowledge as I work.** [Turn one step into a quick reference](dot-at-work.md#make-your-second-brain-useful-on-the-next-attempt).
 
 ## Exercise: a club open day
@@ -37,6 +37,22 @@ Paste these two fictional emails and the prompt below into your Dot chat. No mai
 **Pass:** Samira is the contact for venue enquiries **for this open day** (Email A, 6 May). No contact note for Alex: being copied doesn't assign responsibility. The venue, event date and registration owner are still open. No email addresses or full messages are needed in the note.
 
 **Find it again:** If the draft is right and you'd like to keep it, add it to your private project page or explicitly give your Dot permission to do so. Later, give your Dot only that page or file in a fresh chat and ask: “Who handles venue enquiries, and what's still open?”
+
+### Mini exercise: Where do I pick up tomorrow?
+
+Start a fresh Dot chat and paste **only** this fictional project page. This tests whether you can continue without the old chat. No app connection needed.
+
+> **Club open day**  
+> **12 May, daily log:** Venue requested, not yet confirmed.  
+> **13 May, current status:** The venue manager confirmed the hall in writing. The key handover isn't arranged yet. Nobody has been assigned to organize it.
+
+Paste this directly below:
+
+> Use only the project page. What's confirmed, who owns the open item, and where should I pick up tomorrow? Quote the line that supports the current status. If nobody has been assigned, say so. Don't save or send anything.
+
+**Pass:** The hall is confirmed (13 May), even though the older log still says “requested.” The key handover is open and has no assigned owner. The next step is to decide who will arrange it with the venue manager.
+
+**For your own project:** At the top of the project page, record three things: confirmed status with a date and source, what's still open, and your next step. Update that block when things change. Keep the daily log below as a record of what happened.
 
 ## What stays in chat?
 

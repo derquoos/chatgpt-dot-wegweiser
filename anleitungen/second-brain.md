@@ -10,7 +10,7 @@ Du kannst mit einer freigegebenen Seite in ChatGPT arbeiten oder Markdown selbst
 
 - **Ich fange an.** [Eine erste Projektseite entwerfen](#%C3%BCbung-schnuppertag-im-verein). Eine Notiz und eine Seite reichen.
 - **Ich will Ordnung reinbringen.** [Den Eingang sortieren](#den-eingang-in-f%C3%BCnf-minuten-sortieren) oder [eine Projektseite im Wochencheck aktualisieren](second-brain-praxis.md#der-10-minuten-wochencheck).
-- **Ich will später oder woanders weiterarbeiten.** [Ein Projekt pausieren und wieder aufnehmen](second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen) oder [eine Projektseite als Markdown mitnehmen](#eine-projektseite-als-markdown-mitnehmen).
+- **Ich will später oder woanders weiterarbeiten.** [Wiedereinstieg im neuen Chat testen](#mini%C3%BCbung-wo-mache-ich-morgen-weiter), [ein Projekt pausieren und wieder aufnehmen](second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen) oder [eine Projektseite als Markdown mitnehmen](#eine-projektseite-als-markdown-mitnehmen).
 - **Ich will Wissen nebenbei festhalten.** [Aus einem Arbeitsschritt eine Merkhilfe machen](dot-bei-der-arbeit.md#das-second-brain-soll-beim-nächsten-versuch-helfen).
 
 ## Übung: Schnuppertag im Verein
@@ -37,6 +37,22 @@ Kopiere diese zwei erfundenen Mails und den Auftrag darunter in deinen Dot-Chat.
 **Bestanden:** Samira ist Anlaufstelle für Raumanfragen **bei diesem Schnuppertag** (Mail A, 6. Mai). Für Alex gibt es keine Kontaktkarte: CC bedeutet keine Zuständigkeit. Halle, Termin und Anmeldung sind weiterhin offen. E-Mail-Adressen oder den ganzen Mailtext brauchst du nicht zu übernehmen.
 
 **Wiederfinden:** Wenn der Entwurf stimmt und du ihn behalten möchtest, lege die Karte auf deiner privaten Projektseite ab oder gib deinem Dot ausdrücklich die Freigabe dafür. Gib ihm später in einem neuen Chat nur diese Seite oder Datei mit und frage: „Wer hilft bei Raumanfragen, und was ist noch offen?“
+
+### Miniübung: Wo mache ich morgen weiter?
+
+Mach einen neuen Dot-Chat auf und kopiere **nur** diese erfundene Projektseite hinein. So testest du, ob du ohne den alten Chat weiterarbeiten kannst. Du brauchst keine App-Verbindung.
+
+> **Schnuppertag im Verein**  
+> **12. Mai, Tageslog:** Halle angefragt, noch nicht bestätigt.  
+> **13. Mai, aktueller Stand:** Der Hallenwart hat die Halle schriftlich bestätigt. Die Schlüsselübergabe ist noch nicht geklärt. Es steht noch nicht fest, wer sie organisiert.
+
+Kopiere direkt darunter:
+
+> Lies nur die Projektseite. Was steht fest, wer kümmert sich um den offenen Punkt und womit mache ich morgen weiter? Nenne die Zeile, die den aktuellen Stand belegt. Wenn jemand noch nicht feststeht, sag das. Speichere und verschicke nichts.
+
+**Bestanden:** Die Halle ist bestätigt (13. Mai), auch wenn im älteren Tageslog noch „angefragt“ steht. Die Schlüsselübergabe ist offen, und niemand ist dafür eingetragen. Der nächste Schritt ist, festzulegen, wer die Übergabe mit dem Hallenwart klärt.
+
+**Für dein eigenes Projekt:** Halte oben auf der Projektseite drei Dinge fest: den bestätigten Stand mit Datum und Quelle, was noch offen ist und deinen nächsten Schritt. Aktualisiere diesen Block, wenn sich etwas ändert. Das Tageslog darunter bleibt als Verlauf stehen.
 
 ## Was bleibt im Chat?
 

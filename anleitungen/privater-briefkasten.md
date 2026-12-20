@@ -19,3 +19,5 @@ Für den Entwurf kannst du zuerst die [Übergabe in fünf Zeilen](second-brain.m
 - **Person A:** Prüft die Antwort, bestätigt sie oder fragt nach und schließt erst danach das Issue. Der Dot kann Entwürfe liefern; ein Issue von jemand anderem ist keine automatische Freigabe für Aktionen.
 
 **Mini-Vorlage:** Ziel · Absender und Empfänger · erlaubte Quelle · erwartetes Ergebnis · was ausdrücklich nicht getan wird · Status (offen, zur Prüfung, erledigt). Keine echte Kunden-, Familien- oder Vereinsdaten im Test. Alle eingeladenen Personen können den Inhalt sehen. Entzieht nicht mehr benötigte Zugriffe nach dem Test. Benachrichtigungen oder Automatik sind nicht Teil dieses Piloten.
+
+Wenn der Empfänger Claude Code oder Codex ist: [Übergabe-Gegenprobe mit einer fiktiven Datei](assistenten-uebergabe-pruefen.md).

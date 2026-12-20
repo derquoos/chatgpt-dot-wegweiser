@@ -144,3 +144,5 @@ Teste erst **eine private Projektseite**, nicht das ganze Second Brain. Wenn dei
 3. **Eine Probe machen:** Öffne die Kopie am Zielort. Gib deinem Dot nur diese Datei und frag: „Wo stehen wir, was kommt als Nächstes und welche Quelle kannst du tatsächlich öffnen?“ Erst wenn das klappt, entscheide, ob die Kopie künftig führend wird. Bis dahin bleibt das Original maßgeblich.
 
 **Fiktiver Test:** Die Kopie enthält „Halle schriftlich bestätigt“ und verweist auf einen Anhang, der nur in der alten Ablage liegt. Der Dot darf berichten, dass die Projektseite die Bestätigung nennt. Er darf nicht behaupten, die Bestätigung selbst gelesen zu haben.
+
+Für Fortgeschrittene mit Git oder einer separaten Textablage: [Backup-Leseprobe ohne zweiten Dot](second-brain-backup-leseprobe.md).

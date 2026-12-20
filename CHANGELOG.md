@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 20. Dezember 2026 · Backup und Übergaben für Spezialisten
+
+- [Second Brain sichern und wieder aufnehmen](anleitungen/second-brain-backup-leseprobe.md): Eine private Textkopie lesen und prüfen, ob Entscheidung, Datenstand und nächster Schritt erhalten sind. Mit Quellenregister und kleinem Wochencheck, ohne zweiten Dot.
+- [Übergaben an Claude Code oder Codex](anleitungen/assistenten-uebergabe-pruefen.md): Lesen, Prüfen und Umsetzen auseinanderhalten. Eine Gegenprobe mit einem fiktiven Brief zeigt, ob der Assistent eine Ablage fälschlich als Freigabe versteht.
+
 ## 17. Dezember 2026 · Im neuen Chat weiterarbeiten
 
 - [Miniübung: Wo mache ich morgen weiter?](anleitungen/second-brain.md#mini%C3%BCbung-wo-mache-ich-morgen-weiter) testet den Wiedereinstieg mit einer fiktiven Projektseite: bestätigten Stand erkennen, offene Zuständigkeit benennen und den nächsten Schritt finden.

@@ -2,6 +2,12 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 23. Dezember 2026 · Dein Dot unterwegs und am Desktop
+
+- [Eine Idee, drei Geräte](anleitungen/dot-unterwegs-und-desktop.md): kleine Übung zum Wechsel zwischen Uhr, Handy und Rechner, mit Gegenprobe und ohne zusätzliche App-Verbindung.
+- Optionale Praxisübungen zur Apple Watch, zu iPhone-Erinnerungen und Kontakten, Desktop/Activity, sicherer Website-Anmeldung mit 1Password und Besprechungsnotizen. Funktionsgrenzen, Freigaben und Verfügbarkeit sind je Abschnitt benannt.
+- Der interaktive Wegweiser und beide Startkarten verlinken den neuen deutsch- und englischsprachigen Leitfaden.
+
 ## 20. Dezember 2026 · Backup und Übergaben für Spezialisten
 
 - [Second Brain sichern und wieder aufnehmen](anleitungen/second-brain-backup-leseprobe.md): Eine private Textkopie lesen und prüfen, ob Entscheidung, Datenstand und nächster Schritt erhalten sind. Mit Quellenregister und kleinem Wochencheck, ohne zweiten Dot.

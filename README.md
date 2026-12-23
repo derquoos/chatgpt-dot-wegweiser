@@ -80,6 +80,8 @@ Du kannst jederzeit sagen: „Für heute reicht’s. Sag mir kurz, wo wir stehen
 - **Im Auto:** OpenAI nennt [Apple CarPlay](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay) auch für Dot-Anrufe. Prüfe im Stand, ob dein Dot dort verfügbar ist. Unterwegs nur freihändig, wenn es erlaubt ist und dich nicht ablenkt. Keine Einrichtung, Bildschirmbedienung oder Freigaben während der Fahrt.
 - **Abkürzung auf dem iPhone:** Falls verfügbar, kannst du über die [Kurzbefehle-Aktion zum Öffnen deines Dot](https://learn.chatgpt.com/docs/dots/channels) direkt Chat, Diktat oder Anruf starten.
 
+**Neu: [Dein Dot unterwegs und am Desktop](anleitungen/dot-unterwegs-und-desktop.md).** Teste eine Idee auf Uhr, Handy und Rechner, lerne optionale iPhone-Plugins, 1Password und Besprechungsnotizen in kleinen Schritten kennen.
+
 Für fiktive oder freigegebene Transkripte, Handyaufzeichnungen und KI-Diktiergeräte: [Vom gesprochenen Wort zum brauchbaren Protokoll](anleitungen/gespraechsnotizen.md).
 
 ## Was du verbinden kannst

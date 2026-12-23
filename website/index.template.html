@@ -306,7 +306,7 @@
   </section>
 
   <section class="section" id="bibliothek" aria-labelledby="library-title">
-    <div class="section-head"><div><h2 id="library-title" tabindex="-1">Anleitungen und Beispiele</h2><p>Unten findest du die vollständige Bibliothek. Hier zuerst drei Empfehlungen für deinen gewählten Einstieg.</p></div></div><p id="library-intro" class="library-intro"></p>
+    <div class="section-head"><div><h2 id="library-title" tabindex="-1">Anleitungen und Beispiele</h2><p>Unten findest du die vollständige Bibliothek. Hier zuerst passende Empfehlungen für deinen gewählten Einstieg.</p></div></div><p id="library-intro" class="library-intro"></p>
     <div class="resources" id="resources"></div>
     <div class="catalog"><h3>Alle Anleitungen und Übungen</h3><p>Die GitHub-Dateien sind die Originale. Die Bibliothek führt dich direkt zur passenden Stelle; du musst nichts herunterladen oder verbinden, um die Übungen mit Beispieldaten zu machen.</p><div id="guide-filter" class="guide-filter" hidden><label for="guide-query">Bibliothek durchsuchen</label><input id="guide-query" type="search" placeholder="z. B. Git, Kita oder Kalender"></div>
       <div class="library-controls" id="library-controls" hidden role="group" aria-label="Bibliothek nach Zielgruppe filtern">
@@ -351,21 +351,25 @@ const steps = [
 ];
 const tracks = {
   beginner: {
-    intro: "Drei Übungen für den Alltag, die du direkt im Chat ausprobieren kannst.",
+    intro: "Übungen für den Alltag, die du direkt im Chat ausprobieren kannst.",
     tips: ["Für den Start genügt der Dot-Chat. Mail und Kalender kannst du später bei Bedarf verbinden.", "Schlag deinem Dot eine Aufgabe vor, die dir diese Woche wirklich Zeit kostet. Du kannst direkt mit dem Kennenlernen anfangen oder erst etwas Kleines ausprobieren.", "Für die erste Seite genügt eine kurze Notiz aus dem Interview oder deinem ersten Auftrag."],
     resources: [
       ["Beispiele", "Eine Alltagsaufgabe ausprobieren", "Wähle einen kleinen Versuch für Beruf, Ehrenamt oder Zuhause und prüfe das Ergebnis selbst.", "anleitungen/praxisfaelle.md"],
       ["Übung", "Schnuppertag im Verein", "Mach aus einer fiktiven Notiz eine Projektseite und teste, ob du später direkt anknüpfen kannst.", "anleitungen/second-brain.md#übung-schnuppertag-im-verein"],
-      ["Anleitung", "Einen Tageslog entwerfen", "Halte am Tagesende fest, was erledigt, entschieden oder offen ist.", "anleitungen/aufgaben-und-routinen.md"]
+      ["Anleitung", "Einen Tageslog entwerfen", "Halte am Tagesende fest, was erledigt, entschieden oder offen ist.", "anleitungen/aufgaben-und-routinen.md"],
+      ["Übung", "Eine Idee, drei Geräte", "Unterwegs eine Idee festhalten, am Handy ergänzen und am Desktop mit demselben Dot weiterarbeiten.", "anleitungen/dot-unterwegs-und-desktop.md#eine-idee-drei-geräte"]
     ]
   },
   advanced: {
-    intro: "Praxisanleitungen für einzelne Aufgaben mit Mail, Kalender oder Teams.",
+    intro: "Praxisanleitungen für einzelne Aufgaben mit Mail, Kalender, Teams und deinen Geräten.",
     tips: ["Prüfe das aktive Konto und den Workspace, bevor du mit verbundenen Apps arbeitest.", "Beschreibe einen konkreten Anlass und vereinbare, wann dein Dot nachfragen soll.", "Bitte deinen Dot, bei wichtigen Angaben die Quelle zu nennen, etwa eine E-Mail oder euren Chat."],
     resources: [
       ["Anleitung", "Kalender lesen", "Prüfe mit einer konkreten Terminfrage, ob dein Dot den gewünschten Kalender lesen kann.", "anleitungen/apps-im-alltag.md#kalender-lesen"],
       ["Anleitung", "Eine E-Mail vorbereiten", "Finde eine Testmail und prüfe den Antwortentwurf vor dem Versand.", "anleitungen/apps-im-alltag.md#e-mail-vorbereiten-und-senden"],
-      ["Beispiel", "Teams im Alltag", "Teste einen begrenzten Anwendungsfall und lass dir die Fundstelle zeigen.", "anleitungen/apps-im-alltag.md#teams-als-nächster-schritt"]
+      ["Beispiel", "Teams im Alltag", "Teste einen begrenzten Anwendungsfall und lass dir die Fundstelle zeigen.", "anleitungen/apps-im-alltag.md#teams-als-nächster-schritt"],
+      ["Anleitung", "iPhone-Erinnerungen und Kontakte", "Teste eine selbst gewählte Erinnerung oder einen Kontakt, sofern das Plugin verfügbar und verbunden ist.", "anleitungen/dot-unterwegs-und-desktop.md#iphone-erinnerungen-und-kontakte"],
+      ["Anleitung", "Mit 1Password sicher anmelden", "Teste eine erlaubte Anmeldung ohne Passwort im Chat; MFA bleibt bestehen.", "anleitungen/dot-unterwegs-und-desktop.md#sicher-anmelden-mit-1password"],
+      ["Anleitung", "Dot bei Besprechungen", "Prüfe, ob die Funktion verfügbar ist, und beginne mit einer freigegebenen Übung.", "anleitungen/dot-unterwegs-und-desktop.md#besprechungen-mit-deinem-dot"]
     ]
   },
   specialist: {

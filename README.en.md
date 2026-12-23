@@ -82,6 +82,8 @@ You can always say, “That's enough for today. Tell me where we left off.” If
 - **In the car:** OpenAI also lists [Apple CarPlay](https://help.openai.com/en/articles/20001153-using-chatgpt-in-carplay) for Dot calls. Check whether your Dot is available there while parked. On the road, use hands-free only where legal and safe. Do not set up features, handle the screen or approve actions while driving.
 - **iPhone shortcut:** If available, the [Apple Shortcuts action to open your Dot](https://learn.chatgpt.com/docs/dots/channels) can start messaging, dictation or a call.
 
+**New: [Your Dot on the go and at your desktop](guides/dot-on-the-go-and-desktop.md).** Test one idea on your watch, phone and computer, then optionally explore iPhone plugins, 1Password and meeting notes.
+
 For fictional or authorized transcripts, phone recordings and AI recorders: [Turn spoken words into useful meeting notes](guides/conversation-notes.md).
 
 ## What to connect

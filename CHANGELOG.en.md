@@ -2,6 +2,12 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 23 December 2026 · Your Dot on the go and at your desktop
+
+- [One idea, three devices](guides/dot-on-the-go-and-desktop.md): a small watch, phone and desktop handoff exercise with a check, no extra connected app required.
+- Optional exercises covering Apple Watch, iPhone reminders and contacts, desktop/Activity, safe website sign-in with 1Password, and meeting notes. Each section explains permissions, limits and availability.
+- The interactive guide and both start maps link the new German and English guide.
+
 ## 17 December 2026 · Pick up in a fresh chat
 
 - [Mini exercise: Where do I pick up tomorrow?](guides/second-brain.md#mini-exercise-where-do-i-pick-up-tomorrow) uses a fictional project page to identify the confirmed status, flag an unassigned task, and find the next step.

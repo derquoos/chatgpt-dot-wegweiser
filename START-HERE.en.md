@@ -53,7 +53,7 @@ If the goal is already clear, go straight to the matching row. Otherwise one que
 | 2 · Keep your knowledge | I want to find my work again but don't have a structure. | [Second brain](guides/second-brain.md) and [START.md](templates/START.md): explain it briefly and draft the first page. You decide where to store it. |
 | 3 · Everyday use | I have a project page and want to work from it or connect something. | [Resume](templates/START.md) or [email, calendars and Teams](guides/everyday-apps.md): resume from existing notes or test one connection with a read-only task first. [One idea across devices](guides/dot-on-the-go-and-desktop.md#one-idea-three-devices) is an optional exercise. |
 | 3a · Routines | I want a reminder or a check of one source. | [Tasks and routines](guides/tasks-and-routines.md): daily, time-limited hourly or weekly. |
-| 3b · Work | I want tips that fit my professional role. | [Work practice library](guides/workplace.md): 12 areas, personal selection, small verifiable exercises. |
+| 3b · Work | I want tips that fit my professional role. | [Work practice library](guides/workplace.md): 13 areas, personal selection, small verifiable exercises. |
 | 4 · Collaborate | My knowledge base is working and I want to hand off tasks with friends. | [Private GitHub mailbox](guides/private-mailbox.md): set up and try a supervised test with two people. |
 | ↻ · Keep learning | I've been here before and want to know what's new. | [Changelog](CHANGELOG.en.md): read the dated entry and open the relevant new files. Optional [weekly check](templates/weekly-check.md). |
 

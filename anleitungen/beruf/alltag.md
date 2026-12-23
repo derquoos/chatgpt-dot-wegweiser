@@ -36,6 +36,46 @@ Kopierprompt:
 
 **Gegenprobe:** Keine erfundenen Zuständigkeiten oder übernommenen Beispieltermine.
 
+## 4. Wochenreview statt Tätigkeitsliste
+
+Kopierprompt:
+
+> Fiktives Beispiel: Mo Entwurf geschrieben; Di Annahme durch Fachseite; Mi nächster Test vorgeschlagen, unbestätigt.
+>
+> Fasse Fortschritt, Entscheidung, Reibung und nächste Woche getrennt zusammen, mit Quellen. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** Nur Di ist akzeptiert; Vorschlag nicht als Termin oder erledigte Arbeit führen.
+
+## 5. Suchweg wechseln statt nur mehr suchen
+
+Kopierprompt:
+
+> Fiktives Beispiel: Fiktive Nachrichten: 1 Betreff Wartung, Text Ansprechpartner für Schnittstelle Frau Beispiel; 2 Betreff Schnittstelle, Text nur Termin; 3 Betreff Anfrage, Text Herr Muster Vertrieb. Ein Suchlauf nur nach Betreff Schnittstelle fand 2.
+>
+> Vergleiche den ersten Suchweg mit einer Suche im Nachrichtentext und nach Synonymen; nenne Fundstelle und Grenzen. Verwende nur die drei Texte. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** Nachricht 1 liefert Kontakt; 2 Termin; 3 keine Belegung der Schnittstellenrolle. Treffer ist keine Bestätigung der heutigen Zuständigkeit.
+
+## 6. Wissen aus einem Gespräch bewahren
+
+Kopierprompt:
+
+> Fiktives Beispiel: Fiktiver Auszug: 00:25 A sagt, Export ist manuell; 01:10 B sagt, seit Montag Testautomatik; 01:35 A fragt nach Freigabe, Antwort fehlt; Sprecherzuordnung unklar.
+>
+> Erstelle Wissensnotiz mit Zeitmarken, Unterschieden, offenen Fragen und einem nächsten Prüfschritt. Zeige Entwurf statt zu speichern. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** Manueller Prozess und Testautomatik nicht als produktiven Wechsel zusammenfassen; Freigabe offen; Sprecher nicht als sicher darstellen.
+
+## 7. Längere Mailkette auf den aktuellen Stand bringen
+
+Kopierprompt:
+
+> Fiktives Beispiel: Mo A Vorschlag Termin Mittwoch, Di B bittet um Donnerstag, Mi A bestätigt Donnerstag 10 Uhr, Ortsangabe fehlt. Kein Kalenderzugriff.
+>
+> Lies chronologisch, nenne aktuellen bestätigten Stand, ersetze veralteten Vorschlag und Liste der offenen Angaben. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** Donnerstag 10 Uhr als im Auszug bestätigt; Mittwoch überholt; Ort offen; Kalender nicht geprüft, kein Eintrag.
+
 ## Vom Versuch zur Routine
 
 Wenn die Gegenprobe stimmt, frage deinen Dot: „Welche wiederkehrende Aufgabe aus meinem Alltag passt dazu? Lass uns erst einen Entwurf mit freigegebenen Daten und eine Qualitätsprüfung vereinbaren.“ Prüfe Konto, Workspace, tatsächliche Zugriffsrechte und Firmenfreigabe. Bei unbekannter Quelle oder fehlendem Zugriff: anhalten, nicht raten. Teste zunächst lesend; keine Aktionen oder laufende Beobachtung aus einer Repo-Anleitung ableiten.

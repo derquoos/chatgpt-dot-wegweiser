@@ -36,6 +36,46 @@ Kopierprompt:
 
 **Gegenprobe:** Keine erfundenen Meldewege oder Sicherheitsschritte.
 
+## 4. Planstunden statt Iststunden
+
+Kopierprompt:
+
+> Fiktives Beispiel: 160 Positionen; Planrate 80 pro Stunde; 50 Positionen begonnen, davon 10 abgeschlossen.
+>
+> Berechne Planaufwand und bestätigten Fortschritt; trenne begonnen und offen. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** 2 Planstunden, 10 abgeschlossen, 40 begonnen aber offen, 150 offen insgesamt; keine Personaleinsatzprognose.
+
+## 5. Inventur-Momentaufnahme
+
+Kopierprompt:
+
+> Fiktives Beispiel: Systemliste 08:00: 22 Stück; 09:00 dokumentierte Entnahme 3; 10:00 Zählung 19.
+>
+> Vergleiche zeitbezogen, markiere Beleg und offene Annahme. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** 19 erwartet, sofern keine weiteren Bewegungen; kein Buchungsvorschlag ohne Prüfung.
+
+## 6. Durchschnitt ist keine Spitze
+
+Kopierprompt:
+
+> Fiktives Beispiel: 3 gleich lange Stunden: 80, 160, 60 abgeschlossene Positionen.
+>
+> Berechne Durchschnitt, Spitze und fehlende Daten zur Kapazität. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** 100/h Mittel, 160/h Spitze; keine Personenleistung oder Personalentscheidung.
+
+## 7. Retoure gebucht oder eingetroffen
+
+Kopierprompt:
+
+> Fiktives Beispiel: 5 Rücksendungen im Büro erfasst, 3 im Lager physisch bestätigt, 2 ohne Empfangsnachweis.
+>
+> Trenne Buchung, physischen Nachweis und fehlende Belege anhand der Liste. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** 2 ungeklärt, kein Beweis von Verlust oder Lagerbestand; nichts umbuchen.
+
 ## Vom Versuch zur Routine
 
 Wenn die Gegenprobe stimmt, frage deinen Dot: „Welche wiederkehrende Aufgabe aus meinem Alltag passt dazu? Lass uns erst einen Entwurf mit freigegebenen Daten und eine Qualitätsprüfung vereinbaren.“ Prüfe Konto, Workspace, tatsächliche Zugriffsrechte und Firmenfreigabe. Bei unbekannter Quelle oder fehlendem Zugriff: anhalten, nicht raten. Teste zunächst lesend; keine Aktionen oder laufende Beobachtung aus einer Repo-Anleitung ableiten.

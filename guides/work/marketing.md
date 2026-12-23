@@ -36,6 +36,28 @@ Copy prompt:
 
 **Check:** No real data or promised features; don't publish.
 
+## 4. Review a pilot without claiming success
+
+Copy prompt:
+
+> Fictional example: Three people test guide: two finish unaided; one needs help at step 2; no baseline measurement.
+>
+> Draft learning note with observation, improvement, next test. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** 2/3 unaided; review step 2; no time-saving or universal success claim.
+
+## 5. Communicate a pilot rollout
+
+Copy prompt:
+
+> Fictional example: Practice starts Monday in a pilot group of five. Contact, fallback and approval open; no general rollout date.
+>
+> Draft pilot announcement, reminder and FAQ with gaps; suggest one success criterion. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** Pilot ≠ general rollout; no invented owners/rollback/approval; no publishing.
+
+*Public inspiration for the workflow pattern (exercise and inputs invented; not a feature guarantee):* [OpenAI Academy](https://openai.com/academy/operations/).
+
 ## From trial to routine
 
 If the check passes, ask your Dot: ‘Which recurring task of mine fits this? Let's agree on one draft using approved data and a quality check.’ Verify account, workspace, actual access and organizational approval. If the source or access is unknown, stop rather than guess. Start read-only; a repo guide does not authorize actions or monitoring.

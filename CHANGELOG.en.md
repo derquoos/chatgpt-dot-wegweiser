@@ -2,6 +2,12 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 23 December 2026 · Expanded workplace practice
+
+- [Work practice](guides/workplace.md) grows from 36 to **92 exercises across 13 work areas**. 56 added examples include supplier/quality evidence, quote requirements, capacity calculations, report date differences, document version checks, business acceptance and a dedicated customer service area.
+- All exercises use fictional inputs, a copy prompt and a separate check; public inspiration sources attached where relevant. German and English updated.
+- [Transfer to real work](guides/workplace.md#transfer-a-practice-case-to-your-real-work): one small approved case, one source, a quality check, no automatic actions. Website displays updated counts.
+
 ## 23 December 2026 · Your Dot at work
 
 - New [practice library](guides/workplace.md) with 36 fictional exercises across 12 roles: daily organization, executives, team leads, sales, procurement, quality management, warehouse, fleet, finance, IT, marketing and onboarding.

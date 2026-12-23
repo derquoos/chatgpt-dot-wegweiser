@@ -36,6 +36,46 @@ Copy prompt:
 
 **Check:** No invented reporting channels or safe-work steps.
 
+## 4. Planned vs actual hours
+
+Copy prompt:
+
+> Fictional example: 160 lines; planned rate 80/hour; 50 lines started, including 10 completed.
+>
+> Calculate planned effort and confirmed progress; separate started and pending. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** 2 planned hours, 10 completed, 40 started but unfinished, 150 open overall; no staffing forecast.
+
+## 5. Inventory snapshot
+
+Copy prompt:
+
+> Fictional example: System list 08:00: 22 units; 09:00 documented withdrawal 3; 10:00 count 19.
+>
+> Compare by time, identify evidence and assumptions. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** 19 expected if no other movements; no booking change without review.
+
+## 6. Average is not peak
+
+Copy prompt:
+
+> Fictional example: 3 equal hours: 80, 160, 60 completed lines.
+>
+> Calculate average and peak and identify missing capacity data. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** 100/hour average, 160/hour peak; no employee rating or staffing decision.
+
+## 7. Return recorded or physically received
+
+Copy prompt:
+
+> Fictional example: 5 returns recorded by office, 3 physically confirmed in warehouse, 2 lacking receipt evidence.
+>
+> Separate record, physical evidence and missing evidence. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** 2 unresolved, no proof of loss or stock; change no records.
+
 ## From trial to routine
 
 If the check passes, ask your Dot: ‘Which recurring task of mine fits this? Let's agree on one draft using approved data and a quality check.’ Verify account, workspace, actual access and organizational approval. If the source or access is unknown, stop rather than guess. Start read-only; a repo guide does not authorize actions or monitoring.

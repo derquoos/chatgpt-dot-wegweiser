@@ -18,7 +18,7 @@
 
 **No tech project needed:** Childcare, tax practice, banking, trades or volunteering: [find a first trial for your everyday work](guides/use-cases.md), or start with [three short beginner exercises](guides/use-cases.md#three-exercises-to-get-started).
 
-**Already using Dot at work?** [Your Dot at work](guides/workplace.md): 36 exercises across 12 areas, including quality management, with personal practice and weekly checks.
+**Already using Dot at work?** [Your Dot at work](guides/workplace.md): 92 exercises across 13 areas, including quality management, with personal practice and weekly checks.
 
 **Try this:** “I don’t work in IT. Help me simplify one recurring task in my day without installing anything.”
 

@@ -36,6 +36,58 @@ Copy prompt:
 
 **Check:** Up 10% month-on-month; no conclusion about profit or cause.
 
+## 4. Cost per line and tonne
+
+Copy prompt:
+
+> Fictional example: Month A €5,000/2,000 lines/10 t; B €5,250/2,500/12 t.
+>
+> Calculate cost per line and tonne; ask about scope, period and weight definition. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** A €2.50/€500; B €2.10/€437.50; no claim about cause.
+
+## 5. Price or volume
+
+Copy prompt:
+
+> Fictional example: Last week 100 units at €10, this week 110 at €9.
+>
+> Calculate revenue change, quantity and price effects with explicit baseline; don't infer cause. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** €1,000→990, –€10; +€100 quantity at old price, –€110 price at new quantity. No profit claim.
+
+## 6. What can be measured
+
+Copy prompt:
+
+> Fictional example: Two weeks 4 and 6 discarded containers, weight and contents not recorded.
+>
+> Separate available metric, requested rate and missing data; draft minimal capture. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** +2 containers, no waste rate, mass, value or cause.
+
+## 7. Check a result against a baseline
+
+Copy prompt:
+
+> Fictional example: Model A suggests 20 products, 6 later purchased; random list B 20 suggestions, 5 purchased.
+>
+> Compare success rate and incremental value; state small sample limits. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** A 30%, B 25%, +5 points or one hit; no established superiority.
+
+## 8. Calculate three scenarios
+
+Copy prompt:
+
+> Fictional example: €20 price, variable costs €12/unit, fixed costs €400. Demand 80/100/120 units, otherwise unchanged.
+>
+> Calculate revenue, variable cost and excess over stated costs per scenario; name missing factors. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** €240/400/560; simplified calculation, no profit, tax or forecast guarantee.
+
+*Public inspiration for the workflow pattern (exercise and inputs invented; not a feature guarantee):* [OpenAI Academy](https://openai.com/academy/finance/).
+
 ## From trial to routine
 
 If the check passes, ask your Dot: ‘Which recurring task of mine fits this? Let's agree on one draft using approved data and a quality check.’ Verify account, workspace, actual access and organizational approval. If the source or access is unknown, stop rather than guess. Start read-only; a repo guide does not authorize actions or monitoring.

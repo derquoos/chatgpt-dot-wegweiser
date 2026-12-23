@@ -36,6 +36,28 @@ Kopierprompt:
 
 **Gegenprobe:** Keine realen Daten oder versprochenen Funktionen; nicht veröffentlichen.
 
+## 4. Pilot bewerten ohne Erfolgsbehauptung
+
+Kopierprompt:
+
+> Fiktives Beispiel: Drei Personen testen Anleitung: zwei beenden sie selbstständig, eine braucht Hinweis an Schritt 2; keine Vergleichsmessung.
+>
+> Schreibe Lernnotiz mit Beobachtung, Verbesserung, nächstem Test. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** 2/3 ohne Hilfe; Schritt 2 prüfen; keine Zeitersparnis oder Erfolg aller behaupten.
+
+## 5. Pilot-Einführung kommunizieren
+
+Kopierprompt:
+
+> Fiktives Beispiel: Übungsprozess startet Montag in Pilotgruppe von fünf. Ansprechpartner, Rückfallweg und Freigabe offen; kein Rolloutdatum für alle.
+>
+> Entwirf Pilot-Ankündigung, Reminder und FAQ mit offenen Punkten; nenne ein Erfolgskriterium als Vorschlag. Arbeite nur mit diesen Angaben. Trenne Beleg, Annahme und offen. Speichere und verschicke nichts, ändere nichts.
+
+**Gegenprobe:** Pilot ≠ allgemeine Einführung, keine Zuständigkeit/Rückfall-/Freigabe erfinden, nichts veröffentlichen.
+
+*Öffentliche Inspiration für das Aufgabenmuster (Übung und Daten frei erfunden, keine Funktionsgarantie):* [OpenAI Academy](https://openai.com/academy/operations/).
+
 ## Vom Versuch zur Routine
 
 Wenn die Gegenprobe stimmt, frage deinen Dot: „Welche wiederkehrende Aufgabe aus meinem Alltag passt dazu? Lass uns erst einen Entwurf mit freigegebenen Daten und eine Qualitätsprüfung vereinbaren.“ Prüfe Konto, Workspace, tatsächliche Zugriffsrechte und Firmenfreigabe. Bei unbekannter Quelle oder fehlendem Zugriff: anhalten, nicht raten. Teste zunächst lesend; keine Aktionen oder laufende Beobachtung aus einer Repo-Anleitung ableiten.

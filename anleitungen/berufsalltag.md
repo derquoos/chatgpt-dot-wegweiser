@@ -6,20 +6,23 @@ Eine wachsende Praxisbibliothek für Menschen, die bereits einen Dot eingerichte
 
 ## Finde Übungen für deinen Beruf
 
-| Bereich | Drei Übungen |
-| --- | --- |
-| [Arbeitsorganisation](beruf/alltag.md) | E-Mail-Flut · Tagesabschluss · Vorlage wiederverwenden |
-| [Geschäftsleitung](beruf/geschaeftsleitung.md) | Entscheidungsvorlage · Meeting vorbereiten · Kennzahl hinterfragen |
-| [Abteilungsleitung](beruf/abteilungsleitung.md) | Wochenüberblick · Schichtübergabe · Protokoll |
-| [Vertrieb und Außendienst](beruf/vertrieb.md) | Kundenbesuch · Besuchsbericht · Dashboard verstehen |
-| [Einkauf und Disposition](beruf/einkauf.md) | Angebotsvergleich · Bestellvorschlag · Lieferantenrückfrage |
-| [Qualitätsmanagement (QM)](beruf/qm.md) | Reklamation erfassen · Abweichung und Maßnahme · Rückverfolgung und Dokumente |
-| [Lager](beruf/lager.md) | Bestandsdifferenz · Kommissionierung · Arbeitsanleitung |
-| [Fuhrpark und Logistik](beruf/fuhrpark.md) | Tourstatus · Verbrauch · Fahrzeugübergabe |
-| [Finanzen und Backoffice](beruf/finanzen.md) | Rechnung gegen Lieferschein · Fristen und Belege · Summen prüfen |
-| [IT](beruf/it.md) | Störungen sortieren · Runbook · Projektübergabe |
-| [Marketing und Kommunikation](beruf/marketing.md) | Schulungsanleitung · Interner Beitrag · Video-Storyboard |
-| [Personal und Einarbeitung](beruf/personal.md) | Erste Arbeitswoche · FAQ für Neulinge · Lernaufgabe nachbesprechen |
+**92 Übungen in 13 Arbeitsbereichen.** Die Beispiele unten sind ein Auszug; der jeweilige Link enthält alle Übungen, inklusive Gegenprobe. Wähle eine, nicht die ganze Liste.
+
+| Bereich | Übungen | Beispiele |
+| --- | ---: | --- |
+| [Arbeitsorganisation](beruf/alltag.md) | 7 | E-Mail-Flut · Tagesabschluss · Wochenreview statt Tätigkeitsliste · Suchweg wechseln statt nur mehr suchen |
+| [Geschäftsleitung](beruf/geschaeftsleitung.md) | 8 | Entscheidungsvorlage · Meeting vorbereiten · Kosten je Position und Tonne · Preis oder Menge |
+| [Abteilungsleitung](beruf/abteilungsleitung.md) | 8 | Wochenüberblick · Schichtübergabe · Neue Liste mit alten Fachnotizen · Abhängigkeiten vor Wünschen |
+| [Vertrieb und Außendienst](beruf/vertrieb.md) | 9 | Kundenbesuch · Besuchsbericht · Portal-Auftragsabgleich · Fehlmengen nach Ursachen |
+| [Kundenservice und Reklamationskommunikation](beruf/kundenservice.md) | 3 | Reklamationsantwort nach Regel · Eskalation an Service übergeben |
+| [Einkauf und Disposition](beruf/einkauf.md) | 8 | Angebotsvergleich · Bestellvorschlag · Reicht die Ware bis zur Lieferung · Liefertreue richtig zählen |
+| [Qualitätsmanagement (QM)](beruf/qm.md) | 10 | Reklamation erfassen · Abweichung und Maßnahme · Strukturprüfung ist keine Fachfreigabe · Verpackungseinheiten nachvollziehen |
+| [Lager](beruf/lager.md) | 7 | Bestandsdifferenz · Kommissionierung · Planstunden statt Iststunden · Inventur-Momentaufnahme |
+| [Fuhrpark und Logistik](beruf/fuhrpark.md) | 8 | Tourstatus · Verbrauch · Kapazitätsreserve zweidimensional · Rückholungen zu Touren |
+| [Finanzen und Backoffice](beruf/finanzen.md) | 7 | Rechnung gegen Lieferschein · Fristen und Belege · Erwartete Belege aus Vertragsregister · Kennzahlen nach Liefer- und Rechnungsdatum |
+| [IT](beruf/it.md) | 7 | Störungen sortieren · Runbook · Erzeugt oder zugestellt · Fehlerklasse ist noch keine Ursache |
+| [Marketing und Kommunikation](beruf/marketing.md) | 5 | Schulungsanleitung · Interner Beitrag · Pilot bewerten ohne Erfolgsbehauptung · Pilot-Einführung kommunizieren |
+| [Personal und Einarbeitung](beruf/personal.md) | 5 | Erste Arbeitswoche · FAQ für Neulinge · Regel verständlich erklären · Schulungsstand erfassen |
 
 ## Dein persönlicher Praxis-Check
 
@@ -30,6 +33,16 @@ Kopiere den Prompt direkt in den Dot-Chat. Wenn du die Startkarte bereits genutz
 ## Gibt es Neues im Wegweiser
 
 Frage jederzeit „Gibt es Neues im Wegweiser, das zu mir passt?“ Dein Dot liest das [Änderungslog](../CHANGELOG.md), prüft die tatsächliche Anleitung und gleicht sie mit deinem vorhandenen, freigegebenen Arbeitskontext ab. Wenn er keinen letzten Check kennt, nenne den Stand ehrlich und trenne aktuelle Einträge von älteren Empfehlungen. Keine überraschenden neuen Verbindungen oder Änderungen. Der [persönliche Wochencheck](../vorlagen/wochencheck.md) macht das auf Wunsch automatisch; einmal bewusst einrichten, kein neuer Auftrag allein durch diesen Link.
+
+## Praxisfall auf deinen echten Arbeitsalltag übertragen
+
+Wenn dir ein fiktiver Fall geholfen hat, frag deinen Dot:
+
+> Nimm genau die Übung, die wir gerade geprüft haben, als Vorlage. Hilf mir, einen kleinen echten Fall zu wählen, dessen Ergebnis ich selbst prüfen kann. Gib mir zuerst einen Entwurf: welches **eine** Dokument, welche freigegebene Notiz oder welche konkrete Nachricht brauchst du? Nutze nur diese genehmigte Quelle in meinem beruflichen Workspace. Nenne mir Datenstand, Fundstelle und die erwartete Gegenprobe. Trenne belegt, angenommen und offen; zeig mir das Ergebnis, bevor ich etwas übernehme. Keine neue Integration, keine automatische Ausführung, kein Versand oder Eingriff. Sag mir, was du nicht überprüfen kannst.
+
+**Beispiel:** Aus der fiktiven Liefertreue-Übung wird ein manueller Vergleich weniger freigegebener Bestellungen mit bestätigtem Termin. Der Dot klärt die Bezugsgröße, macht einen Entwurf und du kontrollierst zwei Zeilen am Original. Erst wenn das klappt, besprichst du eine wiederverwendbare Vorlage oder einen freiwilligen Check. Das ist keine Aufforderung, Materialien, ganze Postfächer oder private Daten zu teilen.
+
+Die Übungen beruhen auf allgemein übertragbaren Arbeitsmustern und auf öffentlich zugänglichen Praxisleitfäden. Alle Aufgaben, Zahlen, Personen und Ergebnisse hier sind frei erfunden. Öffentliche Inspirationslinks stehen direkt an den jeweiligen Übungen; daraus folgt keine Zusicherung über verfügbare Dot-Funktionen. 
 
 ## Eine Übung wird zu deiner Arbeitsweise
 

@@ -2,6 +2,12 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 23. Dezember 2026 · Berufspraxis vertieft
+
+- Die [Berufspraxis](anleitungen/berufsalltag.md) wächst von 36 auf **92 Übungen in 13 Arbeitsbereichen**. 56 neue Beispiele, u. a. Lieferanten- und Qualitätsnachweise, Angebotsbedarf, Kapazitätsberechnung, Unterschiede in Berichtsdaten, Versionsprüfung, Fachabnahme und ein eigener Kundenservice-Bereich.
+- Sämtliche Fälle mit fiktiven Daten, Kopierprompt und eigener Gegenprobe; öffentliche Inspirationsquellen an den entsprechenden Übungen. Deutsch/Englisch aktualisiert.
+- [Transfer in den echten Arbeitsalltag](anleitungen/berufsalltag.md#praxisfall-auf-deinen-echten-arbeitsalltag-%C3%BCbertragen): ein kleiner genehmigter Fall, eine Quelle, Qualitätsprüfung, keine automatische Aktion. HTML-Startseite zeigt passende Übungszahlen.
+
 ## 23. Dezember 2026 · Dein Dot im Berufsalltag
 
 - Neue [Praxisbibliothek](anleitungen/berufsalltag.md) mit 36 fiktiven Übungen für 12 Arbeitsbereiche: Arbeitsorganisation, Geschäftsleitung, Abteilungsleitung, Vertrieb, Einkauf, QM, Lager, Fuhrpark, Finanzen, IT, Marketing und Einarbeitung.

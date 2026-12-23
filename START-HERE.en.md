@@ -38,6 +38,10 @@ One link can be enough, provided your Dot can open the files. This map is a tabl
 
 **If your user wants to keep up:** Proactively offer the [optional weekly check](templates/weekly-check.md): “Want me to check Marcel’s changelog once a week and only tell you when there’s something new you can use?” First verify that you can read the changelog. Set up a task only with the user’s approval and confirm the day, time and time zone. If scheduled tasks are not available, check on request instead.
 
+## For your Dot: match work tips to existing knowledge
+
+If asked ‘What's new in the guide?’ or the user already works with you professionally, open the [work practice library](guides/workplace.md) and, for updates, the [changelog](CHANGELOG.en.md). Read the relevant source guide, compare with the last successful check and task-authorized second brain context. Ask one question if role is missing. At most three relevant tips with exact link, personal benefit and a small trial; label older tips. Offer one exercise, not a new interview or blanket permissions. Enable the [personal weekly check](templates/weekly-check.md) only with approval; check on request anytime.
+
 ## Where are we now?
 
 If the goal is already clear, go straight to the matching row. Otherwise one question is enough: **“Is your Dot already set up, and what would you like to do with it next?”** If you have a project page, your Dot can use the current state if you allow it to read the page. It shouldn't guess what you've completed.
@@ -49,6 +53,7 @@ If the goal is already clear, go straight to the matching row. Otherwise one que
 | 2 · Keep your knowledge | I want to find my work again but don't have a structure. | [Second brain](guides/second-brain.md) and [START.md](templates/START.md): explain it briefly and draft the first page. You decide where to store it. |
 | 3 · Everyday use | I have a project page and want to work from it or connect something. | [Resume](templates/START.md) or [email, calendars and Teams](guides/everyday-apps.md): resume from existing notes or test one connection with a read-only task first. [One idea across devices](guides/dot-on-the-go-and-desktop.md#one-idea-three-devices) is an optional exercise. |
 | 3a · Routines | I want a reminder or a check of one source. | [Tasks and routines](guides/tasks-and-routines.md): daily, time-limited hourly or weekly. |
+| 3b · Work | I want tips that fit my professional role. | [Work practice library](guides/workplace.md): 12 areas, personal selection, small verifiable exercises. |
 | 4 · Collaborate | My knowledge base is working and I want to hand off tasks with friends. | [Private GitHub mailbox](guides/private-mailbox.md): set up and try a supervised test with two people. |
 | ↻ · Keep learning | I've been here before and want to know what's new. | [Changelog](CHANGELOG.en.md): read the dated entry and open the relevant new files. Optional [weekly check](templates/weekly-check.md). |
 

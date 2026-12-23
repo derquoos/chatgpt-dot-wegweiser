@@ -4,6 +4,8 @@
 
 This guide is not just for people in tech. Pick a task whose result **you can judge yourself**. You do not need to write code, connect an app or upload real records.
 
+**For work specifically:** The [work practice library](workplace.md) contains 36 exercises across 12 roles, including daily organization, executives, sales, quality management and more.
+
 ## Three exercises to get started
 
 1. **Try:** [Capture an idea in 30 seconds](../README.en.md#capture-an-idea-in-30-seconds).

@@ -4,6 +4,8 @@
 
 Der Wegweiser ist nicht nur für IT. Nimm eine Aufgabe, deren Ergebnis **du selbst beurteilen** kannst. Du musst nichts programmieren, keine App verbinden und keine echte Akte hochladen.
 
+**Speziell für den Beruf:** Die [Praxisbibliothek für den Berufsalltag](berufsalltag.md) enthält 36 Übungen für 12 Bereiche, mit Arbeitsorganisation, Geschäftsleitung, Vertrieb, QM und mehr.
+
 ## Drei Übungen für den Anfang
 
 1. **Ausprobieren:** [Eine Idee in 30 Sekunden festhalten](../README.md#eine-idee-in-30-sekunden-festhalten).

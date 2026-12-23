@@ -2,6 +2,12 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 23 December 2026 · Your Dot at work
+
+- New [practice library](guides/workplace.md) with 36 fictional exercises across 12 roles: daily organization, executives, team leads, sales, procurement, quality management, warehouse, fleet, finance, IT, marketing and onboarding.
+- [Personal weekly check](templates/weekly-check.md): match updates to approved second brain context and workflow; up to three tips, source, benefit and exercise, on request or weekly after one-time approval.
+- Dedicated work section on the interactive home page, documented in German and English.
+
 ## 23 December 2026 · Your Dot on the go and at your desktop
 
 - [One idea, three devices](guides/dot-on-the-go-and-desktop.md): a small watch, phone and desktop handoff exercise with a check, no extra connected app required.

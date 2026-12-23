@@ -15,10 +15,24 @@ GROUPS = (
     "Apps, Routinen und Gespräche",
     "Zusammenarbeit und eigene Werkzeuge",
     "Weitere Übungen und Vorlagen",
+    "Dein Dot im Berufsalltag",
 )
 # These entries have intentional short names. Unlisted new files are indexed
 # automatically; add them here only to change their name, order, or category.
 FEATURED = (
+    (5, "anleitungen/berufsalltag.md", "Dein Dot im Berufsalltag: Praxisübersicht", ""),
+    (5, "anleitungen/beruf/alltag.md", "Arbeitsorganisation", ""),
+    (5, "anleitungen/beruf/geschaeftsleitung.md", "Geschäftsleitung", ""),
+    (5, "anleitungen/beruf/abteilungsleitung.md", "Abteilungsleitung", ""),
+    (5, "anleitungen/beruf/vertrieb.md", "Vertrieb und Außendienst", ""),
+    (5, "anleitungen/beruf/einkauf.md", "Einkauf und Disposition", ""),
+    (5, "anleitungen/beruf/qm.md", "Qualitätsmanagement (QM)", ""),
+    (5, "anleitungen/beruf/lager.md", "Lager", ""),
+    (5, "anleitungen/beruf/fuhrpark.md", "Fuhrpark und Logistik", ""),
+    (5, "anleitungen/beruf/finanzen.md", "Finanzen und Backoffice", ""),
+    (5, "anleitungen/beruf/it.md", "IT", ""),
+    (5, "anleitungen/beruf/marketing.md", "Marketing und Kommunikation", ""),
+    (5, "anleitungen/beruf/personal.md", "Personal und Einarbeitung", ""),
     (0, "README.md", "Eine Idee in 30 Sekunden festhalten", "eine-idee-in-30-sekunden-festhalten"),
     (0, "START-HERE.md", "Startkarte für dich und deinen Dot", ""),
     (0, "vorlagen/startinterview.md", "Kennenlernen und Profil vertiefen", ""),
@@ -70,6 +84,19 @@ def headings(markdown):
 
 # Eligibility for the audience filters. New docs remain visible under All.
 AUDIENCES = {
+    "anleitungen/berufsalltag.md": "beginner advanced specialist",
+    "anleitungen/beruf/alltag.md": "beginner advanced specialist",
+    "anleitungen/beruf/geschaeftsleitung.md": "beginner advanced specialist",
+    "anleitungen/beruf/abteilungsleitung.md": "beginner advanced specialist",
+    "anleitungen/beruf/vertrieb.md": "beginner advanced specialist",
+    "anleitungen/beruf/einkauf.md": "beginner advanced specialist",
+    "anleitungen/beruf/qm.md": "beginner advanced specialist",
+    "anleitungen/beruf/lager.md": "beginner advanced specialist",
+    "anleitungen/beruf/fuhrpark.md": "beginner advanced specialist",
+    "anleitungen/beruf/finanzen.md": "beginner advanced specialist",
+    "anleitungen/beruf/it.md": "beginner advanced specialist",
+    "anleitungen/beruf/marketing.md": "beginner advanced specialist",
+    "anleitungen/beruf/personal.md": "beginner advanced specialist",
     "README.md": "beginner",
     "START-HERE.md": "beginner advanced specialist",
     "vorlagen/startinterview.md": "beginner",

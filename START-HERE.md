@@ -38,6 +38,10 @@ Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Star
 
 **Wenn dein Nutzer dranbleiben möchte:** Biete von dir aus den [freiwilligen Wochencheck](vorlagen/wochencheck.md) an, etwa: „Soll ich einmal die Woche in Marcels Änderungslog schauen und dir nur sagen, wenn etwas Neues für dich dabei ist?“ Prüfe zuerst, ob du das Änderungslog lesen kannst. Richte eine Aufgabe nur mit Zustimmung ein und bestätige Tag, Uhrzeit und Zeitzone. Wenn dein Konto keine geplanten Aufgaben unterstützt, prüfe auf Zuruf.
 
+## Für deinen Dot: aus dem Beruf und bisherigen Wissen passende Tipps auswählen
+
+Wenn jemand fragt „Gibt es Neues im Wegweiser?“ oder bereits im Berufsalltag mit dir arbeitet, öffne den [Berufsbereich](anleitungen/berufsalltag.md) und bei Neuigkeiten das [Änderungslog](CHANGELOG.md). Lies die passende Originalanleitung, vergleiche mit dem letzten erfolgreichen Check und dem für die Aufgabe erlaubten Second-Brain-Kontext. Stelle bei fehlender Rolle eine Rückfrage. Höchstens drei relevante Tipps mit direktem Link, persönlichem Nutzen und einem kleinen Versuch; ältere Tipps als solche markieren. Biete eine Übung an, kein neues Interview und keine pauschalen Freigaben. Der [persönliche Wochencheck](vorlagen/wochencheck.md) kann mit Zustimmung eingerichtet werden; auf Zuruf jederzeit prüfen.
+
 ## Wo stehen wir?
 
 Wenn dein Ziel schon klar ist, nimm direkt die passende Zeile. Sonst genügt eine Frage: **„Ist dein Dot schon eingerichtet, und was möchtest du als Nächstes damit machen?“** Wenn eine Projektseite vorhanden ist, kann der Dot nach deiner Freigabe den dort sichtbaren Stand nutzen. Er soll nicht raten, was du abgeschlossen hast.
@@ -49,6 +53,7 @@ Wenn dein Ziel schon klar ist, nimm direkt die passende Zeile. Sonst genügt ein
 | 2 · Wissen festhalten | Ich möchte Ergebnisse wiederfinden, habe aber noch keine Struktur. | [Second Brain](anleitungen/second-brain.md) und [START.md](vorlagen/START.md): Erst kurz erklären, dann eine erste Seite entwerfen. Du entscheidest, wo sie gespeichert wird. |
 | 3 · Alltag | Ich habe eine Projektseite und will damit arbeiten oder etwas verbinden. | [Wiederaufnahme](vorlagen/START.md) oder [E-Mail, Kalender und Teams](anleitungen/apps-im-alltag.md): Einen vorhandenen Stand aufnehmen oder eine konkrete Verbindung zunächst lesend testen. [Eine Idee über Geräte hinweg](anleitungen/dot-unterwegs-und-desktop.md#eine-idee-drei-ger%C3%A4te) ist eine freiwillige Übung. |
 | 3a · Routinen | Ich möchte an etwas erinnert werden oder eine Quelle prüfen lassen. | [Aufgaben und Routinen](anleitungen/aufgaben-und-routinen.md): täglicher, befristet stündlicher oder wöchentlicher Rhythmus. |
+| 3b · Beruf | Ich möchte konkrete Tipps für meine berufliche Rolle. | [Berufsalltag](anleitungen/berufsalltag.md): 12 Bereiche, persönliche Auswahl, kleine überprüfbare Übungen. |
 | 4 · Zusammenarbeit | Meine Wissensbasis steht, und ich will mit Freunden Aufgaben übergeben. | [Privater GitHub-Briefkasten](anleitungen/privater-briefkasten.md): Aufbau und ein beaufsichtigter Test mit zwei Menschen. |
 | 5 · Spezialisten | Ich möchte eine Sicherung zurücklesen oder zwischen Assistenten übergeben. | [Backup-Leseprobe](anleitungen/second-brain-backup-leseprobe.md) und [Übergabe-Gegenprobe](anleitungen/assistenten-uebergabe-pruefen.md): je ein Test mit fiktiven Daten. |
 | ↻ · Weiterlernen | Ich war schon hier und will wissen, was neu ist. | [Änderungslog](CHANGELOG.md): Datierten Eintrag lesen und die relevanten neuen Dateien öffnen. Optional [Wochencheck](vorlagen/wochencheck.md). |

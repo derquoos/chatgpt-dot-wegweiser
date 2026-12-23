@@ -16,6 +16,8 @@
 
 **Kein Technikprojekt nötig:** Ob Kita, Steuerkanzlei, Bank, Handwerk oder Ehrenamt: [Finde einen ersten Versuch für deinen Alltag](anleitungen/praxisfaelle.md), oder starte mit [drei kurzen Anfängerübungen](anleitungen/praxisfaelle.md#drei-%C3%BCbungen-f%C3%BCr-den-anfang).
 
+**Beruflich bereits im Einsatz?** [Dein Dot im Berufsalltag](anleitungen/berufsalltag.md): 36 Übungen in 12 Bereichen, inklusive QM, mit persönlichem Praxis- und Wochencheck.
+
 **Zum Ausprobieren:** „Ich arbeite nicht in der IT. Hilf mir, eine wiederkehrende Aufgabe aus meinem Alltag zu vereinfachen, ohne etwas zu installieren.“
 
 ### Nach dem ersten Erfolg: So kann das klingen

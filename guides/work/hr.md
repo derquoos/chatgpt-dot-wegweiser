@@ -1,0 +1,45 @@
+# HR and onboarding · Practical exercises for your Dot
+
+[Work overview](../workplace.md) · [Deutsch](../../anleitungen/beruf/personal.md)
+
+Start with **one** exercise (5–10 minutes). All inputs are fictional. Copy the block into your Dot; no apps, documents or actual company data needed. Check the answer against the example; then explain how your workflow differs without disclosing confidential details.
+
+**Boundaries:** No employee records, ratings, hiring, disciplinary or health decisions. Keep exercises fictional.
+
+## 1. First working week
+
+Copy prompt:
+
+> Fictional example: Day 1 introduction, day 2 application demo, day 3 practice; no named contact.
+>
+> Draft onboarding plan with a learning goal per day and a question. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** No invented person or time; learning goal instead of rating.
+
+## 2. FAQ for newcomers
+
+Copy prompt:
+
+> Fictional example: Request access from IT, clarify workspace with team lead; response time unknown.
+>
+> Draft three FAQ answers and flag unknowns. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** No guaranteed response time; no granting of access.
+
+## 3. Review a learning exercise
+
+Copy prompt:
+
+> Fictional example: Test person opened page but could not explain filter.
+>
+> Propose next learning exercise and check question, no personality profile. Use only this input. Separate evidence, assumption and unknown. Save, send and change nothing.
+
+**Check:** Filter understanding as learning goal, no suitability rating.
+
+## From trial to routine
+
+If the check passes, ask your Dot: ‘Which recurring task of mine fits this? Let's agree on one draft using approved data and a quality check.’ Verify account, workspace, actual access and organizational approval. If the source or access is unknown, stop rather than guess. Start read-only; a repo guide does not authorize actions or monitoring.
+
+If requested, keep only the reviewed working pattern in your private second brain: goal · input/source · output format · boundaries · check · next step. Review the draft first.
+
+[Return to work overview](../workplace.md) · [Personal weekly check](../../templates/weekly-check.md)

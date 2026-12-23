@@ -2,6 +2,12 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 23. Dezember 2026 · Dein Dot im Berufsalltag
+
+- Neue [Praxisbibliothek](anleitungen/berufsalltag.md) mit 36 fiktiven Übungen für 12 Arbeitsbereiche: Arbeitsorganisation, Geschäftsleitung, Abteilungsleitung, Vertrieb, Einkauf, QM, Lager, Fuhrpark, Finanzen, IT, Marketing und Einarbeitung.
+- [Persönlicher Wochencheck](vorlagen/wochencheck.md): Neuigkeiten mit freigegebenem Second-Brain-Kontext und Arbeitsweise abgleichen; max. drei Tipps, Quelle, Nutzen und Übung, auf Zuruf oder nach einmaliger Zustimmung wöchentlich.
+- Eigener Berufsbereich auf der interaktiven Startseite, Deutsch und Englisch dokumentiert.
+
 ## 23. Dezember 2026 · Dein Dot unterwegs und am Desktop
 
 - [Eine Idee, drei Geräte](anleitungen/dot-unterwegs-und-desktop.md): kleine Übung zum Wechsel zwischen Uhr, Handy und Rechner, mit Gegenprobe und ohne zusätzliche App-Verbindung.

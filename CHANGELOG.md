@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 24. Dezember 2026 · Aus Fehlern lernen
+
+- Neue [Lernnotiz im Second Brain](anleitungen/second-brain.md#aus-fehlern-lernen-eine-lernnotiz-f%C3%BCr-den-n%C3%A4chsten-versuch): Kopierprompt, fiktives Berichtsbeispiel und Gegenprobe mit einem neuen Fall. Ursachen, bestätigte Lösung und nächste Prüfung getrennt festhalten; nur nach Freigabe privat speichern.
+- Im Berufsalltag und im HTML-Wegweiser verlinkt; Deutsch und Englisch. Die 92 berufsspezifischen Übungen bleiben unverändert.
+
 ## 23. Dezember 2026 · Berufspraxis vertieft
 
 - Die [Berufspraxis](anleitungen/berufsalltag.md) wächst von 36 auf **92 Übungen in 13 Arbeitsbereichen**. 56 neue Beispiele, u. a. Lieferanten- und Qualitätsnachweise, Angebotsbedarf, Kapazitätsberechnung, Unterschiede in Berichtsdaten, Versionsprüfung, Fachabnahme und ein eigener Kundenservice-Bereich.

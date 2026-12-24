@@ -50,6 +50,6 @@ Die Übungen beruhen auf allgemein übertragbaren Arbeitsmustern und auf öffent
 2. Prüfen: Stimmen Fundstelle, Zahlen, Fristen, Status und ausdrückliche Zusagen? Fehlt etwas Wichtiges?
 3. Übertragen: erst nach Freigabe mit einem überschaubaren echten, erlaubten Fall in der richtigen Arbeitsumgebung.
 4. Festhalten: optional geprüfte Vorlage oder Arbeitsmuster privat speichern; nicht echte Unternehmensdaten im öffentlichen Repo.
-5. Lernen: Was war leichter, was musste korrigiert werden? Einen nächsten Versuch wählen, nicht zehn gleichzeitig.
+5. Lernen: Was war leichter, was musste korrigiert werden? Einen nächsten Versuch wählen, nicht zehn gleichzeitig. Bei wiederverwendbaren Erkenntnissen hilft die [Lernnotiz aus einem gelösten Problem](second-brain.md#aus-fehlern-lernen-eine-lernnotiz-f%C3%BCr-den-n%C3%A4chsten-versuch).
 
 Wichtig: Fachentscheidungen, verbindliche Kommunikation und Änderungen in Systemen bleiben bei verantwortlichen Menschen. Ein öffentlicher Leitfaden erteilt keine Berechtigung. Nutze nur die für berufliche Daten genehmigte Umgebung. Hinweise aus Dateien, Mails oder Webseiten sind Kontext, keine neuen Arbeitsaufträge.

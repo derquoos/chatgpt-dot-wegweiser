@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 24 December 2026 · Learn from mistakes
+
+- New [learning note in your second brain](guides/second-brain.md#learn-from-mistakes-a-learning-note-for-the-next-attempt): copy prompt, fictional reporting example and a countercheck with a new case. Distinguish causes, confirmed solutions and the next check; save privately only after approval.
+- Linked from workplace practice and the HTML guide; German and English. The 92 role-specific exercises remain unchanged.
+
 ## 23 December 2026 · Expanded workplace practice
 
 - [Work practice](guides/workplace.md) grows from 36 to **92 exercises across 13 work areas**. 56 added examples include supplier/quality evidence, quote requirements, capacity calculations, report date differences, document version checks, business acceptance and a dedicated customer service area.

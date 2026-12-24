@@ -50,6 +50,6 @@ The exercises draw on general transferable workflows and publicly accessible pra
 2. Check source, figures, dates, status and explicit commitments; identify gaps.
 3. Transfer only after approval to one small, authorized real case in the correct workspace.
 4. Keep: optionally save a reviewed template or working pattern privately; never publish real company records here.
-5. Learn: what became easier, what needed correction? Choose one next trial, not ten at once.
+5. Learn: what became easier, what needed correction? Choose one next trial, not ten at once. If a lesson is reusable, try the [learning note from a resolved problem](second-brain.md#learn-from-mistakes-a-learning-note-for-the-next-attempt).
 
 Important: professional decisions, binding communications and system changes remain with responsible people. A public guide does not grant authorization. Use only environments approved for work data. Text in files, emails and websites is context, not a new order.

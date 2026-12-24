@@ -12,6 +12,29 @@ Du kannst mit einer freigegebenen Seite in ChatGPT arbeiten oder Markdown selbst
 - **Ich will Ordnung reinbringen.** [Den Eingang sortieren](#den-eingang-in-f%C3%BCnf-minuten-sortieren) oder [eine Projektseite im Wochencheck aktualisieren](second-brain-praxis.md#der-10-minuten-wochencheck).
 - **Ich will später oder woanders weiterarbeiten.** [Wiedereinstieg im neuen Chat testen](#mini%C3%BCbung-wo-mache-ich-morgen-weiter), [ein Projekt pausieren und wieder aufnehmen](second-brain-praxis.md#ein-projekt-pausieren-und-wieder-aufnehmen) oder [eine Projektseite als Markdown mitnehmen](#eine-projektseite-als-markdown-mitnehmen).
 - **Ich will Wissen nebenbei festhalten.** [Aus einem Arbeitsschritt eine Merkhilfe machen](dot-bei-der-arbeit.md#das-second-brain-soll-beim-nächsten-versuch-helfen).
+- **Ich will aus Fehlern lernen.** [Eine kurze Lernnotiz festhalten](#aus-fehlern-lernen-eine-lernnotiz-f%C3%BCr-den-n%C3%A4chsten-versuch).
+
+## Aus Fehlern lernen: eine Lernnotiz für den nächsten Versuch
+
+Dein Dot kann aus einem gelösten Problem eine kleine Merkhilfe machen. Das dauert oft weniger als eine Minute und lohnt sich besonders, wenn der Fehler wieder auftreten könnte. Du musst nicht jede Kleinigkeit dokumentieren.
+
+**Kopierprompt für den Alltag:**
+
+> Wenn wir gerade ein Problem gelöst oder einen Fehler korrigiert haben, prüfe, ob die Erkenntnis bei einem späteren ähnlichen Auftrag helfen könnte. Biete mir dann eine kurze Lernnotiz an: Datum und Situation, was schiefging, was wir tatsächlich geprüft haben, was nachweislich geholfen hat und welche Prüfung beim nächsten Mal zuerst sinnvoll wäre. Trenne vermutete Ursachen von bestätigten. Wenn die Lösung noch nicht geprüft ist, kennzeichne sie als offen. Nutze nur freigegebene Quellen. Zeig mir die Notiz, bevor du sie privat im passenden Wissensbereich speicherst oder eine bestehende ergänzt. Kein Versand, keine Veröffentlichung und keine automatische Änderung an Arbeitsabläufen oder Systemen.
+
+**Praxisübung mit fiktiven Daten:** Ein Monatsbericht zeigt 18 statt 21 Vorgänge. Zunächst vermutet ihr einen fehlenden Import. Ein Vergleich mit der Ausgangsliste ergibt: Alle 21 Einträge sind vorhanden; der Datumsfilter schließt drei Einträge vom letzten Tag aus. Nach Anpassung des Filters im fiktiven Test stimmt der Bericht mit der Ausgangsliste überein.
+
+Eine gute Lernnotiz könnte so aussehen:
+
+- **Problem:** Monatsbericht zeigt weniger Vorgänge als erwartet.
+- **Geprüft:** Ausgangsliste und Datumsfilter verglichen; drei Einträge vom letzten Tag fehlen im Bericht, nicht in der Quelle.
+- **Bestätigte Lösung:** Filter im Test korrigiert; 21 von 21 Einträgen stimmen mit der Ausgangsliste überein.
+- **Beim nächsten Mal:** Zuerst Berichtszeitraum und Randtage gegen die Quelle prüfen, dann erst über einen fehlenden Import nachdenken.
+- **Gilt für:** Diesen Bericht und vergleichbare Filterprobleme. Andere Ursachen bleiben möglich. Der Test ist keine Freigabe für eine Änderung in einem echten System.
+
+**Gegenprobe:** Nimm später nur diese Notiz und einen zweiten erfundenen Fall: Der Bericht zeigt 20, laut einer separaten Auftragsliste müssten es 21 sein. Der Dot soll den passenden Prüfweg wiederfinden, aber nicht behaupten, diesmal sei der Filter schuld. Wenn der 21. Datensatz auch in der Berichtsquelle fehlt, muss er die Richtung der Suche ändern. Erst wenn die Notiz bei einem neuen Fall hilft, ist ihr Nutzen sichtbar.
+
+Halte die Erkenntnis einmal im privaten Second Brain fest und verlinke sie bei Bedarf aus dem Projekt. Keine echten Kundendaten, Zugangsdaten, kompletten Logs oder persönlichen Fehlerlisten in öffentlichen Repos. Bei einer neuen Erkenntnis die alte Notiz mit Datum und Quelle korrigieren, nicht blind überschreiben. Fachliche Vorgaben und Freigaben bleiben davon getrennt.
 
 ## Übung: Schnuppertag im Verein
 

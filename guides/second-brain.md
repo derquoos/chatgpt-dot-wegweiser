@@ -12,6 +12,29 @@ Use an accessible project page in ChatGPT or save Markdown in a folder yourself.
 - **I want to get organized.** [Sort your inbox](#sort-your-inbox-in-five-minutes) or [update a project page in the weekly review](second-brain-worked-example.md#the-10-minute-weekly-review).
 - **I want to pick this up later or somewhere else.** [Test a fresh-chat restart](#mini-exercise-where-do-i-pick-up-tomorrow), [pause a project and pick it up again](second-brain-worked-example.md#pause-a-project-and-pick-it-up-again) or [take a project page with you as Markdown](#take-a-project-page-with-you-as-markdown).
 - **I want to capture knowledge as I work.** [Turn one step into a quick reference](dot-at-work.md#make-your-second-brain-useful-on-the-next-attempt).
+- **I want to learn from mistakes.** [Keep a short learning note](#learn-from-mistakes-a-learning-note-for-the-next-attempt).
+
+## Learn from mistakes: a learning note for the next attempt
+
+Your Dot can turn a resolved problem into a small reference note. It often takes less than a minute and is especially useful if the error might recur. You don't need to document every little thing.
+
+**Copy prompt for everyday work:**
+
+> When we've resolved a problem or corrected a mistake, consider whether the lesson could help with a later, similar task. If so, offer a brief learning note: date and situation, what went wrong, what we actually checked, what demonstrably helped, and what to check first next time. Distinguish suspected causes from confirmed ones. If the solution hasn't been verified, mark it as open. Use only approved sources. Show me the note before saving it in the appropriate private knowledge area or updating an existing note. No sending, publishing, or automatic changes to workflows or systems.
+
+**Practice exercise with fictional data:** A monthly report shows 18 records instead of 21. Initially you suspect a missing import. Comparing the report with the source list shows that all 21 records exist; the date filter excludes three records from the last day. After adjusting the filter in the fictional test, the report matches the source list.
+
+A useful learning note could look like this:
+
+- **Problem:** The monthly report shows fewer records than expected.
+- **Checked:** Compared the source list and date filter; three last-day records are missing from the report, not from the source.
+- **Confirmed solution:** Corrected the filter in the test; all 21 records match the source list.
+- **Next time:** First check the report date range and boundary dates against the source, then consider a missing import.
+- **Scope:** This report and similar filter problems. Other causes remain possible. The test does not authorize changes to a real system.
+
+**Countercheck:** Later, use only this note and a second fictional case: the report shows 20, while a separate order list indicates there should be 21. Your Dot should retrieve the relevant check but must not assume the filter is responsible this time. If the twenty-first record is also missing from the report's underlying source, it should change the direction of the investigation. The note demonstrates its value only when it helps with a new case.
+
+Keep the lesson once in your private second brain and link to it from the project when useful. No real customer data, credentials, full logs or personal error lists in public repositories. If you learn something new, correct the old note with a date and source instead of blindly overwriting it. Keep official requirements and approvals separate.
 
 ## Exercise: a club open day
 

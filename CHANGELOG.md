@@ -2,6 +2,11 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 25. Dezember 2026 · Zwei Wegweiser, gemeinsames Wissen
+
+- Eigenständiger [Muse-Wegweiser](muse/README.md) neu, inklusive [Startkarte](muse/START-HERE.md), Spaces, Social Media/Datenschutz, Network/Mail und sicheren Übergaben. Deutsch und Englisch, fiktive Praxisfälle.
+- [Gemeinsame Methoden](methoden/README.md) verlinken bestehende Vorlagen, keine doppelte Wissenspflege. [Muse-Web-Einstieg](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/) und bisheriger Dot-Einstieg bleiben getrennt. Bestehende Dot-Anleitungen und 92 Übungen unverändert.
+
 ## 24. Dezember 2026 · Aus Fehlern lernen
 
 - Neue [Lernnotiz im Second Brain](anleitungen/second-brain.md#aus-fehlern-lernen-eine-lernnotiz-f%C3%BCr-den-n%C3%A4chsten-versuch): Kopierprompt, fiktives Berichtsbeispiel und Gegenprobe mit einem neuen Fall. Ursachen, bestätigte Lösung und nächste Prüfung getrennt festhalten; nur nach Freigabe privat speichern.

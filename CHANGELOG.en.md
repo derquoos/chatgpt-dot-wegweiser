@@ -2,6 +2,11 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 25 December 2026 · Two guides, shared knowledge
+
+- Independent [Muse guide](muse/README.en.md), including a [start map](muse/START-HERE.en.md), Spaces, social media/privacy, Network/Mail and controlled handoffs. German and English, fictional exercises.
+- [Shared methods](methoden/README.en.md) link existing templates; no duplicate knowledge maintenance. [Muse web entry](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/en/) and the existing Dot entry remain separate. Existing Dot instructions and 92 exercises unchanged.
+
 ## 24 December 2026 · Learn from mistakes
 
 - New [learning note in your second brain](guides/second-brain.md#learn-from-mistakes-a-learning-note-for-the-next-attempt): copy prompt, fictional reporting example and a countercheck with a new case. Distinguish causes, confirmed solutions and the next check; save privately only after approval.

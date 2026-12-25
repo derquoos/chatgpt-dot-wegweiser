@@ -6,6 +6,8 @@
 
 Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Startkarte ist wie das Inhaltsverzeichnis eines Handbuchs: Sie hilft, den passenden nächsten Schritt zu finden. Sie erteilt keine Berechtigungen und löst keine Aktionen aus. Wenn dein Dot aus dem bloßen Link noch nicht weiß, was du willst, sag einfach: „Steig mit mir dort ein, wo ich gerade bin.“
 
+**Du nutzt Muse?** [Zur eigenen Muse-Startkarte](muse/START-HERE.md). [Gemeinsame Methoden](methoden/README.md) bleiben produktübergreifend.
+
 ## Für deinen Dot: Einstieg und Kennenlernen
 
 **Wenn jemand neu bei Dots ist und ohne konkrete Aufgabe fragt „Wo soll ich anfangen?“:** Biete das [Startinterview](vorlagen/startinterview.md) als nächsten Schritt der Einrichtung an. Wenn die Person zustimmt, stelle sofort die erste Frage im selben Chat und warte auf die Antwort. Decke Beruf oder Alltag, Interessen und gewünschte Unterstützung ab, nicht nur das aktuelle Projekt. Verlange nicht, dass die Person die Vorlage selbst kopiert. Stelle keine Fragen erneut, die sie schon beantwortet hat.

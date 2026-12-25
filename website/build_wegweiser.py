@@ -177,6 +177,12 @@ def main():
     page = render(template, args.root)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(page, encoding="utf-8")
+    # Same repository, separately addressable Muse entry pages.
+    for source, relative in (("muse.de.html", "muse/index.html"), ("muse.en.html", "muse/en/index.html")):
+        content = (args.root / "website" / source).read_text(encoding="utf-8")
+        target = args.output.parent / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(content, encoding="utf-8")
     print(f"{page.count('class=' + chr(34) + 'catalog-guide' + chr(34))} Haupteinstiege gebaut.")
 
 if __name__ == "__main__":

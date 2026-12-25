@@ -10,6 +10,8 @@
 
 **[Interactive guide (in German)](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · For the English onboarding steps, use the [start map](START-HERE.en.md).
 
+**New: [Muse guide](muse/README.en.md)** · Separate [Muse entry](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/en/) in this repository. [Shared methods](methoden/README.en.md) for both assistants.
+
 ## Quick start: give your Dot the link
 
 **Give your Dot [this repository link](https://github.com/derquoos/chatgpt-dot-wegweiser) and ask: “Where should I start?”** The [start map](START-HERE.en.md) helps it find the right file if it can access the repo. No need to paste a series of prompts.

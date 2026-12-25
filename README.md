@@ -8,6 +8,8 @@
 
 **[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.
 
+**Neu: [Muse-Wegweiser](muse/README.md)** · Eigenständiger [Muse-Einstieg](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/) im selben Repo. [Gemeinsame Methoden](methoden/README.md) für beide Assistenten.
+
 ## Schnellstart: Gib deinem Dot den Link
 
 **Gib deinem Dot [diesen Repo-Link](https://github.com/derquoos/chatgpt-dot-wegweiser) und frag ihn: „Wo soll ich anfangen?“** Mit der [Startkarte](START-HERE.md) findet er die passende Datei, wenn er das Repo öffnen kann. Du musst nicht jede Vorlage einzeln kopieren.

@@ -6,6 +6,8 @@
 
 Du brauchst nicht mehrere Assistenten. Wenn du sie bewusst nutzen möchtest, lege fest, wer dein führendes Wissen pflegt, wer welche Entwürfe bearbeitet und wer Ergebnisse prüft. Du entscheidest über die Aktionen und geteilten Informationen. Beispiele: ein Hauptassistent für Ideen und Projektplanung, eine Muse für einen klar begrenzten kreativen Bereich, eine weitere KI für eine unabhängige Prüfung. Keine ganze private Wissensbasis kopieren.
 
+[Zwei Assistenten, ein Wissensstand](../methoden/README.md#zwei-assistenten-ein-wissensstand): ein vollständiger E-Mail-Test mit Arbeitsübergabe, Rückmeldung und anschließender freiwilliger Routine.
+
 ## Muse Network
 
 [Meta hat Muse Network am 21. Dezember vorgestellt](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/). Es ist ein Weg für Muses, mit erlaubten Kontakten zusammenzuarbeiten. Eine Verbindung muss jeweils bestätigt und aufgabenbezogen begrenzt werden. Der andere Agent und sein Besitzer können geteilte Informationen sehen; deren Datenkontrollen ebenfalls beachten. **Kein Nachweis einer direkten Verbindung zu ChatGPT Dot, Claude oder anderen Produkten.** [Offizielle Network-Hilfe](https://www.meta.com/help/superintelligence/1657127015639799/).

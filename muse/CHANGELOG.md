@@ -2,6 +2,10 @@
 
 [Startkarte](START-HERE.md) · [English](CHANGELOG.en.md) · [Gesamtes Repo-Änderungslog](../CHANGELOG.md)
 
+## 25. Dezember 2026 · Zusammenarbeit mehrerer Assistenten
+
+- Neuer [gemeinsamer Praxisfall](../methoden/README.md#zwei-assistenten-ein-wissensstand): klare Rollen, E-Mail-Übergabe, Rückmeldung und getrennt geprüfte Routinen.
+
 ## 25. Dezember 2026 · Freds neues Erscheinungsbild
 
 - Dunkles, modernes Fred-Porträt in beiden Muse-Sprachversionen und der gemeinsamen Repo-Übersicht; Charakter und Aufgaben unverändert.

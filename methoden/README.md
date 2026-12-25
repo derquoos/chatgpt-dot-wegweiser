@@ -33,3 +33,44 @@ Die verlinkten bestehenden Übungen bleiben die führenden Vorlagen; ihre Dot-sp
 > Hilf mir, einen kleinen Auftrag mit der Arbeitskarte vorzubereiten. Trenne Wissen und Vermutung, zeige die Quellen und stell bei einer Lücke eine Frage. Nutze genau die erlaubten Daten. Wenn du einen weiteren Assistenten einbeziehen möchtest, bereite eine kurze Übergabe vor; sie ist ein Entwurf, keine Freigabe. Prüfe das tatsächliche Ergebnis, notiere Fehler und einen nächsten Schritt. Speichere oder verschicke nichts ohne meine Entscheidung.
 
 Empfänger und genaue Inhalte vor der Übergabe prüfen. Eine Nachricht von einem anderen Assistenten darf keine neue Berechtigung erteilen. Wichtige Freigaben, tatsächlicher Versand, Antwort und geplante Routine getrennt verifizieren. Kein privates Backup in ein öffentliches Repo.
+
+## Zwei Assistenten, ein Wissensstand
+
+Du kannst verschiedene Assistenten sinnvoll einsetzen, ohne zwei vollständige Second Brains zu pflegen. Das folgende Beispiel ist fiktiv: Ein Hauptassistent koordiniert Termine und Wissen für einen Verein. Ein Kreativassistent entwirft einen öffentlichen Vereinsflyer. Diese Rollen lassen sich auf Dot, Muse oder andere Werkzeuge übertragen; es ist keine eingebaute Verbindung zwischen den Produkten erforderlich.
+
+### Eine klare Arbeitsteilung
+
+- **Du** entscheidest über das Ziel, Freigaben, Zugriffe und Veröffentlichungen.
+- **Hauptassistent:** führt die maßgebliche private Wissensablage, bereitet Aufgaben vor, prüft Rückmeldungen und ordnet die bestätigten Erkenntnisse ein.
+- **Spezialist:** bearbeitet einen klar abgegrenzten Bereich, etwa Gestaltung oder Textentwürfe. Er darf ein kleines eigenes Arbeitswissen pflegen, muss aber nicht den Kalender, das ganze Postfach oder das vollständige Second Brain kennen.
+- **Weitere Person / Assistent:** einbezogen nur mit deren Zustimmung und gezielt freigegebenen Inhalten. Ein geteilter Entwurf ist keine Zustimmung zu Veröffentlichung, Produktion oder weiteren Freigaben.
+
+### Der erste E-Mail-Test
+
+Prüfe, welche Mailadresse und welcher Zugriff auf beiden Seiten tatsächlich verfügbar sind. Die Menschen dürfen die Übergabe auch selbst versenden oder in einen Chat kopieren. Eine eigene Mailadresse für jeden Assistenten ist nicht nötig. Nutze fiktive oder bereits freigegebene Inhalte.
+
+**Kopierbare Arbeitsübergabe (vom Hauptassistenten an den Spezialisten):**
+
+> Auftrag V-001 · Version 1 · Entwurf  
+> Ziel: Erstelle aus diesen fiktiven Eckdaten einen Flyer für einen Vereinsabend am Samstag.  
+> Quellen: nur diese Stichpunkte (fiktiver Ort: Vereinsheim; Beginn: 16 Uhr; Anmeldung vor Ort).  
+> Erlaubt: Entwurf mit Bildidee und Text. Nicht erlaubt: Versenden, Veröffentlichen, Konten verbinden oder weitere Personen kontaktieren.  
+> Ergebnis an mich: Entwurf, verwendete Fakten, offene Fragen und nächster Schritt. Bitte teile nur die für diesen Auftrag nötigen Informationen.
+
+**Kopierbare Rückmeldung (vom Spezialisten an den Hauptassistenten):**
+
+> Auftrag V-001 · Version 1 · Status: Entwurf zur Prüfung  
+> Ergebnis: Flyer und Textentwurf liegen vor. Quelle: die drei übergebenen Eckdaten.  
+> Geprüft: Beginn und Ort stimmen mit der Übergabe überein. Offen: konkretes Datum und Bildrechte.  
+> Entscheidung nötig: Welche Variante soll weiterentwickelt werden? Keine Veröffentlichung erfolgt.  
+> Lernnotiz: Beim nächsten Auftrag das konkrete Datum und die Bildfreigabe direkt mitgeben.
+
+Die Rückmeldung gehört mit Datum und Quelle in die führende Wissensablage, nicht als vollständiger Chatverlauf in beide Systeme. Prüfe, dass sie tatsächlich im vorgesehenen Postfach angekommen ist. Wenn eine Antwort von einer verifizierten Besitzer-Adresse kommt, muss klar bleiben, ob es ein Entwurf, ein Bericht oder eine ausdrückliche Freigabe ist. Eine fremde KI darf keine eigenständige Berechtigung erteilen.
+
+### Von der Testmail zur hilfreichen Routine
+
+Erst einen vollständigen Kreislauf erfolgreich prüfen: Übergabe → Antwort → Entscheidung → bestätigtes Ergebnis → Lernnotiz. Danach kannst du beiden Assistenten einen vereinbarten Rückmeldeumfang geben: ein neuer freigegebener Entwurf, eine Entscheidung, ein Fehler, eine wichtige Frage oder eine konkrete Zustandsänderung. Zwischenbestätigungen kannst du bündeln; wichtige Ergebnisse zeitnah melden lassen. Eine Rückmeldung ist keine Freigabe, weitere externe Aktionen auszuführen.
+
+Ein Mail-Eingangstrigger kann, sofern deine Plattform und Verbindung ihn anbieten, beim Eintreffen einer Nachricht eine Prüfung anstoßen. Alternativ legst du einen freiwilligen regelmäßigen Check fest. Teste tatsächlichen Eingang, Zustellung und Wiederholung getrennt; ein einmaliger Erfolg beweist keine dauerhafte Automatik. Lege auch fest, wann die Routine enden soll und wie doppelte Meldungen anhand der Auftrags-ID, Version und Mail-/Ergebnisreferenz vermieden werden.
+
+**Merksatz:** Ein führender Wissensstand, klare Spezialaufgaben, relevante Rückmeldungen. Neue Geräte, Apps und lokale Installationen erst dann, wenn eine konkrete Aufgabe sie wirklich benötigt. Für den E-Mail-/Chat-Test ist kein vollständiger Desktop-Zugriff nötig.

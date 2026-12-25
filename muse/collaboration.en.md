@@ -6,6 +6,8 @@
 
 You do not need multiple assistants. If you choose to use them, define who maintains authoritative knowledge, who prepares drafts and who checks results. You decide what is shared and which actions happen. A main assistant might plan projects, Muse might handle a narrowly scoped creative task, and another AI might independently check an answer. Do not copy an entire private knowledge base.
 
+[Two assistants, one knowledge base](../methoden/README.en.md#two-assistants-one-knowledge-base): a complete email-based trial with handoff, report and an optional follow-up routine.
+
 ## Muse Network
 
 [Meta introduced Muse Network on December 21](https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/). It is designed to let Muses collaborate through authorized connections. Confirm connections and limit them to the task. The other agent and owner may see shared information; consider their data controls. **This is not evidence of a direct link to ChatGPT Dot, Claude or other tools.** [Official Network help](https://www.meta.com/help/superintelligence/1657127015639799/).

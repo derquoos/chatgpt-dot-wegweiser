@@ -2,6 +2,10 @@
 
 [Start map](START-HERE.en.md) · [Deutsch](CHANGELOG.md) · [Repository-wide changelog](../CHANGELOG.en.md)
 
+## 25 December 2026 · Working with multiple assistants
+
+- New [shared practical case](../methoden/README.en.md#two-assistants-one-knowledge-base): clear roles, email handoff, reporting and separately verified routines.
+
 ## 25 December 2026 · Fred's new look
 
 - A dark, modern Fred portrait on both Muse language versions and the shared repository overview; character and role unchanged.

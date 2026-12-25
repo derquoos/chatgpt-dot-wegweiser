@@ -14,6 +14,8 @@
 
 Choose either assistant. [Shared methods](methoden/README.en.md) explain knowledge management, checking results and learning from mistakes once for both. [Muse in German](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/).
 
+**New: [Two assistants, one knowledge base](methoden/README.en.md#two-assistants-one-knowledge-base)** – a practical email handoff, report and approval boundaries for a main assistant and specialist.
+
 ## ChatGPT Dot – a practical guide
 
 **[Interactive guide (in German)](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · For the English onboarding steps, use the [start map](START-HERE.en.md).

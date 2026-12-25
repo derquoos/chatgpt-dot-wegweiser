@@ -12,6 +12,8 @@
 
 Wähle deinen Assistenten. [Gemeinsame Methoden](methoden/README.md) erklären Wissenspflege, Prüfungen und Lernen aus Fehlern einmal für beide. [Muse auf Englisch](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/en/).
 
+**Neu: [Zwei Assistenten, ein Wissensstand](methoden/README.md#zwei-assistenten-ein-wissensstand)** – konkrete E-Mail-Übergabe, Rückmeldung und Freigabegrenzen für Hauptassistent und Spezialist.
+
 ## ChatGPT Dot – der Wegweiser
 
 **[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.

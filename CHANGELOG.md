@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 25. Dezember 2026 · Zwei Assistenten, ein Wissensstand
+
+- Gemeinsames [Praxis-Kapitel](methoden/README.md#zwei-assistenten-ein-wissensstand) mit E-Mail-Übergabe, Rückmeldung, Freigaben und optionaler geprüfter Routine. Beide Wegweiser verlinken dieselbe Methode.
+
 ## 25. Dezember 2026 · Muse-Praxis-Beta
 
 - Gestaltete Muse-Kapitel, Fallback-Startprompt, Connectors, Glossar, offizielle Quellen und Fortschrittscheck. Details im [Muse-Änderungslog](muse/CHANGELOG.md).

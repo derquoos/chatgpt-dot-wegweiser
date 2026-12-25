@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 25 December 2026 · Two assistants, one knowledge base
+
+- Shared [practical chapter](methoden/README.en.md#two-assistants-one-knowledge-base) with email handoffs, reporting, approvals and optional verified routines. Both guides link the same method.
+
 ## 25 December 2026 · Muse beta revision
 
 - Improved Muse web chapters, first-use fallback, connectors, glossary, official sources and checklist. Details in the [Muse-only changelog](muse/CHANGELOG.en.md).

@@ -6,6 +6,7 @@
 
 - Eigenständiger [Muse-Wegweiser](muse/README.md) neu, inklusive [Startkarte](muse/START-HERE.md), Spaces, Social Media/Datenschutz, Network/Mail und sicheren Übergaben. Deutsch und Englisch, fiktive Praxisfälle.
 - [Gemeinsame Methoden](methoden/README.md) verlinken bestehende Vorlagen, keine doppelte Wissenspflege. [Muse-Web-Einstieg](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/) und bisheriger Dot-Einstieg bleiben getrennt. Bestehende Dot-Anleitungen und 92 Übungen unverändert.
+- Eigenes freigegebenes Fred-Maskottchen im Muse-Web-Einstieg (DE/EN); BoB bleibt auf der Dot-Seite.
 
 ## 24. Dezember 2026 · Aus Fehlern lernen
 

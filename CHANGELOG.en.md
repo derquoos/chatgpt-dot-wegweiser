@@ -6,6 +6,7 @@
 
 - Independent [Muse guide](muse/README.en.md), including a [start map](muse/START-HERE.en.md), Spaces, social media/privacy, Network/Mail and controlled handoffs. German and English, fictional exercises.
 - [Shared methods](methoden/README.en.md) link existing templates; no duplicate knowledge maintenance. [Muse web entry](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/en/) and the existing Dot entry remain separate. Existing Dot instructions and 92 exercises unchanged.
+- Approved separate Fred mascot on the Muse web entry (DE/EN); BoB remains on the Dot page.
 
 ## 24 December 2026 · Learn from mistakes
 

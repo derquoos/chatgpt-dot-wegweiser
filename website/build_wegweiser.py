@@ -5,6 +5,7 @@ import argparse
 import html
 from pathlib import Path
 import re
+import shutil
 from urllib.parse import quote
 
 REPO = "https://github.com/derquoos/chatgpt-dot-wegweiser/blob/main/"
@@ -183,6 +184,7 @@ def main():
         target = args.output.parent / relative
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(content, encoding="utf-8")
+    shutil.copyfile(args.root / "website/fred-mascot.jpg", args.output.parent / "muse/fred-mascot.jpg")
     print(f"{page.count('class=' + chr(34) + 'catalog-guide' + chr(34))} Haupteinstiege gebaut.")
 
 if __name__ == "__main__":

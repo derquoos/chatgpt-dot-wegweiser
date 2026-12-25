@@ -2,15 +2,21 @@
 
 <p align="center">Every good idea deserves a project.</p>
 
-## ChatGPT Dot – a practical guide
-
 [Deutsch](README.md) · [English](README.en.md)
 
-![ChatGPT Dot guide: BoB at an AI interface, signed derquoos](assets/bob-titelbild.jpg)
+## Two guides, one knowledge base
+
+| ChatGPT Dot · BoB | Muse · Fred |
+| --- | --- |
+| <img src="assets/bob-titelbild.jpg" width="220" alt="BoB, Dot guide"> | <img src="website/fred-mascot.jpg" width="150" alt="Fred, Muse guide"> |
+| [**Open Dot guide** (interactive, German)](https://derquoos.github.io/chatgpt-dot-wegweiser/) | [**Open Muse guide** (interactive, English)](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/en/) |
+| [Dot start map (EN)](START-HERE.en.md) | [Muse documentation and start map (EN)](muse/README.en.md) |
+
+Choose either assistant. [Shared methods](methoden/README.en.md) explain knowledge management, checking results and learning from mistakes once for both. [Muse in German](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/).
+
+## ChatGPT Dot – a practical guide
 
 **[Interactive guide (in German)](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · For the English onboarding steps, use the [start map](START-HERE.en.md).
-
-**New: [Muse guide](muse/README.en.md)** · Separate [Muse entry](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/en/) in this repository. [Shared methods](methoden/README.en.md) for both assistants.
 
 ## Quick start: give your Dot the link
 

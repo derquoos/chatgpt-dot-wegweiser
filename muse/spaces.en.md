@@ -8,6 +8,14 @@ A second brain is intentionally maintained knowledge, not every chat. Start with
 
 Muse describes Spaces as customized small apps or views. Some use a backend service to persist entries; others may not. Reopen the app to verify that information remains. A Space is **not automatically your complete memory** or backup. [Meta Spaces help](https://www.meta.com/help/superintelligence/2074655449783957/).
 
+## Mini procedure in Muse
+
+You need an available Muse account. The provider documents a Spaces area with a creation option, or you can describe a new view in chat. Start with a fictional checklist, open the resulting view and test save, close and reopen. If the area or persistence is unavailable, use a plain private note in chat or an intentionally saved file; do not share. Labels and menu placement may differ by device and version.
+
+For deliberate private sharing, Meta documents a three-dot Space menu with an invitation option. Verify person and role before confirming. The person's menu lets you reduce permission or remove a collaborator. Stop any web publication separately through link-sharing controls and verify both states. Export or otherwise preserve your own wanted data before deleting; copied data held by others does not disappear. [Spaces help](https://www.meta.com/help/superintelligence/2074655449783957/) · [Manage data](https://www.meta.com/de-de/help/superintelligence/2225571704857152/).
+
+**Export and deletion:** Meta documents Settings → Data controls → download your Muse data. Confirm only if you intend to export and open a copy to check it. The Library provides access to individual saved files. A complete reset under Data controls is irreversible and inappropriate for a single correction. Export does not prove complete restoration. [Official data help (DE)](https://www.meta.com/de-de/help/superintelligence/2225571704857152/).
+
 ## First private knowledge page
 
 > Draft a private Space called “How I work”. Three fields: finding with date and source, decision, next step. Entries should be available after closing and reopening. Use only these three fictional notes: “Confirm dates first”, “Check the correction”, “Try a new example next week”. Explain storage and permissions. Do not publish, share, connect or read any other data.

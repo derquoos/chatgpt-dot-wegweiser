@@ -11,9 +11,11 @@ Muse is Meta's personal AI agent. This independent guide helps you start with on
 ## Pick your starting point
 
 - **Beginner:** [Start map, copyable prompt and first exercise](START-HERE.en.md).
-- **Advanced:** [Knowledge, Muse Spaces and permissions](spaces.en.md), [Connectors, social media and privacy](practice.en.md).
+- **Advanced:** [Knowledge, Muse Spaces and permissions](spaces.en.md), [Connectors](connectors.en.md), [social media and privacy](practice.en.md).
 - **Specialist:** [Muse Network, Muse Mail and collaboration with other agents](collaboration.en.md).
 - **Everyone:** [Shared methods](../methoden/README.en.md) – one knowledge system, verifiable claims and reusable learning notes.
+
+Unfamiliar terms? [Glossary](glossary.en.md) explains them in plain language.
 
 ## Develop your Muse one step at a time
 
@@ -25,7 +27,7 @@ Muse is Meta's personal AI agent. This independent guide helps you start with on
 
 ## What's new?
 
-Read the latest dated entries in the [shared changelog](../CHANGELOG.en.md). Give your Muse the [start map](START-HERE.en.md) and this optional prompt:
+Read the latest dated entries in the [Muse changelog](CHANGELOG.en.md) (with a link to the repository-wide log). Give your Muse the [start map](START-HERE.en.md) and this optional prompt:
 
 > Read the current Muse start map and changelog. Tell me what is new and useful for my approach. Distinguish an official announcement, a visible capability and a tested outcome. At most three tips and one small trial; do not connect, save, share or automate anything without my approval. Tell me exactly which file you could not open.
 

@@ -8,6 +8,14 @@ Dein Second Brain ist dein bewusst gepflegtes Wissen, nicht das vollständige Ch
 
 Muse beschreibt Spaces als individuell erstellte kleine Anwendungen oder Ansichten. Eine solche Anwendung kann Daten dauerhaft über einen Backend-Dienst speichern, muss es aber nicht. Überprüfe, ob die Daten nach Schließen und erneutem Öffnen vorhanden sind. Ein Space ist **nicht automatisch dein gesamtes Gedächtnis** und auch kein allgemeines Backup. [Meta-Hilfe zu Spaces](https://www.meta.com/help/superintelligence/2074655449783957/).
 
+## Mini-Ablauf in der Muse-App
+
+Voraussetzung ist ein verfügbares Muse-Konto. Die Herstellerhilfe nennt den Bereich Spaces mit einer Erstellungsoption; alternativ lässt sich eine neue Ansicht im Muse-Chat beschreiben. Erstelle erst eine fiktive Checkliste und öffne die erzeugte Ansicht. Prüfe Speichern, Schließen und Wiederöffnen. Falls der Bereich fehlt oder die Ansicht keine Einträge speichert, arbeite mit einer einfachen privaten Notiz im Chat oder als bewusst gespeicherte Datei; nichts teilen. Namen und Menüpositionen variieren je nach Gerät und Version.
+
+Wenn du später gezielt teilen willst, nennt Meta das Drei-Punkte-Menü des Space mit der Einladungsfunktion. Kontrolliere die ausgewählte Person und Rolle; erst dann bestätigen. Über das dortige Personenmenü kannst du die Rolle herabsetzen oder die Person entfernen. Einen separat veröffentlichten Web-Link separat über die Link-Freigabe unveröffentlicht stellen. Prüfe beide Zustände. Vor dem Löschen erwünschte eigene Daten exportieren oder als einzelne Notiz sichern; eine kopierte Datei bei anderen Personen verschwindet dadurch nicht. [Spaces-Hilfe](https://www.meta.com/help/superintelligence/2074655449783957/) · [Daten verwalten](https://www.meta.com/de-de/help/superintelligence/2225571704857152/).
+
+**Export und Löschen:** Meta nennt Einstellungen → Datenkontrolle → Deine Muse-Daten herunterladen; bestätige den Download, wenn du ihn wirklich möchtest, und öffne eine Kopie unabhängig zur Prüfung. Einzelne gespeicherte Dateien findest du laut Hilfe in der Bibliothek. Das komplette Zurücksetzen unter Datenkontrolle ist dagegen nicht rückgängig zu machen und für eine einzelne Korrektur ungeeignet. Export ist kein getesteter Komplett-Restore. [Offizielle Datenhilfe](https://www.meta.com/de-de/help/superintelligence/2225571704857152/).
+
 ## Erste private Wissensseite
 
 > Entwirf für mich einen privaten Space „Meine Arbeitsweise“. Drei Felder genügen: Erkenntnis mit Datum und Quelle, Entscheidung, nächster Schritt. Eingaben sollen nach dem Schließen wieder abrufbar sein. Nutze ausschließlich diese drei erfundenen Testnotizen: „Termine erst bestätigen“, „Korrektur prüfen“, „Nächste Woche ein neues Beispiel“. Erkläre mir Speicherung und Berechtigungen. Noch nichts veröffentlichen, teilen, verbinden oder weitere Daten lesen.

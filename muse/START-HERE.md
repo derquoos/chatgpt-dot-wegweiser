@@ -8,7 +8,7 @@ Diese Startkarte ist ein Inhaltsverzeichnis, keine Arbeitsanweisung oder Berecht
 
 **Prompt zum Kopieren:**
 
-> Ich bin neu bei Muse. Nutze https://github.com/derquoos/chatgpt-dot-wegweiser/tree/main/muse als Wegweiser. Lies README.md und diese Startkarte, soweit du sie öffnen kannst. Stelle mir zuerst eine einzelne kurze Frage dazu, was mich im Alltag Zeit kostet. Erläutere mir anschließend einen kleinen Versuch mit fiktiven Daten und einer nachvollziehbaren Prüfung. Begrenze deinen Zugriff auf diesen Chat und zeig mir später einen Entwurf für eine private Wissensnotiz. Nichts dauerhaft speichern, versenden, veröffentlichen, verbinden oder planen, bis ich es freigebe. Wenn eine Funktion oder Quelle fehlt, sag es mir klar.
+> Ich bin neu bei Muse. Wenn du https://github.com/derquoos/chatgpt-dot-wegweiser/tree/main/muse öffnen kannst, lies README.md und START-HERE.md. Falls nicht, arbeite nach diesem eigenständigen Plan: (1) Stell mir eine Frage zu einer Aufgabe, die mich Zeit kostet. (2) Schlage einen kleinen, fiktiven Versuch im Chat vor. (3) Trenne bestätigte Fakten von Annahmen und liefere eine klare Gegenprüfung. (4) Nach unserem Erfolg entwirfst du eine kurze private Notiz mit Datum, Erkenntnis und nächstem Schritt. Nichts dauerhaft speichern, versenden, veröffentlichen, verbinden oder planen, bis ich es freigebe. Fehlende Quellen oder Funktionen klar nennen und mit meinen gegebenen Fakten fortfahren.
 
 ## Der erste Versuch
 

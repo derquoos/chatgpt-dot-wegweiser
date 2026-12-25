@@ -4,6 +4,8 @@
 
 ## One connector, one goal
 
+The separate [connector mini-guide](connectors.en.md) covers purpose, permissions, a read-only test and disconnection.
+
 Connectors can grant access to specific services; some share updates proactively. Meta says Facebook, Instagram and Threads are automatically connected for accounts in the same Accounts Center. This does not establish access to every inbox, private message, metric or action. Inspect actual connections and approvals in settings; some can be read-only. [Meta Connector help](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/).
 
 > Tell me what capability my goal needs, which connector you would use and whether you can read or also write. Distinguish documented, visible in my account and actually tested. Do not connect anything or change settings; suggest a read-only trial first.

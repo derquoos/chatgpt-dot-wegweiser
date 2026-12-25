@@ -35,6 +35,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 website/build_wegweiser.py
+      - run: python3 website/test_muse_build.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

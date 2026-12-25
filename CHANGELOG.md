@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 25. Dezember 2026 · Muse-Praxis-Beta
+
+- Gestaltete Muse-Kapitel, Fallback-Startprompt, Connectors, Glossar, offizielle Quellen und Fortschrittscheck. Details im [Muse-Änderungslog](muse/CHANGELOG.md).
+
 ## 25. Dezember 2026 · Zwei Wegweiser, gemeinsames Wissen
 
 - Eigenständiger [Muse-Wegweiser](muse/README.md) neu, inklusive [Startkarte](muse/START-HERE.md), Spaces, Social Media/Datenschutz, Network/Mail und sicheren Übergaben. Deutsch und Englisch, fiktive Praxisfälle.

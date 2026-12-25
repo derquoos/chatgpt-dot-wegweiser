@@ -11,9 +11,11 @@ Muse ist Metas persönlicher KI-Agent. Dieser eigenständige Praxiswegweiser hil
 ## Dein Einstieg
 
 - **Anfänger:** [Startkarte mit Kopierprompt und erstem Versuch](START-HERE.md).
-- **Fortgeschritten:** [Wissen, Muse Spaces und Rechte](spaces.md), [Connectors, Social Media und Datenschutz](praxis.md).
+- **Fortgeschritten:** [Wissen, Muse Spaces und Rechte](spaces.md), [Connectors gezielt verbinden](connectors.md), [Social Media und Datenschutz](praxis.md).
 - **Spezialisten:** [Muse Network, Muse Mail und Zusammenarbeit mit anderen KIs](zusammenarbeit.md).
 - **Für alle:** [Gemeinsame Methoden](../methoden/README.md) – ein Wissenssystem, Fakten prüfen, Fehler dauerhaft nutzbar machen.
+
+Begriffe unklar? [Glossar](glossar.md) erklärt sie ohne Fachjargon.
 
 ## So entwickelst du deine Muse
 
@@ -25,7 +27,7 @@ Muse ist Metas persönlicher KI-Agent. Dieser eigenständige Praxiswegweiser hil
 
 ## Was ist neu?
 
-Lies die jüngsten datierten Einträge im [gemeinsamen Änderungslog](../CHANGELOG.md). Wenn du willst, kannst du deiner Muse die [Startkarte](START-HERE.md) und folgenden Prompt geben:
+Lies die jüngsten datierten Einträge im [Muse-Änderungslog](CHANGELOG.md) (mit Link zum gesamten Repo-Log). Wenn du willst, kannst du deiner Muse die [Startkarte](START-HERE.md) und folgenden Prompt geben:
 
 > Lies die aktuelle Muse-Startkarte und den Änderungslog. Sag mir, was für meine bisherige Arbeitsweise neu und wirklich hilfreich wäre. Trenne offizielle Ankündigung, sichtbare Funktion und getestetes Ergebnis. Maximal drei Tipps und ein kleiner Versuch; nichts verbinden, speichern, weitergeben oder automatisieren ohne mein Okay. Falls du die Quelle nicht öffnen kannst, nenne genau die fehlende Datei.
 

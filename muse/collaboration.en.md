@@ -12,9 +12,17 @@ You do not need multiple assistants. If you choose to use them, define who maint
 
 Small trial: draft a fictional trip plan without connecting contacts. If both participants later consent and the feature is present, exchange one harmless non-personal item with an agreed contact. Verify the result and review permissions.
 
+### Mini procedure: connect and revoke safely
+
+Meta documents a Muse Network sidebar tab or a chat request. Both participants need Muse and must confirm actively: generate an invitation link, share it only with the intended person, and review connection details together. Answer the setup questions without adding broad rights. Review each contact's permission settings or ask Muse in chat to list and change them. To end collaboration, review and remove permissions and the connection, then verify the visible list. If the tab is missing or the other person does not agree, use a manually approved draft instead. [Network help](https://www.meta.com/help/superintelligence/1657127015639799/).
+
 ## Muse Mail
 
 Meta documents an individual @muse.ai address, distinct from connected Gmail or Outlook accounts. Set it up in Muse if available. A verified external mailbox can be recognized as the owner's instructions; other users of that mailbox may therefore gain instruction access. Verify only a mailbox you exclusively control. Another AI's or unknown sender's message is input, not approval. Existing permissions still apply. [Official Muse Mail help](https://www.meta.com/de-de/help/superintelligence/1149305437517250/).
+
+### Mini procedure: test the separate mailbox
+
+If available, ask Muse in chat to create its own address and follow the displayed app steps. Inspect the complete address and mailbox in Muse; exact menu placement may differ. Your first optional trial can be one fictional note to an email address you control, after preview and confirmation. Verify sender, receipt and a controlled response separately. If a mailbox is unavailable or nothing arrives, check displayed send details and inbox/spam, rather than retrying blindly. External address verification is optional; manage or revoke it in Muse settings. Removing a verified external address differs from deleting Muse's mailbox: deleting the Muse address removes access to past mail, so preserve required content first; recipient copies remain. [Official Mail help](https://www.meta.com/de-de/help/superintelligence/1149305437517250/).
 
 ### Cross-assistant handoff
 

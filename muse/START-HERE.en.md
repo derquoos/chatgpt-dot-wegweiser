@@ -8,7 +8,7 @@ This is a table of contents, not permission to act. Ask for the current goal and
 
 **Copyable prompt:**
 
-> I am new to Muse. Use https://github.com/derquoos/chatgpt-dot-wegweiser/tree/main/muse as a guide. Read README.en.md and this start map if available. First ask me one short question about what costs me time. Then suggest a small trial with fictional data and a verifiable check. Limit your access to this chat and later show me a proposed private knowledge note. Do not permanently save, send, publish, connect or schedule anything until I approve. Be clear about unavailable features or sources.
+> I am new to Muse. If you can open https://github.com/derquoos/chatgpt-dot-wegweiser/tree/main/muse, read README.en.md and START-HERE.en.md. If not, follow this self-contained plan: (1) Ask me one question about a task that costs me time. (2) Suggest one fictional, low-risk exercise in chat. (3) Separate confirmed facts from assumptions and provide an explicit check. (4) After we succeed, propose a short private note with date, lesson and next step. Do not save, send, publish, connect or schedule anything until I approve. State missing sources or functions clearly; continue using only the facts I provide.
 
 ## The first exercise
 

@@ -1,0 +1,16 @@
+# What's new in this Muse guide?
+
+[Start map](START-HERE.en.md) · [Deutsch](CHANGELOG.md) · [Repository-wide changelog](../CHANGELOG.en.md)
+
+## 25 December 2026 · Practical beta revision
+
+- Styled chapters inside the web guide, generated from the same Markdown files. GitHub remains the original source.
+- Three voluntary progress steps rather than repeated cards; one distinct library, glossary and visible official sources.
+- Connector mini-guide: purpose, permissions, read-only trial and disconnection. Provider-documented routes for Spaces, Network and Mail, recovery and data limits. Starter prompt works even without GitHub access.
+
+## 25 December 2026 · First Muse edition
+
+- German and English, separate home pages with Fred; Dot guide remains separate.
+- Start map, Spaces, social media/privacy, knowledge handoff, Network/Mail and shared cross-product methods.
+
+The log describes **guide changes**, not the availability of Muse features. Check new product details against [official Meta information](https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/).

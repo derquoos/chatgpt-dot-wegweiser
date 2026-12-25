@@ -4,6 +4,8 @@
 
 ## Ein Connector, ein Ziel
 
+Eine eigene [Connectors-Mini-Anleitung](connectors.md) führt vom konkreten Ziel über Rechte und Lesetest bis zur Trennung.
+
 Connectors können Muse Zugriff auf bestimmte Dienste geben; einige liefern automatisch neue Informationen. Meta nennt Facebook, Instagram und Threads als automatisch verbunden, wenn entsprechende Konten in derselben Kontenübersicht liegen. Das bedeutet nicht, dass alle Postfächer, privaten Nachrichten, Kennzahlen oder Aktionen zugänglich sind. In Einstellungen und Kontenübersicht tatsächliche Verbindungen und einzeln erlaubte Aktionen prüfen. Verbindungen erst bei Bedarf nutzen. Manche sind rein lesend einrichtbar. [Meta Connector-Hilfe](https://www.meta.com/en-gb/help/superintelligence/1687253048996149/).
 
 > Sag mir, welche Fähigkeit für mein aktuelles Ziel nötig wäre, welche Verbindung du dafür verwenden würdest und ob du lesen oder auch schreiben kannst. Unterscheide offiziell beschrieben, in meinem Konto sichtbar und tatsächlich getestet. Verbinde nichts und ändere keine Einstellungen; zunächst einen lesenden Test vorschlagen.

@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 25 December 2026 · Muse beta revision
+
+- Improved Muse web chapters, first-use fallback, connectors, glossary, official sources and checklist. Details in the [Muse-only changelog](muse/CHANGELOG.en.md).
+
 ## 25 December 2026 · Two guides, shared knowledge
 
 - Independent [Muse guide](muse/README.en.md), including a [start map](muse/START-HERE.en.md), Spaces, social media/privacy, Network/Mail and controlled handoffs. German and English, fictional exercises.

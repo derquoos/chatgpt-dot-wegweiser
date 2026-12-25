@@ -1,14 +1,20 @@
 <h1 align="center">Jede gute Idee hat ein Projekt verdient.</h1>
 
-## ChatGPT Dot – der Wegweiser
-
 [Deutsch](README.md) · [English](README.en.md)
 
-![ChatGPT Dot Der Wegweiser: BoB am KI-Interface, signiert von derquoos](assets/bob-titelbild.jpg)
+## Zwei Wegweiser, ein gemeinsames Wissen
+
+| ChatGPT Dot · BoB | Muse · Fred |
+| --- | --- |
+| <img src="assets/bob-titelbild.jpg" width="220" alt="BoB, Dot-Wegbegleiter"> | <img src="website/fred-mascot.jpg" width="150" alt="Fred, Muse-Wegbegleiter"> |
+| [**Dot-Wegweiser öffnen**](https://derquoos.github.io/chatgpt-dot-wegweiser/) | [**Muse-Wegweiser öffnen**](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/) |
+| [Dot-Startkarte und Anleitungen](START-HERE.md) | [Muse-Dokumentation und Startkarte](muse/README.md) |
+
+Wähle deinen Assistenten. [Gemeinsame Methoden](methoden/README.md) erklären Wissenspflege, Prüfungen und Lernen aus Fehlern einmal für beide. [Muse auf Englisch](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/en/).
+
+## ChatGPT Dot – der Wegweiser
 
 **[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.
-
-**Neu: [Muse-Wegweiser](muse/README.md)** · Eigenständiger [Muse-Einstieg](https://derquoos.github.io/chatgpt-dot-wegweiser/muse/) im selben Repo. [Gemeinsame Methoden](methoden/README.md) für beide Assistenten.
 
 ## Schnellstart: Gib deinem Dot den Link
 

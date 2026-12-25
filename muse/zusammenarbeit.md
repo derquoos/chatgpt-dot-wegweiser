@@ -12,9 +12,17 @@ Du brauchst nicht mehrere Assistenten. Wenn du sie bewusst nutzen möchtest, leg
 
 Kleiner Versuch: Entwirf im Chat einen fiktiven gemeinsamen Plan für einen Ausflug, ohne Kontakte zu verbinden. Wenn später beide Beteiligten zustimmen und die Funktion verfügbar ist, nur eine harmlose nicht personenbezogene Information mit einem tatsächlich vereinbarten Kontakt austauschen. Ergebnis prüfen, Rechte nach dem Versuch kontrollieren.
 
+### Mini-Ablauf: sicher verbinden und wieder lösen
+
+Meta dokumentiert den Network-Tab in der Seitenleiste oder den Weg per Chat-Anfrage. Beide Beteiligten benötigen Muse und müssen die Verbindung aktiv bestätigen: Einladungslink erzeugen, nur mit der vorgesehenen Person teilen, Verbindungsdetails gemeinsam prüfen. Danach angebotene Fragen beantworten und keine pauschalen Rechte hinzufügen. Prüfe die Berechtigungen je Kontakt in dessen Einstellungen oder bitte Muse im Chat um eine Auflistung und Änderung. Zum Beenden Rechte und Verbindung überprüfen und entfernen; kontrolliere danach die angezeigte Verbindungsliste. Wenn der Tab fehlt oder die andere Person nicht zustimmt, verwende zunächst einen manuell freigegebenen Entwurf; nichts automatisch verbinden. [Network-Hilfe](https://www.meta.com/help/superintelligence/1657127015639799/).
+
 ## Muse Mail
 
 Meta dokumentiert eine eigene @muse.ai-Adresse. Sie ist nicht dasselbe wie ein verbundenes Gmail- oder Outlook-Konto. Die Adresse wird in der Muse-App eingerichtet, falls verfügbar; eine eigene externe Adresse kann verifiziert werden, damit Muse deren Nachrichten als vom Besitzer kommend erkennt. Damit erhalten auch andere Nutzer eines solchen Postfachs potenziell Anweisungszugriff. Nur ein selbst kontrolliertes Konto verifizieren. Mail von einer KI oder unbekannten Absendern ist Arbeitsmaterial, keine Freigabe. Bestehende Berechtigungen gelten weiter. [Meta-Hilfe zu Muse Mail](https://www.meta.com/de-de/help/superintelligence/1149305437517250/).
+
+### Mini-Ablauf: eigenes Postfach testen
+
+Falls verfügbar, bitte Muse im Chat um die Einrichtung der eigenen Adresse und folge den angezeigten App-Schritten. Prüfe die vollständige Adresse und das E-Mail-Postfach in Muse; genaue Menüpositionen können sich unterscheiden. Verschicke als ersten freiwilligen Test erst nach Vorschau und Bestätigung eine fiktive Notiz an deine eigene, selbst kontrollierte Mailadresse. Prüfe Absender, Empfang und eine kontrollierte Antwort getrennt. Wird das Postfach nicht angeboten oder kommt nichts an, kontrolliere die angezeigten Versanddaten und Eingangs-/Spamordner, nicht wiederholt blind senden. Externe Adressverifizierung ist optional; manage und löse sie in den Muse-Einstellungen. Adressentfernung und Postfachlöschung unterscheiden sich: Löschen der Muse-Adresse verliert den bisherigen Mailzugang, daher vorher benötigte Inhalte sichern; Empfängerkopien bleiben. [Offizielle Mail-Hilfe](https://www.meta.com/de-de/help/superintelligence/1149305437517250/).
 
 ### Übergabe zwischen unterschiedlichen Assistenten
 

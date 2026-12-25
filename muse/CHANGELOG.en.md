@@ -2,6 +2,10 @@
 
 [Start map](START-HERE.en.md) · [Deutsch](CHANGELOG.md) · [Repository-wide changelog](../CHANGELOG.en.md)
 
+## 25 December 2026 · Fred's new look
+
+- A dark, modern Fred portrait on both Muse language versions and the shared repository overview; character and role unchanged.
+
 ## 25 December 2026 · Practical beta revision
 
 - Styled chapters inside the web guide, generated from the same Markdown files. GitHub remains the original source.

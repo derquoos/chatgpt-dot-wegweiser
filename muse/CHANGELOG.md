@@ -2,6 +2,10 @@
 
 [Startkarte](START-HERE.md) · [English](CHANGELOG.en.md) · [Gesamtes Repo-Änderungslog](../CHANGELOG.md)
 
+## 25. Dezember 2026 · Freds neues Erscheinungsbild
+
+- Dunkles, modernes Fred-Porträt in beiden Muse-Sprachversionen und der gemeinsamen Repo-Übersicht; Charakter und Aufgaben unverändert.
+
 ## 25. Dezember 2026 · Praxis-Beta
 
 - Eigenständige gestaltete Kapitel direkt im Web-Wegweiser, aus denselben Markdown-Dateien erzeugt. GitHub bleibt als Originalquelle verfügbar.

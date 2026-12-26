@@ -60,7 +60,7 @@ def local_destination(page, url):
 
 def check():
     pages = [SITE / "muse/index.html", SITE / "muse/en/index.html"] + [SITE / path / "index.html" for path in WEB.values()]
-    assert len(pages) == len(set(pages)) == 20
+    assert len(pages) == len(set(pages)) == 22
     parsed = {p.resolve(): Parsed(p.resolve()) for p in pages}
     dot = (SITE / "index.html").resolve()
     parsed[dot] = Parsed(dot)
@@ -93,7 +93,7 @@ def check():
             assert slug + "/" in data.hrefs, f"Article not visible from entrance: {slug}"
     # Verify the graphic was copied without transformation.
     assert (SITE / "muse/fred-mascot.jpg").read_bytes() == (ROOT / "website/fred-mascot.jpg").read_bytes()
-    print("Muse: 2 entrances, 18 articles, links, source prompts, progress and original graphic verified.")
+    print("Muse: 2 entrances, 20 articles, links, source prompts, progress and original graphic verified.")
 
 if __name__ == "__main__":
     check()

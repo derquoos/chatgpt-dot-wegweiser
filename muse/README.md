@@ -13,6 +13,7 @@ Muse ist Metas persönlicher KI-Agent. Dieser eigenständige Praxiswegweiser hil
 - **Anfänger:** [Startkarte mit Kopierprompt und erstem Versuch](START-HERE.md).
 - **Fortgeschritten:** [Wissen, Muse Spaces und Rechte](spaces.md), [Connectors gezielt verbinden](connectors.md), [Social Media und Datenschutz](praxis.md).
 - **Spezialisten:** [Muse Network, Muse Mail und Zusammenarbeit mit anderen KIs](zusammenarbeit.md).
+- **Praxisprojekt:** [Familien-Dashboard: persönliches Wissen, gemeinsame Planung und Muse Network](familien-dashboard.md).
 - **Für alle:** [Gemeinsame Methoden](../methoden/README.md) – ein Wissenssystem, Fakten prüfen, Fehler dauerhaft nutzbar machen.
 
 Begriffe unklar? [Glossar](glossar.md) erklärt sie ohne Fachjargon.

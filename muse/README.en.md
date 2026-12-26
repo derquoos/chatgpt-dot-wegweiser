@@ -13,6 +13,7 @@ Muse is Meta's personal AI agent. This independent guide helps you start with on
 - **Beginner:** [Start map, copyable prompt and first exercise](START-HERE.en.md).
 - **Advanced:** [Knowledge, Muse Spaces and permissions](spaces.en.md), [Connectors](connectors.en.md), [social media and privacy](practice.en.md).
 - **Specialist:** [Muse Network, Muse Mail and collaboration with other agents](collaboration.en.md).
+- **Practical project:** [Family dashboard: personal knowledge, shared planning and Muse Network](family-dashboard.en.md).
 - **Everyone:** [Shared methods](../methoden/README.en.md) – one knowledge system, verifiable claims and reusable learning notes.
 
 Unfamiliar terms? [Glossary](glossary.en.md) explains them in plain language.

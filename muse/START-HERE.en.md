@@ -24,6 +24,8 @@ Fictional notes: “Club meeting on Saturday at 2 pm. Eight people confirmed, tw
 
 Consider [Spaces and knowledge](spaces.en.md) after a successful exercise. For post drafts or metrics see [social media and privacy](practice.en.md). For another assistant see [controlled handoffs](collaboration.en.md). One Muse is sufficient to try all of this.
 
+For a shared private project after your first success: [family dashboard practical guide](family-dashboard.en.md). Each person retains their own knowledge; test shared records and permissions first.
+
 ## Stuck?
 
 - Cannot open the repository: paste this file or the relevant excerpt.

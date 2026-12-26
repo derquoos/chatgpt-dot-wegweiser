@@ -16,6 +16,8 @@ Choose either assistant. [Shared methods](methoden/README.en.md) explain knowled
 
 **New: [Two assistants, one knowledge base](methoden/README.en.md#two-assistants-one-knowledge-base)** – a practical email handoff, report and approval boundaries for a main assistant and specialist.
 
+**New for Muse: [Family dashboard practical project](muse/family-dashboard.en.md)** – two separate knowledge bases, one private shared dashboard for planning and shopping, and scoped Network collaboration.
+
 ## ChatGPT Dot – a practical guide
 
 **[Interactive guide (in German)](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · For the English onboarding steps, use the [start map](START-HERE.en.md).

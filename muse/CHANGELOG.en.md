@@ -2,6 +2,10 @@
 
 [Start map](START-HERE.en.md) · [Deutsch](CHANGELOG.md) · [Repository-wide changelog](../CHANGELOG.en.md)
 
+## 26 December 2026 · Family dashboard practical project
+
+- New [step-by-step guide](family-dashboard.en.md): personal second-brain dashboard, separate knowledge bases, Muse Network, private Space, meals/groceries, authoritative calendar, tasks and planning, multi-device/offline testing and delta reports. Fictional data, copyable prompts and privacy. German and English web articles.
+
 ## 25 December 2026 · Working with multiple assistants
 
 - New [shared practical case](../methoden/README.en.md#two-assistants-one-knowledge-base): clear roles, email handoff, reporting and separately verified routines.

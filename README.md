@@ -14,6 +14,8 @@ Wähle deinen Assistenten. [Gemeinsame Methoden](methoden/README.md) erklären W
 
 **Neu: [Zwei Assistenten, ein Wissensstand](methoden/README.md#zwei-assistenten-ein-wissensstand)** – konkrete E-Mail-Übergabe, Rückmeldung und Freigabegrenzen für Hauptassistent und Spezialist.
 
+**Neu für Muse: [Familienboard als Praxisprojekt](muse/familien-dashboard.md)** – zwei eigene Wissensbereiche, ein gemeinsames privates Dashboard für Planung und Einkauf, sichere Network-Zusammenarbeit.
+
 ## ChatGPT Dot – der Wegweiser
 
 **[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.

@@ -41,3 +41,5 @@ Invent a flower stall project with three tasks. Build a private view. If an actu
 ### Avoid duplicating knowledge systems
 
 When using several assistants, choose one authoritative knowledge location. Other assistants retain only approved work notes relevant to their roles. Return concise checked lessons. [Controlled handoffs](collaboration.en.md).
+
+**Next practical case:** [A family dashboard with Muse](family-dashboard.en.md) combines personal second-brain dashboards, shared lists, meals and calendars with verified permissions and multi-device tests.

@@ -18,6 +18,10 @@ Kleiner Versuch: Entwirf im Chat einen fiktiven gemeinsamen Plan für einen Ausf
 
 Meta dokumentiert den Network-Tab in der Seitenleiste oder den Weg per Chat-Anfrage. Beide Beteiligten benötigen Muse und müssen die Verbindung aktiv bestätigen: Einladungslink erzeugen, nur mit der vorgesehenen Person teilen, Verbindungsdetails gemeinsam prüfen. Danach angebotene Fragen beantworten und keine pauschalen Rechte hinzufügen. Prüfe die Berechtigungen je Kontakt in dessen Einstellungen oder bitte Muse im Chat um eine Auflistung und Änderung. Zum Beenden Rechte und Verbindung überprüfen und entfernen; kontrolliere danach die angezeigte Verbindungsliste. Wenn der Tab fehlt oder die andere Person nicht zustimmt, verwende zunächst einen manuell freigegebenen Entwurf; nichts automatisch verbinden. [Network-Hilfe](https://www.meta.com/help/superintelligence/1657127015639799/).
 
+## Praxisprojekt: ein gemeinsames Familienboard
+
+[Ein Familienboard mit Muse](familien-dashboard.md) zeigt den vollständigen Ablauf vom privaten Second Brain über zwei bestätigte Muses und einen geteilten Space bis zum Essensplan, Einkauf, Kalenderabgleich, Änderungsprotokoll und täglichen oder wöchentlichen Bericht. Mit fiktiven Daten testen und Rechte je Person begrenzen.
+
 ## Muse Mail
 
 Meta dokumentiert eine eigene @muse.ai-Adresse. Sie ist nicht dasselbe wie ein verbundenes Gmail- oder Outlook-Konto. Die Adresse wird in der Muse-App eingerichtet, falls verfügbar; eine eigene externe Adresse kann verifiziert werden, damit Muse deren Nachrichten als vom Besitzer kommend erkennt. Damit erhalten auch andere Nutzer eines solchen Postfachs potenziell Anweisungszugriff. Nur ein selbst kontrolliertes Konto verifizieren. Mail von einer KI oder unbekannten Absendern ist Arbeitsmaterial, keine Freigabe. Bestehende Berechtigungen gelten weiter. [Meta-Hilfe zu Muse Mail](https://www.meta.com/de-de/help/superintelligence/1149305437517250/).

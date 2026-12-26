@@ -2,6 +2,10 @@
 
 [Startkarte](START-HERE.md) · [English](CHANGELOG.en.md) · [Gesamtes Repo-Änderungslog](../CHANGELOG.md)
 
+## 26. Dezember 2026 · Familienboard als Praxisprojekt
+
+- Neue [Aufbauanleitung](familien-dashboard.md): persönliches Second Brain als Dashboard, getrennte Wissensbereiche, Muse Network, privater Space, Essen/Einkauf, Kalender als führende Quelle, Aufgaben und Zukunftsplanung, Mehrgeräte-/Offline-Tests sowie Änderungsberichte. Fiktive Beispiele, kopierbare Prompts und Datenschutz. Deutsch und Englisch im Web-Wegweiser.
+
 ## 25. Dezember 2026 · Zusammenarbeit mehrerer Assistenten
 
 - Neuer [gemeinsamer Praxisfall](../methoden/README.md#zwei-assistenten-ein-wissensstand): klare Rollen, E-Mail-Übergabe, Rückmeldung und getrennt geprüfte Routinen.

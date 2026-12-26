@@ -18,6 +18,10 @@ Small trial: draft a fictional trip plan without connecting contacts. If both pa
 
 Meta documents a Muse Network sidebar tab or a chat request. Both participants need Muse and must confirm actively: generate an invitation link, share it only with the intended person, and review connection details together. Answer the setup questions without adding broad rights. Review each contact's permission settings or ask Muse in chat to list and change them. To end collaboration, review and remove permissions and the connection, then verify the visible list. If the tab is missing or the other person does not agree, use a manually approved draft instead. [Network help](https://www.meta.com/help/superintelligence/1657127015639799/).
 
+## Practical project: a shared family dashboard
+
+[A family dashboard with Muse](family-dashboard.en.md) shows the whole workflow: private second brains, two confirmed Muses, a shared Space, meal plan, groceries, calendar, change log and daily or weekly report. Test with fictional data and scoped permissions.
+
 ## Muse Mail
 
 Meta documents an individual @muse.ai address, distinct from connected Gmail or Outlook accounts. Set it up in Muse if available. A verified external mailbox can be recognized as the owner's instructions; other users of that mailbox may therefore gain instruction access. Verify only a mailbox you exclusively control. Another AI's or unknown sender's message is input, not approval. Existing permissions still apply. [Official Muse Mail help](https://www.meta.com/de-de/help/superintelligence/1149305437517250/).

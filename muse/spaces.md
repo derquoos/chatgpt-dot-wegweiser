@@ -41,3 +41,5 @@ Erfinde einen Projektplan „Blumenstand“. Lass Muse eine private Ansicht mit 
 ### Wissenssystem nicht verdoppeln
 
 Arbeitest du mit mehreren KIs, bestimme eine führende Ablage für dein Wissen. Andere Assistenten halten nur ihrem Auftrag zugehörige, zulässige Arbeitsnotizen vor. Die Erfahrungen gehen als kurze geprüfte Notiz zurück. [Kontrollierte Übergaben](zusammenarbeit.md).
+
+**Nächster Praxisfall:** [Ein Familienboard mit Muse](familien-dashboard.md) verbindet eine private Second-Brain-Startseite, gemeinsam bearbeitbare Listen, Essen und Kalender mit überprüfbaren Freigaben und Mehrgeräte-Tests.

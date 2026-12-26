@@ -24,6 +24,8 @@ Fiktive Notizen: „Vereinstreffen am Samstag um 14 Uhr. 8 Personen zugesagt, 2 
 
 Entscheide dich erst nach einem erfolgreichen Versuch für [Spaces und Wissen](spaces.md). Möchtest du nur Beiträge entwerfen oder Kennzahlen einordnen, nutze [Social Media und Datenschutz](praxis.md). Möchtest du mit einem anderen Assistenten arbeiten, beginne mit [kontrollierten Übergaben](zusammenarbeit.md). Auch mit einer einzigen Muse kannst du alles ausprobieren.
 
+Für ein gemeinsames privates Projekt nach dem ersten Erfolg: [Familien-Dashboard als Praxisanleitung](familien-dashboard.md). Beide Personen behalten ihren eigenen Wissensbereich; gemeinsame Einträge und Rechte erst testen.
+
 ## Hänge ich fest?
 
 - Repo kann nicht geöffnet werden: Kopiere diese einzelne Datei oder den relevanten Abschnitt.

@@ -6,6 +6,8 @@
 
 - New [Muse practical chapter](muse/family-dashboard.en.md) for two Muses collaborating, private second-brain dashboards, shared meals and shopping, calendar, multi-device tests and delta reports. German/English; existing Dot practice library unchanged.
 
+- Addition: [direct dashboard interaction](muse/family-dashboard.en.md#make-the-dashboard-usable-without-chat), copyable prompt and verification.
+
 ## 25 December 2026 · Two assistants, one knowledge base
 
 - Shared [practical chapter](methoden/README.en.md#two-assistants-one-knowledge-base) with email handoffs, reporting, approvals and optional verified routines. Both guides link the same method.

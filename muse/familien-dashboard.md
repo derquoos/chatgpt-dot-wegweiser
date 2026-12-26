@@ -65,6 +65,27 @@ Medizinische Details, vertrauliche Unterlagen zu Kindern, Arbeitgeberdaten, Kont
 
 > Entwirf einen privaten, mobil bedienbaren Space „Unser Familienboard“. Baue Heute, Essen und Einkauf als erste Ansichten mit dauerhaft gespeicherten Testeinträgen. Verwende nur fiktive Daten. Für den Essensplan brauche ich Datum, Uhrzeit, Portionen, Kochzeit, Rezept, zuständige Person oder „bestellen/auswärts/Reste/offen“, Status Vorschlag oder bestätigt. Eine bestätigte Mahlzeit soll nach meiner Zustimmung Zutaten auf die Liste übertragen. Die Einkaufsliste soll Artikel, Menge, Einheit, Kategorie, Notiz und Abhaken unterstützen. Zeige mir die Speicherung und die private Einladung mit Can use; niemanden einladen, nichts veröffentlichen, keine App verbinden, keine E-Mail senden, keine Bestellung oder Kalenderänderung ausführen. Wir prüfen die kleine Version zuerst.
 
+### Die Bedienung soll auch ohne Chat funktionieren
+
+Ein gutes Board ist nicht bloß ein Bericht. Es soll am Handy wie ein kleines Werkzeug funktionieren: Einträge antippen, Details öffnen, Häkchen setzen, Notizen und Mengen ändern – ohne für jeden einzelnen Schritt eine neue Chat-Nachricht absetzen zu müssen. Die Muse hilft weiterhin bei größeren Dingen wie einer Wochenplanung, dem Zusammenstellen von Rezepten oder der Auswertung.
+
+| Ansicht | Direkte Bedienung am Handy |
+| --- | --- |
+| Heute und Neuigkeiten | Eintrag öffnen, einzeln als gelesen markieren; offene Aufgaben nicht versehentlich als erledigt behandeln |
+| Essen | Tag und Gericht öffnen, Portionen oder Status ändern, Zutaten anzeigen; Übernahme nur für bestätigte Mahlzeiten |
+| Einkauf | Artikel hinzufügen, Menge ändern, einzeln abhaken, wieder öffnen; manuelle Einträge erhalten |
+| Termine | Kurze Detailansicht mit Datum und Uhrzeit, optional ein bestätigter Link zum Originalkalender oder zur Karte |
+| Ausflüge und Restaurants | Detailkarte mit verfügbaren, überprüften Website-/Menü-/Kartenlinks; optional Anruf über die Telefon-App selbst auslösen |
+| Aufgaben, Zuhause und Urlaub | Status, Notiz, Checkliste; Links zu bewusst hinterlegten öffentlichen Angeboten oder Quellen |
+
+Nutze große Touch-Flächen, klare Beschriftungen, gut sichtbare Zustände und eine eindeutige Rückmeldung nach einer gespeicherten Änderung. „Gelesen“, „erledigt“ und „gemeldet“ sind verschiedene Zustände. Für einen externen Link zuerst die Zieladresse prüfen, nur erwartete sichere Links zulassen; nicht automatisch aufrufen, telefonieren, versenden, kaufen oder buchen. Ein Link zur Kalender-App ist keine automatische Schreibberechtigung.
+
+**Kopierprompt – interaktive Bedienung ergänzen (erst nach dem Grundtest):**
+
+> Mach mein privates Familienboard direkt auf dem Handy bedienbar. Jeder fiktive Termin, jedes Gericht, jede Aufgabe und jeder Einkaufseintrag soll eine Detailansicht öffnen. Ich möchte Mengen und Status direkt ändern können, Neuigkeiten einzeln als gelesen markieren und Aufgaben oder Einkaufsartikel einzeln abhaken und wieder öffnen. Zeige vorhandene und geprüfte externe Links als klar beschriftete Schaltflächen; für Kalender, Karte, Website, Speisekarte oder Anruf nur den passenden Weg zum Original anbieten, keine Aktion selbst auslösen. Erfinde keine Adressen, Telefonnummern oder URLs. Prüfe, dass Änderungen gespeichert werden, beide berechtigten Personen den Stand sehen und kein anderer Eintrag überschrieben wird. Nutze fiktive Daten, lasse den privaten Zugriff unverändert und zeige mir die Anpassungen vor dem Einsatz.
+
+**Prüfung mit zwei Geräten:** Einen fiktiven Einkauf abhaken, danach eine andere fiktive Neuigkeit als gelesen markieren. Schließen und bei beiden Geräten neu öffnen; beide Zustände müssen getrennt erhalten bleiben. Termin-Detailansicht und Rückkehr zur Liste testen. Vorhandene öffentliche Links einzeln mit Einverständnis prüfen; fehlt das Ziel, Schaltfläche deaktivieren oder als nicht verfügbar kennzeichnen. Beim Test keine realen Kontaktdaten oder Termine ändern. Ist die Direktbedienung nicht verfügbar, bleibt der bestätigte Chat-Auftrag eine sichere Alternative; keine Funktion versprechen, die du nicht selbst getestet hast.
+
 ## 5. Aus Mahlzeiten wird ein Einkaufsplan
 
 Fiktive Woche: Montag schnelle Nudeln, Dienstag um 19 Uhr gemeinsam kochen, Mittwoch Reste, Donnerstag eine andere erwachsene Person kocht, Freitag auswärts. Vor dem Einkauf prüfen beide Erwachsene die verfügbaren Zeitfenster und bestätigen den Plan. Rezepte und Portionen ergeben benötigte Zutaten. Vorhandene Vorräte abziehen; Bestellen, auswärts und fremdes Kochen nicht als eigene Zutaten automatisch einrechnen. Bei Planänderungen zeigen, welche Mengen sich ändern, manuell hinzugefügte Artikel erhalten.

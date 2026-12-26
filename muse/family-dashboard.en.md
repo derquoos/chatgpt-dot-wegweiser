@@ -65,6 +65,27 @@ No medical details, confidential child records, employer data, account numbers, 
 
 > Design a private, mobile-friendly Space called “Our family dashboard”. Start with Today, Meals and Shopping using persisted fictional entries. For meals use date, time, servings, cooking time, recipe, responsible person or “order/eat out/leftovers/open”, and proposed/confirmed status. After my approval a confirmed meal should add ingredients to the shopping list. Include item, quantity, unit, category, note and check-off. Show storage and private Can use invitation options. Do not invite anyone, publish, connect apps, email, order or change a calendar. Test the small version first.
 
+### Make the dashboard usable without chat
+
+A good dashboard is more than a report. On a phone it should work like a small tool: tap an item, open details, tick it, edit a note or quantity without sending another chat message for every small step. Keep Muse for larger tasks such as planning the week, assembling recipes or reviewing results.
+
+| View | Direct phone interaction |
+| --- | --- |
+| Today and updates | Open one entry and mark it read; don't accidentally complete open tasks |
+| Meals | Open a day and dish, change servings or status, show ingredients; add only for confirmed meals |
+| Shopping | Add items, edit quantities, check/uncheck individually; preserve manual entries |
+| Appointments | Detail view with date and time, optional verified link to the original calendar or map |
+| Outings and restaurants | Details with verified website/menu/map links if available; optionally open the phone app yourself |
+| Tasks, home and travel | Status, notes, checklist; links to deliberately saved public offers or sources |
+
+Use large tap targets, clear labels and states, and visible confirmation of successful saving. Read, completed and reported are separate states. Verify the destination of an external link and allow only expected safe links; do not automatically open, call, send, buy or book. A link to the calendar app does not grant automatic write access.
+
+**Copyable prompt – add direct interactions (after the basic test):**
+
+> Make my private family dashboard directly usable on a phone. Each fictional appointment, meal, task and grocery item should open a detail view. Let me edit quantities and status directly, mark individual updates as read, and check/uncheck tasks or groceries. Show available and verified external links as clearly labelled buttons; for calendar, map, website, menu or phone, offer the route to the original only and don't initiate the action. Do not invent addresses, phone numbers or URLs. Check that edits persist, authorized people see the same state and no unrelated entry is overwritten. Use fictional data, preserve private access, and show changes before real use.
+
+**Two-device check:** Tick one fictional grocery item, then mark a different fictional update read. Close and reopen on both devices; both states should persist separately. Open a test appointment detail and return to the list. Verify existing public links individually with approval; if unavailable, disable the button or mark the destination unavailable. Do not change real contacts or dates. If direct interaction is unavailable, an approved chat task remains a safe fallback; do not promise an untested capability.
+
 ## 5. Generate a shopping plan from meals
 
 Fictional week: Monday quick pasta, Tuesday cook together at 7 pm, Wednesday leftovers, Thursday another adult cooks, Friday eat out. Before shopping both adults check available time and confirm the plan. Recipes and servings determine ingredients. Account for pantry items; do not automatically add ingredients for delivery, eating out or meals cooked elsewhere. On plan changes show which amounts change and preserve manually added items.

@@ -6,6 +6,8 @@
 
 - Neues [Muse-Praxiskapitel](muse/familien-dashboard.md) zur Zusammenarbeit zweier Muses, privaten Second-Brain-Dashboards, gemeinsamem Essen/Einkauf, Kalender, Mehrgeräte-Test und Änderungsberichten. Deutsch/Englisch; Dot-Praxisbibliothek unverändert.
 
+- Ergänzung: [Interaktive Direktbedienung des Familienboards](muse/familien-dashboard.md#die-bedienung-soll-auch-ohne-chat-funktionieren), Kopierprompt und Prüfung.
+
 ## 25. Dezember 2026 · Zwei Assistenten, ein Wissensstand
 
 - Gemeinsames [Praxis-Kapitel](methoden/README.md#zwei-assistenten-ein-wissensstand) mit E-Mail-Übergabe, Rückmeldung, Freigaben und optionaler geprüfter Routine. Beide Wegweiser verlinken dieselbe Methode.

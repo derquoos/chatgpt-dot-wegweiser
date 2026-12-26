@@ -6,6 +6,8 @@
 
 - New [step-by-step guide](family-dashboard.en.md): personal second-brain dashboard, separate knowledge bases, Muse Network, private Space, meals/groceries, authoritative calendar, tasks and planning, multi-device/offline testing and delta reports. Fictional data, copyable prompts and privacy. German and English web articles.
 
+- Addition: [direct phone interaction](family-dashboard.en.md#make-the-dashboard-usable-without-chat) with detail views, individual check-offs, safe link buttons, a copyable prompt and a two-device test.
+
 ## 25 December 2026 · Working with multiple assistants
 
 - New [shared practical case](../methoden/README.en.md#two-assistants-one-knowledge-base): clear roles, email handoff, reporting and separately verified routines.

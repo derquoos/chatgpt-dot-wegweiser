@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 26 December 2026 · Daily log and shared decisions
+
+- New [shared working routine](methoden/README.en.md#daily-log-start-briefly-and-close-cleanly) with startup journal, closing note, copyable prompt and retrieval mini-test. When assistants disagree, verify sources and let the human decide; no additional full reporting requirement.
+
 ## 26 December 2026 · Muse family dashboard
 
 - New [Muse practical chapter](muse/family-dashboard.en.md) for two Muses collaborating, private second-brain dashboards, shared meals and shopping, calendar, multi-device tests and delta reports. German/English; existing Dot practice library unchanged.

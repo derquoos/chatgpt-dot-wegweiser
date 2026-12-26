@@ -16,6 +16,8 @@ Wähle deinen Assistenten. [Gemeinsame Methoden](methoden/README.md) erklären W
 
 **Neu für Muse: [Familienboard als Praxisprojekt](muse/familien-dashboard.md)** – zwei eigene Wissensbereiche, ein gemeinsames privates Dashboard für Planung und Einkauf, sichere Network-Zusammenarbeit.
 
+**Neu für beide: [Tageslog und Start-Journal](methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen)** – kurze private Arbeitsroutine mit Wiederfindetest und klarer Entscheidung bei widersprüchlichen Vorschlägen.
+
 ## ChatGPT Dot – der Wegweiser
 
 **[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.

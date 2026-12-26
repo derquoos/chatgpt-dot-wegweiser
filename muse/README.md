@@ -16,6 +16,8 @@ Muse ist Metas persönlicher KI-Agent. Dieser eigenständige Praxiswegweiser hil
 - **Praxisprojekt:** [Familien-Dashboard: persönliches Wissen, gemeinsame Planung und Muse Network](familien-dashboard.md).
 - **Für alle:** [Gemeinsame Methoden](../methoden/README.md) – ein Wissenssystem, Fakten prüfen, Fehler dauerhaft nutzbar machen.
 
+- **Arbeitsroutine:** [Tageslog und Start-Journal](../methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen) für dein privates Wissen.
+
 Begriffe unklar? [Glossar](glossar.md) erklärt sie ohne Fachjargon.
 
 ## So entwickelst du deine Muse

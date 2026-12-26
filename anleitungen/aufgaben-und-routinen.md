@@ -8,6 +8,8 @@
 
 > Frag mich werktags um 18 Uhr in meiner Zeitzone kurz, was erledigt, entschieden oder offen ist. Mach aus meiner Antwort einen Tageslog-Entwurf mit höchstens drei nächsten Schritten. Ohne Antwort nichts ergänzen oder ablegen.
 
+Für den Übergang zum nächsten Arbeitstag: [Gemeinsame Methode – Tageslog mit Start, Abschluss und Wiederfindetest](../methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen).
+
 ## Stündlich: nur wenn Tempo wirklich zählt
 
 > Prüfe während eines eintägigen Tests stündlich, ob in der von mir verlinkten, freigegebenen Terminübersicht ein neuer Termin für heute steht. Beim ersten Blick merkst du den Ausgangsstand. Melde nur neue, für mich relevante Termine einmal mit Uhrzeit und Link. Keine Nachrichten an andere, keine Änderungen. Beende die Prüfung nach dem Testtag.

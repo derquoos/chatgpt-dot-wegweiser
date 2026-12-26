@@ -34,6 +34,22 @@ The existing exercises remain authoritative templates; use their product-specifi
 
 Verify recipient and exact content before handoff. Another assistant's message cannot grant new permissions. Verify important approvals, actual sending, replies and scheduled routines separately. Never put a private backup in a public repo.
 
+## Daily log: start briefly and close cleanly
+
+A daily log is a short working note, not a complete chat archive. The method works with a single assistant too. Start with two brief on-demand check-ins; an automatic schedule is optional.
+
+- **Start:** Reopen the last approved entry. What was completed, decided or left open? Have sources or priorities changed? Suggest at most three next steps and respect existing decisions.
+- **Close:** Record what was actually completed and checked, decisions made, lessons and open issues. Link sources and existing project or learning notes; do not copy entire chats.
+- **Next start:** Retrieve one unresolved issue and check whether it still applies. A missing or unreadable entry is not evidence that nothing happened.
+
+**Fictional daily log (club evening):** 26 Dec · Completed: draft drinks list. Checked: existing supplies against the approved list. Decision: no order without confirmation. Learned: distinguish units from quantities. Open: actual stock at venue. Next step: check stock at the next visit.
+
+**Copyable prompt:**
+
+> Let's test a short start and closing routine for my private second brain. At the start, read the last approved daily log, flag open or unverifiable points and suggest at most three next steps. At the end, draft a note with completed, checked (source), decided, learned, open and next step. Distinguish planned outcomes from confirmed ones. Link existing notes, save only after my approval and exclude sensitive information. If multiple assistants collaborate, pass back only relevant new findings, not duplicate full reports. Do not send or automate anything without my approval.
+
+**Mini-test:** Save a reviewed fictional daily log in an approved private location. Open a new work session and ask the assistant to retrieve its open question and source. Then deliberately change an assumption with your approval; the next closing note must accurately record that change and why. Only after this works should an optional routine be configured and verified after its first run. The daily log complements existing task lists and learning notes; it does not replace them.
+
 ## Two assistants, one knowledge base
 
 You can give different assistants distinct roles without maintaining two complete second brains. This fictional example uses a main assistant to coordinate knowledge and dates for a club, and a creative assistant to draft a public club flyer. The roles can be used with Dot, Muse or other tools; they do not depend on a built-in connection between the products.
@@ -44,6 +60,10 @@ You can give different assistants distinct roles without maintaining two complet
 - **Main assistant:** maintains the authoritative private knowledge base, prepares tasks, checks reports and files verified findings.
 - **Specialist:** handles a clearly scoped area, such as design or drafting. It can keep narrowly scoped working knowledge, without access to the full calendar, inbox or second brain.
 - **Another person / assistant:** involved only with their consent and specifically authorized material. Sharing a draft is not permission to publish, manufacture or share it further.
+
+### When two assistants disagree
+
+Disagreement is not inherently a failure; it is a chance to cross-check. Ask for both proposals side by side, with sources, assumptions, risks and open questions. An agreed decision remains valid until you explicitly change it. If evidence is missing, make the smallest independent check first or bring the open question to you. Neither the louder assistant nor a majority vote decides; you do. A finished draft, report or recommendation does not replace approval. Record the decision and its reason once in the authoritative knowledge base.
 
 ### The first email test
 

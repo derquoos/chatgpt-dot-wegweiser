@@ -8,6 +8,8 @@ A **reminder** is “tell me at a certain time.” A **scheduled task** is “do
 
 > On weekdays at 6 p.m. in my time zone, ask briefly what I completed, what I decided and what is open. Turn my answer into a draft daily log with no more than three next steps. If I do not answer, do not invent or save anything.
 
+For the next workday: [Shared method – daily log with start, close and retrieval test](../methoden/README.en.md#daily-log-start-briefly-and-close-cleanly).
+
 ## Hourly: only when speed matters
 
 > For a one-day trial, check once an hour whether the approved schedule I linked contains a new event for today. Use the first look as a baseline. Tell me only once per relevant addition, with its time and link. Do not message anyone else or change anything. Stop after the test day.

@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 26. Dezember 2026 · Tageslog und gemeinsame Entscheidungen
+
+- Neue [gemeinsame Arbeitsroutine](methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen) mit Start-Journal, Abschlussnotiz, Kopierprompt und kleinem Wiederfindetest. Bei widersprüchlichen Assistentenvorschlägen bleiben Quellenprüfung und menschliche Entscheidung maßgeblich; keine zusätzliche Berichtspflicht.
+
 ## 26. Dezember 2026 · Muse-Familienboard
 
 - Neues [Muse-Praxiskapitel](muse/familien-dashboard.md) zur Zusammenarbeit zweier Muses, privaten Second-Brain-Dashboards, gemeinsamem Essen/Einkauf, Kalender, Mehrgeräte-Test und Änderungsberichten. Deutsch/Englisch; Dot-Praxisbibliothek unverändert.

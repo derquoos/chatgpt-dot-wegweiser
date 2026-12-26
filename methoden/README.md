@@ -34,6 +34,22 @@ Die verlinkten bestehenden Übungen bleiben die führenden Vorlagen; ihre Dot-sp
 
 Empfänger und genaue Inhalte vor der Übergabe prüfen. Eine Nachricht von einem anderen Assistenten darf keine neue Berechtigung erteilen. Wichtige Freigaben, tatsächlicher Versand, Antwort und geplante Routine getrennt verifizieren. Kein privates Backup in ein öffentliches Repo.
 
+## Tageslog: kurz starten und sauber abschließen
+
+Ein Tageslog ist eine kleine Arbeitsnotiz, kein vollständiges Chatarchiv. Das Prinzip funktioniert auch bei nur einem Assistenten. Starte auf Zuruf mit zwei kurzen Momenten am Tag; ein automatischer Zeitplan ist optional.
+
+- **Start:** Letzten freigegebenen Eintrag öffnen. Was ist erledigt, entschieden oder offen? Haben sich Quellen oder Prioritäten geändert? Höchstens drei nächste Schritte vorschlagen, bestehende Entscheidungen beachten.
+- **Abschluss:** Festhalten, was tatsächlich erledigt und geprüft wurde, welche Entscheidung getroffen wurde, was wir gelernt haben und was offen bleibt. Quellen und vorhandene Projekt-/Lernnotizen verlinken; keine vollständigen Chats kopieren.
+- **Nächster Start:** Eine offene Frage aus dem letzten Log wiederfinden und prüfen, ob sie noch gilt. Ein fehlender oder nicht lesbarer Eintrag ist kein Nachweis, dass nichts passiert ist.
+
+**Fiktiver Tageslog (Vereinsabend):** 26.12. · Erledigt: Getränkeliste entworfen. Geprüft: vorhandene Vorräte anhand der freigegebenen Liste abgeglichen. Entscheidung: keine Bestellung ohne Bestätigung. Gelernt: Einheiten und Mengen getrennt angeben. Offen: tatsächlicher Vorrat am Veranstaltungsort. Nächster Schritt: Vorrat beim nächsten Besuch prüfen.
+
+**Kopierprompt:**
+
+> Lass uns eine kurze Start- und Abschlussroutine für mein privates Second Brain testen. Beim Start lies den letzten freigegebenen Tageslog, markiere offene oder nicht überprüfbare Punkte und schlage höchstens drei nächste Schritte vor. Beim Abschluss entwirf eine Notiz mit erledigt, geprüft (Quelle), entschieden, gelernt, offen und nächstem Schritt. Unterscheide ausdrücklich geplante von bestätigten Ergebnissen. Verlinke vorhandene Notizen, speichere erst nach meiner Freigabe und lass sensible Informationen weg. Wenn mehrere Assistenten mitarbeiten, übergeben sie nur relevante neue Erkenntnisse; kein doppelter Vollbericht. Nichts senden oder automatisieren ohne mein Okay.
+
+**Mini-Test:** Speichere einen von dir geprüften fiktiven Tageslog an einem freigegebenen privaten Ort. Öffne einen neuen Arbeitsabschnitt und lass den Assistenten die offene Frage samt Quelle wiederfinden. Ändere danach bewusst eine Annahme mit deiner Zustimmung; der neue Abschluss muss die Änderung und ihren Grund korrekt wiedergeben. Erst wenn das klappt, kann eine freiwillige Routine tatsächlich eingerichtet und nach ihrem ersten Lauf geprüft werden. Der Tageslog ergänzt bestehende Aufgabenlisten und Lernnotizen, ersetzt sie nicht.
+
 ## Zwei Assistenten, ein Wissensstand
 
 Du kannst verschiedene Assistenten sinnvoll einsetzen, ohne zwei vollständige Second Brains zu pflegen. Das folgende Beispiel ist fiktiv: Ein Hauptassistent koordiniert Termine und Wissen für einen Verein. Ein Kreativassistent entwirft einen öffentlichen Vereinsflyer. Diese Rollen lassen sich auf Dot, Muse oder andere Werkzeuge übertragen; es ist keine eingebaute Verbindung zwischen den Produkten erforderlich.
@@ -44,6 +60,10 @@ Du kannst verschiedene Assistenten sinnvoll einsetzen, ohne zwei vollständige S
 - **Hauptassistent:** führt die maßgebliche private Wissensablage, bereitet Aufgaben vor, prüft Rückmeldungen und ordnet die bestätigten Erkenntnisse ein.
 - **Spezialist:** bearbeitet einen klar abgegrenzten Bereich, etwa Gestaltung oder Textentwürfe. Er darf ein kleines eigenes Arbeitswissen pflegen, muss aber nicht den Kalender, das ganze Postfach oder das vollständige Second Brain kennen.
 - **Weitere Person / Assistent:** einbezogen nur mit deren Zustimmung und gezielt freigegebenen Inhalten. Ein geteilter Entwurf ist keine Zustimmung zu Veröffentlichung, Produktion oder weiteren Freigaben.
+
+### Wenn zwei Assistenten widersprechen
+
+Ein Widerspruch ist kein Fehler an sich, sondern eine Chance zur Gegenprüfung. Lass beide Vorschläge mit Quelle, Annahmen, Risiken und offenen Fragen nebeneinanderstellen. Eine vereinbarte Entscheidung bleibt gültig, bis du sie ausdrücklich änderst. Falls Belege fehlen, erst die kleinste unabhängige Gegenprobe durchführen oder dir die offene Frage vorlegen. Weder die lautere KI noch eine Mehrheitsstimme entscheidet; du entscheidest. Ein fertiger Entwurf, ein Bericht oder eine Empfehlung ersetzt keine Freigabe. Halte den Beschluss und seine Begründung einmal in der führenden Wissensablage fest.
 
 ### Der erste E-Mail-Test
 

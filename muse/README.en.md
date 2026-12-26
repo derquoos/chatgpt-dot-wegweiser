@@ -16,6 +16,8 @@ Muse is Meta's personal AI agent. This independent guide helps you start with on
 - **Practical project:** [Family dashboard: personal knowledge, shared planning and Muse Network](family-dashboard.en.md).
 - **Everyone:** [Shared methods](../methoden/README.en.md) – one knowledge system, verifiable claims and reusable learning notes.
 
+- **Working routine:** [Daily log and startup journal](../methoden/README.en.md#daily-log-start-briefly-and-close-cleanly) for your private knowledge.
+
 Unfamiliar terms? [Glossary](glossary.en.md) explains them in plain language.
 
 ## Develop your Muse one step at a time

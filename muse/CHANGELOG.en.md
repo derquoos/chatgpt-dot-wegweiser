@@ -2,6 +2,10 @@
 
 [Start map](START-HERE.en.md) · [Deutsch](CHANGELOG.md) · [Repository-wide changelog](../CHANGELOG.en.md)
 
+## 26 December 2026 · Daily log and shared decisions
+
+- New [shared working routine](../methoden/README.en.md#daily-log-start-briefly-and-close-cleanly) with startup journal, closing note, copyable prompt and retrieval mini-test. When assistants disagree, verify sources and let the human decide; no additional full reporting requirement.
+
 ## 26 December 2026 · Family dashboard practical project
 
 - New [step-by-step guide](family-dashboard.en.md): personal second-brain dashboard, separate knowledge bases, Muse Network, private Space, meals/groceries, authoritative calendar, tasks and planning, multi-device/offline testing and delta reports. Fictional data, copyable prompts and privacy. German and English web articles.

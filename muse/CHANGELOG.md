@@ -2,6 +2,10 @@
 
 [Startkarte](START-HERE.md) · [English](CHANGELOG.en.md) · [Gesamtes Repo-Änderungslog](../CHANGELOG.md)
 
+## 26. Dezember 2026 · Tageslog und gemeinsame Entscheidungen
+
+- Neue [gemeinsame Arbeitsroutine](../methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen) mit Start-Journal, Abschlussnotiz, Kopierprompt und kleinem Wiederfindetest. Bei widersprüchlichen Assistentenvorschlägen bleiben Quellenprüfung und menschliche Entscheidung maßgeblich; keine zusätzliche Berichtspflicht.
+
 ## 26. Dezember 2026 · Familienboard als Praxisprojekt
 
 - Neue [Aufbauanleitung](familien-dashboard.md): persönliches Second Brain als Dashboard, getrennte Wissensbereiche, Muse Network, privater Space, Essen/Einkauf, Kalender als führende Quelle, Aufgaben und Zukunftsplanung, Mehrgeräte-/Offline-Tests sowie Änderungsberichte. Fiktive Beispiele, kopierbare Prompts und Datenschutz. Deutsch und Englisch im Web-Wegweiser.

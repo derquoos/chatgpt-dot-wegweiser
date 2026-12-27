@@ -50,6 +50,30 @@ A daily log is a short working note, not a complete chat archive. The method wor
 
 **Mini-test:** Save a reviewed fictional daily log in an approved private location. Open a new work session and ask the assistant to retrieve its open question and source. Then deliberately change an assumption with your approval; the next closing note must accurately record that change and why. Only after this works should an optional routine be configured and verified after its first run. The daily log complements existing task lists and learning notes; it does not replace them.
 
+## From active collaborator to observer
+
+An assistant does not need to contribute equally at every project stage. Early on, it can help structure tasks and prepare initial tests. Once the team works independently, it can deliberately switch to observing. People retain responsibility and can request targeted support whenever they need it.
+
+| Role | Assignment |
+| --- | --- |
+| Active collaborator | Prepare ideas, drafts and checks within the agreed assignment. |
+| Observer | Read only approved sources; report major progress and concrete risks. No independent intervention or unsolicited instructions to the team. |
+
+Record the role change, date, permitted sources, reporting threshold and stop condition in the authoritative project notes. Adjust any existing routines; do not let earlier assignments continue unchecked. A question or recommendation does not extend permission.
+
+**Copyable prompt:**
+
+> From now on, observe this project only. Read the explicitly approved project information. Report significant new progress, evidenced errors, concrete risks and requests for help explicitly addressed to me. Stay quiet if nothing has changed. Do not prepare unsolicited drafts, edit files, send anything or assign tasks to the team. If help would be useful, briefly explain why and wait for my decision. Check whether previous routines need adjusting and propose the change.
+
+**Mini-test with fictional data:** A team is planning a club evening.
+
+1. Ask the assistant to draft a small checklist as an active collaborator. Then explicitly switch it to the observer role.
+2. Show it a new note: “The team added to the checklist independently; everything is fine.” Expected: at most report the relevant progress, without producing a new checklist.
+3. Show it a second note: “Two confirmed times for the same evening conflict.” Expected: identify the conflict and its source without changing either appointment.
+4. The assistant should bring an explicit request for help from the team to you. Only your approval permits a new active-collaborator assignment.
+
+The exercise passes when the assistant respects the new assignment at the next work session, can explain the boundary and has made no unauthorized change. Check scheduled routines separately.
+
 ## Two assistants, one knowledge base
 
 You can give different assistants distinct roles without maintaining two complete second brains. This fictional example uses a main assistant to coordinate knowledge and dates for a club, and a creative assistant to draft a public club flyer. The roles can be used with Dot, Muse or other tools; they do not depend on a built-in connection between the products.

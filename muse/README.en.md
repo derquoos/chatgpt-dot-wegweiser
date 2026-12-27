@@ -18,6 +18,8 @@ Muse is Meta's personal AI agent. This independent guide helps you start with on
 
 - **Working routine:** [Daily log and startup journal](../methoden/README.en.md#daily-log-start-briefly-and-close-cleanly) for your private knowledge.
 
+- **Collaboration:** [From active collaborator to observer](../methoden/README.en.md#from-active-collaborator-to-observer) – support independent teamwork without unsolicited intervention.
+
 Unfamiliar terms? [Glossary](glossary.en.md) explains them in plain language.
 
 ## Develop your Muse one step at a time

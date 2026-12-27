@@ -18,6 +18,8 @@ Wähle deinen Assistenten. [Gemeinsame Methoden](methoden/README.md) erklären W
 
 **Neu für beide: [Tageslog und Start-Journal](methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen)** – kurze private Arbeitsroutine mit Wiederfindetest und klarer Entscheidung bei widersprüchlichen Vorschlägen.
 
+**Neu für beide: [Vom Mitgestalter zum Beobachter](methoden/README.md#vom-mitgestalter-zum-beobachter)** – bewusster Rollenwechsel mit Kopierprompt und kleinem Praxistest.
+
 ## ChatGPT Dot – der Wegweiser
 
 **[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.

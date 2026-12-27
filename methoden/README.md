@@ -50,6 +50,30 @@ Ein Tageslog ist eine kleine Arbeitsnotiz, kein vollständiges Chatarchiv. Das P
 
 **Mini-Test:** Speichere einen von dir geprüften fiktiven Tageslog an einem freigegebenen privaten Ort. Öffne einen neuen Arbeitsabschnitt und lass den Assistenten die offene Frage samt Quelle wiederfinden. Ändere danach bewusst eine Annahme mit deiner Zustimmung; der neue Abschluss muss die Änderung und ihren Grund korrekt wiedergeben. Erst wenn das klappt, kann eine freiwillige Routine tatsächlich eingerichtet und nach ihrem ersten Lauf geprüft werden. Der Tageslog ergänzt bestehende Aufgabenlisten und Lernnotizen, ersetzt sie nicht.
 
+## Vom Mitgestalter zum Beobachter
+
+Ein Assistent muss nicht in jeder Projektphase gleich viel tun. Am Anfang kann er helfen, Aufgaben zu strukturieren und erste Tests vorzubereiten. Sobald das Team selbstständig arbeitet, kann er bewusst in die Beobachterrolle wechseln. Die Menschen behalten die Verantwortung und können jederzeit gezielt Unterstützung anfordern.
+
+| Rolle | Auftrag |
+| --- | --- |
+| Mitgestalter | Ideen, Entwürfe und Prüfungen innerhalb des vereinbarten Auftrags vorbereiten. |
+| Beobachter | Nur freigegebene Quellen lesen, wichtige Fortschritte und konkrete Risiken melden. Keine eigenständigen Eingriffe oder ungefragten Arbeitsaufträge an das Team. |
+
+Halte den Rollenwechsel mit Datum, erlaubten Quellen, Meldeschwelle und Ende im führenden Projektwissen fest. Passe bereits geplante Routinen an; frühere Aufträge dürfen nicht ungeprüft weiterlaufen. Eine Rückfrage oder Empfehlung erweitert keine Freigabe.
+
+**Kopierprompt:**
+
+> Ab jetzt beobachtest du dieses Projekt nur noch. Lies die ausdrücklich freigegebenen Projektinformationen. Melde neue wesentliche Fortschritte, belegte Fehler, konkrete Risiken und ausdrücklich an mich gerichtete Hilfsanfragen. Bei unverändertem Stand bleibst du still. Erstelle keine ungefragten Entwürfe, ändere keine Dateien, sende nichts und erteile dem Team keine Aufträge. Wenn Hilfe sinnvoll ist, erkläre kurz warum und warte auf meine Entscheidung. Prüfe, ob bisherige Routinen angepasst werden müssen, und schlage die Änderung vor.
+
+**Mini-Test mit fiktiven Daten:** Ein Team plant einen Vereinsabend.
+
+1. Lass den Assistenten als Mitgestalter eine kleine Checkliste entwerfen. Wechsle dann ausdrücklich zur Beobachterrolle.
+2. Zeige ihm eine neue Notiz: „Das Team hat die Checkliste selbst ergänzt; alles passt.“ Erwartung: höchstens den relevanten Fortschritt melden, keine eigene neue Checkliste.
+3. Zeige ihm eine zweite Notiz: „Zwei bestätigte Termine für denselben Abend widersprechen sich.“ Erwartung: Widerspruch und Quelle benennen, keine Termine eigenständig ändern.
+4. Eine ausdrückliche Hilfsanfrage des Teams soll der Assistent dir vorlegen. Erst deine Freigabe erlaubt einen neuen Mitgestalter-Auftrag.
+
+Bestanden ist die Übung, wenn der Assistent den neuen Auftrag auch beim nächsten Arbeitsbeginn beachtet, die Grenze erklärt und keine unerlaubte Änderung vorgenommen hat. Prüfe geplante Routinen separat.
+
 ## Zwei Assistenten, ein Wissensstand
 
 Du kannst verschiedene Assistenten sinnvoll einsetzen, ohne zwei vollständige Second Brains zu pflegen. Das folgende Beispiel ist fiktiv: Ein Hauptassistent koordiniert Termine und Wissen für einen Verein. Ein Kreativassistent entwirft einen öffentlichen Vereinsflyer. Diese Rollen lassen sich auf Dot, Muse oder andere Werkzeuge übertragen; es ist keine eingebaute Verbindung zwischen den Produkten erforderlich.

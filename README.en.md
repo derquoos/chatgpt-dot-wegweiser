@@ -20,6 +20,8 @@ Choose either assistant. [Shared methods](methoden/README.en.md) explain knowled
 
 **New for both: [Daily log and startup journal](methoden/README.en.md#daily-log-start-briefly-and-close-cleanly)** – a short private working routine, retrieval test, and clear ownership when proposals disagree.
 
+**New for both: [From active collaborator to observer](methoden/README.en.md#from-active-collaborator-to-observer)** – a deliberate role change with a copyable prompt and mini-test.
+
 ## ChatGPT Dot – a practical guide
 
 **[Interactive guide (in German)](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · For the English onboarding steps, use the [start map](START-HERE.en.md).

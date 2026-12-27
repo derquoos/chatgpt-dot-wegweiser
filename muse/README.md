@@ -18,6 +18,8 @@ Muse ist Metas persönlicher KI-Agent. Dieser eigenständige Praxiswegweiser hil
 
 - **Arbeitsroutine:** [Tageslog und Start-Journal](../methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen) für dein privates Wissen.
 
+- **Zusammenarbeit:** [Vom Mitgestalter zum Beobachter](../methoden/README.md#vom-mitgestalter-zum-beobachter) – eigenständige Teamarbeit unterstützen, ohne ungefragt einzugreifen.
+
 Begriffe unklar? [Glossar](glossar.md) erklärt sie ohne Fachjargon.
 
 ## So entwickelst du deine Muse

@@ -2,6 +2,10 @@
 
 [Startkarte](START-HERE.md) · [English](CHANGELOG.en.md) · [Gesamtes Repo-Änderungslog](../CHANGELOG.md)
 
+## 27. Dezember 2026 · Vom Mitgestalter zum Beobachter
+
+- Neue [gemeinsame Miniübung](../methoden/README.md#vom-mitgestalter-zum-beobachter) mit Rollenwechsel-Prompt, Meldeschwelle und fiktiver Gegenprobe; bestehende Routinen beim Wechsel prüfen.
+
 ## 26. Dezember 2026 · Tageslog und gemeinsame Entscheidungen
 
 - Neue [gemeinsame Arbeitsroutine](../methoden/README.md#tageslog-kurz-starten-und-sauber-abschließen) mit Start-Journal, Abschlussnotiz, Kopierprompt und kleinem Wiederfindetest. Bei widersprüchlichen Assistentenvorschlägen bleiben Quellenprüfung und menschliche Entscheidung maßgeblich; keine zusätzliche Berichtspflicht.

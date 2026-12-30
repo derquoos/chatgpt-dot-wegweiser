@@ -2,6 +2,10 @@
 
 [Start map](START-HERE.en.md) · [Deutsch](CHANGELOG.md) · [Repository-wide changelog](../CHANGELOG.en.md)
 
+## 30 December 2026 · Develop your own skills
+
+- [Shared guide for authoring and testing your own instructions and maintaining versions; no claim of automatic activation](../methoden/README.en.md#develop-your-own-skills).
+
 ## 27 December 2026 · From active collaborator to observer
 
 - New [shared exercise](../methoden/README.en.md#from-active-collaborator-to-observer) with role-change prompt, reporting threshold and fictional verification steps; existing routines should be reviewed when responsibilities change.

@@ -26,6 +26,8 @@ Consider [Spaces and knowledge](spaces.en.md) after a successful exercise. For p
 
 For a shared private project after your first success: [family dashboard practical guide](family-dashboard.en.md). Each person retains their own knowledge; test shared records and permissions first.
 
+After a recurring task works: [Develop your own skills](../methoden/README.en.md#develop-your-own-skills). Draft a working instruction in chat without installing third-party skills.
+
 ## Stuck?
 
 - Cannot open the repository: paste this file or the relevant excerpt.

@@ -2,6 +2,10 @@
 
 [Wegweiser](README.md) · [English](CHANGELOG.en.md)
 
+## 30. Dezember 2026 · Eigene Skills entwickeln
+
+- [Neue gemeinsame Anleitung für Dot und Muse (DE/EN): Baukarte, Entwurfsprompt, fiktive Normal-, Fehler- und Gegenproben, Wiederverwendung und Versionspflege; keine importierten oder installierbaren Skills](methoden/README.md#eigene-skills-entwickeln).
+
 ## 27. Dezember 2026 · Vom Mitgestalter zum Beobachter
 
 - Neue [gemeinsame Miniübung](methoden/README.md#vom-mitgestalter-zum-beobachter) mit Rollenwechsel-Prompt, Meldeschwelle und fiktiver Gegenprobe; bestehende Routinen beim Wechsel prüfen.

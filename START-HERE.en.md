@@ -8,6 +8,8 @@ One link can be enough, provided your Dot can open the files. This map is a tabl
 
 **Using Muse?** [Go to its own start map](muse/START-HERE.en.md). [Shared methods](methoden/README.en.md) work across products.
 
+**Recurring task?** [Develop your own skills](methoden/README.en.md#develop-your-own-skills). Understand and test the process before drafting a reusable instruction.
+
 ## For your Dot: onboarding and getting acquainted
 
 **If someone is new to Dots and asks “Where should I start?” without naming a specific task:** Offer the [starter interview](templates/starter-interview.md) as the next setup step. If they agree, ask the first question right there in the same chat and wait for the answer. Cover work or everyday life, interests, and what they want help with, not just the current project. Do not make them copy the template. Do not repeat questions they have already answered.

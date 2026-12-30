@@ -20,6 +20,8 @@ Muse ist Metas persönlicher KI-Agent. Dieser eigenständige Praxiswegweiser hil
 
 - **Zusammenarbeit:** [Vom Mitgestalter zum Beobachter](../methoden/README.md#vom-mitgestalter-zum-beobachter) – eigenständige Teamarbeit unterstützen, ohne ungefragt einzugreifen.
 
+- **Eigene Arbeitsweisen:** [Eigene Skills entwickeln](../methoden/README.md#eigene-skills-entwickeln) – eine bewährte Routine formulieren, prüfen und verbessern.
+
 Begriffe unklar? [Glossar](glossar.md) erklärt sie ohne Fachjargon.
 
 ## So entwickelst du deine Muse

@@ -20,6 +20,8 @@ Wähle deinen Assistenten. [Gemeinsame Methoden](methoden/README.md) erklären W
 
 **Neu für beide: [Vom Mitgestalter zum Beobachter](methoden/README.md#vom-mitgestalter-zum-beobachter)** – bewusster Rollenwechsel mit Kopierprompt und kleinem Praxistest.
 
+**Neu für beide: [Eigene Skills entwickeln](methoden/README.md#eigene-skills-entwickeln)** – eigene Arbeitsanweisung, Baukarte und fiktive Gegenproben; kein Skill-Katalog.
+
 ## ChatGPT Dot – der Wegweiser
 
 **[Interaktiven Wegweiser öffnen](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · Wähle deinen Einstieg und finde passende Übungen. Den Repo-Link für deinen Dot findest du direkt darunter.

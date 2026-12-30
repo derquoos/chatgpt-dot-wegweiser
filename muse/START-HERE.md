@@ -26,6 +26,8 @@ Entscheide dich erst nach einem erfolgreichen Versuch für [Spaces und Wissen](s
 
 Für ein gemeinsames privates Projekt nach dem ersten Erfolg: [Familien-Dashboard als Praxisanleitung](familien-dashboard.md). Beide Personen behalten ihren eigenen Wissensbereich; gemeinsame Einträge und Rechte erst testen.
 
+Nach einer wiederholt gelungenen Aufgabe: [Eigene Skills entwickeln](../methoden/README.md#eigene-skills-entwickeln). Entwirf eine Arbeitsanweisung im Chat, ohne fremde Skills zu installieren.
+
 ## Hänge ich fest?
 
 - Repo kann nicht geöffnet werden: Kopiere diese einzelne Datei oder den relevanten Abschnitt.

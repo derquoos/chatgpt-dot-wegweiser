@@ -20,6 +20,8 @@ Muse is Meta's personal AI agent. This independent guide helps you start with on
 
 - **Collaboration:** [From active collaborator to observer](../methoden/README.en.md#from-active-collaborator-to-observer) – support independent teamwork without unsolicited intervention.
 
+- **Your own methods:** [Develop your own skills](../methoden/README.en.md#develop-your-own-skills) – draft, check and improve a proven routine.
+
 Unfamiliar terms? [Glossary](glossary.en.md) explains them in plain language.
 
 ## Develop your Muse one step at a time

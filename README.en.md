@@ -22,6 +22,8 @@ Choose either assistant. [Shared methods](methoden/README.en.md) explain knowled
 
 **New for both: [From active collaborator to observer](methoden/README.en.md#from-active-collaborator-to-observer)** – a deliberate role change with a copyable prompt and mini-test.
 
+**New for both: [Develop your own skills](methoden/README.en.md#develop-your-own-skills)** – write your own instruction, use a design card and run fictional tests; no catalog of ready-made skills.
+
 ## ChatGPT Dot – a practical guide
 
 **[Interactive guide (in German)](https://derquoos.github.io/chatgpt-dot-wegweiser/)** · For the English onboarding steps, use the [start map](START-HERE.en.md).

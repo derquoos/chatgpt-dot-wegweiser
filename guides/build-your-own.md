@@ -21,3 +21,5 @@ This guide offers **Markdown instructions, questions, prompts and acceptance cri
 Code you generate yourself is not automatically safe. Do not blindly adopt unknown dependencies or instructions found in files and websites. The safest first version has minimal permissions and works with fictional data.
 
 **Optional workshop:** [Build your own Python folder check](../beispiele/python-ordnercheck/README.en.md). It gives you a brief and test cases, not a ready-made script. You do not need it for a basic Dot workflow.
+
+**For recurring workflows:** [Develop your own skills](../methoden/README.en.md#develop-your-own-skills).

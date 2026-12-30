@@ -2,6 +2,10 @@
 
 [Guide](README.en.md) · [Deutsch](CHANGELOG.md)
 
+## 30 December 2026 · Develop your own skills
+
+- [New shared guide for Dot and Muse (DE/EN): design card, drafting prompt, fictional normal, failure and counterchecks, reuse and version maintenance; no imported or installable skills](methoden/README.en.md#develop-your-own-skills).
+
 ## 27 December 2026 · From active collaborator to observer
 
 - New [shared exercise](methoden/README.en.md#from-active-collaborator-to-observer) with role-change prompt, reporting threshold and fictional verification steps; existing routines should be reviewed when responsibilities change.

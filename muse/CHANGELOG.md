@@ -2,6 +2,10 @@
 
 [Startkarte](START-HERE.md) · [English](CHANGELOG.en.md) · [Gesamtes Repo-Änderungslog](../CHANGELOG.md)
 
+## 30. Dezember 2026 · Eigene Skills entwickeln
+
+- [Gemeinsame Anleitung für eigene Arbeitsanweisungen, fiktive Tests und Versionspflege; keine automatisierte Aktivierung behauptet](../methoden/README.md#eigene-skills-entwickeln).
+
 ## 27. Dezember 2026 · Vom Mitgestalter zum Beobachter
 
 - Neue [gemeinsame Miniübung](../methoden/README.md#vom-mitgestalter-zum-beobachter) mit Rollenwechsel-Prompt, Meldeschwelle und fiktiver Gegenprobe; bestehende Routinen beim Wechsel prüfen.

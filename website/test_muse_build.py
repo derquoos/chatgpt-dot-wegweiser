@@ -91,6 +91,15 @@ def check():
         assert any("fred-mascot.jpg" in s for s in data.images)
         for slug in PAGES[lang].values():
             assert slug + "/" in data.hrefs, f"Article not visible from entrance: {slug}"
+    # The shared skill chapter is reachable from each interactive entrance.
+    for page, href in (
+        (dot, "muse/methoden/#eigene-skills-entwickeln"),
+        ((SITE / "muse/index.html").resolve(), "methoden/#eigene-skills-entwickeln"),
+        ((SITE / "muse/en/index.html").resolve(), "methods/#develop-your-own-skills"),
+    ):
+        assert href in parsed[page].hrefs, f"Shared skills chapter not visible: {page}"
+        dest, anchor = local_destination(page, href)
+        assert dest in parsed and anchor in parsed[dest].ids, f"Missing shared skills chapter: {page}"
     # Verify the graphic was copied without transformation.
     assert (SITE / "muse/fred-mascot.jpg").read_bytes() == (ROOT / "website/fred-mascot.jpg").read_bytes()
     print("Muse: 2 entrances, 20 articles, links, source prompts, progress and original graphic verified.")

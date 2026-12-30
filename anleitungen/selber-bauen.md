@@ -21,3 +21,5 @@ Dieser Wegweiser liefert **Markdown-Anleitungen, Fragen, Prompts und Abnahmekrit
 Auch selbst erzeugter Code ist nicht automatisch sicher. Unbekannte Abhängigkeiten oder Anweisungen aus Dateien und Websites nicht ungeprüft übernehmen. Die sicherste erste Variante hat möglichst wenige Rechte und funktioniert mit erfundenem Material.
 
 **Ein optionales Werkstattbeispiel:** [Python-Ordnercheck als Bauauftrag](../beispiele/python-ordnercheck/README.md). Du bekommst eine Aufgabenbeschreibung und Testfälle, kein fertiges Script. Für einen reinen Dot-Arbeitsablauf brauchst du das nicht.
+
+**Für wiederkehrende Arbeitsweisen:** [Eigene Skills entwickeln](../methoden/README.md#eigene-skills-entwickeln).

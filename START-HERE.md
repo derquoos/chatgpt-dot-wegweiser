@@ -8,6 +8,8 @@ Ein Link reicht als Einstieg, sofern dein Dot die Dateien öffnen kann. Die Star
 
 **Du nutzt Muse?** [Zur eigenen Muse-Startkarte](muse/START-HERE.md). [Gemeinsame Methoden](methoden/README.md) bleiben produktübergreifend.
 
+**Wiederkehrende Aufgabe?** [Eigene Skills entwickeln](methoden/README.md#eigene-skills-entwickeln). Erst den Ablauf verstehen und testen, dann eine eigene Anleitung entwerfen.
+
 ## Für deinen Dot: Einstieg und Kennenlernen
 
 **Wenn jemand neu bei Dots ist und ohne konkrete Aufgabe fragt „Wo soll ich anfangen?“:** Biete das [Startinterview](vorlagen/startinterview.md) als nächsten Schritt der Einrichtung an. Wenn die Person zustimmt, stelle sofort die erste Frage im selben Chat und warte auf die Antwort. Decke Beruf oder Alltag, Interessen und gewünschte Unterstützung ab, nicht nur das aktuelle Projekt. Verlange nicht, dass die Person die Vorlage selbst kopiert. Stelle keine Fragen erneut, die sie schon beantwortet hat.
